@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇦🇹 Austria [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇺🇸 [*CIDR]",
         "🇺🇸 United States [*CIDR]",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇪🇪 Estonia [*CIDR]"
+        "🇩🇪 Germany [*CIDR]",
+        "🇫🇷 France | 🌐 [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,36 +51,17 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇦🇹 Austria [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇺🇸 [*CIDR]",
         "🇺🇸 United States [*CIDR]",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇪🇪 Estonia [*CIDR]"
+        "🇩🇪 Germany [*CIDR]",
+        "🇫🇷 France | 🌐 [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
-      "type": "vless",
-      "server": "45.80.69.225",
-      "server_port": 443,
-      "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
-      "tls": {
-        "enabled": true,
-        "server_name": "v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇺🇸 [*CIDR]",
+      "tag": "🇦🇹 Austria [*CIDR]",
       "type": "vless",
       "server": "168.113.187.116",
       "server_port": 443,
@@ -94,73 +75,101 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]",
-      "type": "vless",
-      "server": "80.93.187.72",
-      "server_port": 443,
-      "uuid": "e30f6428-819a-4cdd-a0c1-4930b5efaec4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn127.storage-f4a1.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "voquRDCamuGV8Gv3rtdXMmT-jdWSYeS02ElcYMlU3AI",
-          "short_id": "d427447fe32f4c5c"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         }
       }
     },
     {
-      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
-      "server": "37.235.152.53",
-      "server_port": 9871,
+      "server": "5.23.53.44",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "baza221.wba-pn.ru",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "baza221.wba-pn.ru"
+        },
+        "path": "/"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]",
+      "type": "vless",
+      "server": "188.225.56.100",
+      "server_port": 443,
+      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
+      "tls": {
+        "enabled": true,
+        "server_name": "e2.cdnwh.icu",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "e2.cdnwh.icu"
+        },
+        "path": "/stream/segment/3078a41dd7eb/"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR]",
+      "type": "vless",
+      "server": "212.115.55.88",
+      "server_port": 8443,
+      "uuid": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesnoy-cherdak.duckdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
+      }
+    },
+    {
+      "tag": "🇫🇷 France | 🌐 [*CIDR]",
+      "type": "vless",
+      "server": "176.108.245.131",
+      "server_port": 9880,
       "uuid": "e460e7b2-a146-4468-87ed-52510b2caae6",
       "tls": {
         "enabled": true,
         "server_name": "dl.google.com",
         "reality": {
           "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "public_key": "bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU",
           "short_id": "aabbccdd"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "edge"
         }
       },
       "transport": {
         "type": "grpc",
         "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇪🇪 Estonia [*CIDR]",
-      "type": "vless",
-      "server": "one.alpheratzz.org",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "usr-6b09ce88-api-v3.alcors.net",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     }
   ],

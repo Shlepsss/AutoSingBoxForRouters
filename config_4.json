@@ -35,10 +35,10 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 Germany [SNI-RU] yastatic.net",
-        "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru",
-        "🇱🇻 Latvia [SNI-RU] m.vk.com",
         "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
-        "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru-2"
+        "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru",
+        "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+        "🇦🇲 Armenia [SNI-RU] eh.vk.ru"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -52,10 +52,10 @@
       "outbounds": [
         "auto",
         "🇩🇪 Germany [SNI-RU] yastatic.net",
-        "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru",
-        "🇱🇻 Latvia [SNI-RU] m.vk.com",
         "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
-        "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru-2"
+        "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru",
+        "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+        "🇦🇲 Armenia [SNI-RU] eh.vk.ru"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -64,7 +64,7 @@
       "tag": "🇩🇪 Germany [SNI-RU] yastatic.net",
       "type": "vless",
       "server": "177.3.213.177",
-      "server_port": 8444,
+      "server_port": 8446,
       "uuid": "43add026-128a-47d3-a403-b3875b4638db",
       "tls": {
         "enabled": true,
@@ -76,51 +76,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru",
-      "type": "vless",
-      "server": "85.208.69.43",
-      "server_port": 33055,
-      "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
-      "tls": {
-        "enabled": true,
-        "server_name": "yandex.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
-          "short_id": "77"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇱🇻 Latvia [SNI-RU] m.vk.com",
-      "type": "vless",
-      "server": "45.38.143.210",
-      "server_port": 30584,
-      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
-      "tls": {
-        "enabled": true,
-        "server_name": "m.vk.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
-          "short_id": "67ece882d65d0f1a"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "random"
         }
       }
     },
@@ -141,13 +97,12 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         }
-      },
-      "packet_encoding": "xudp"
+      }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru-2",
+      "tag": "🌐 Anycast-IP | 🇨🇭 🇫🇷 [SNI-RU] yandex.ru",
       "type": "vless",
       "server": "85.208.69.43",
       "server_port": 33055,
@@ -162,7 +117,49 @@
         },
         "utls": {
           "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+      "type": "vless",
+      "server": "178.172.227.124",
+      "server_port": 10444,
+      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ads.x5.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
+          "short_id": "8debcf36f1cc69ff"
+        },
+        "utls": {
+          "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇲 Armenia [SNI-RU] eh.vk.ru",
+      "type": "vless",
+      "server": "edge-ru3.dataload-cdn.ru",
+      "server_port": 443,
+      "uuid": "58cdc3b0-6ea8-000c-9329-6b93919b6d7d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "eh.vk.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "3Ah0evSg4EGH8hknXfH7C1mhPsMown5yTyQtq5oKw1k",
+          "short_id": "3cb5fdc94a98e1e6"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
         }
       }
     }
