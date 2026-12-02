@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
+        "🇱🇻 Latvia [SNI-RU] m.vk.com",
+        "🇰🇿 Kazakhstan [SNI-RU] stats.vk-portal.net",
+        "🇩🇪 Germany [SNI-RU] yastatic.net",
         "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3",
-        "🇱🇻 Latvia [SNI-RU] m.vk.com"
+        "🇰🇿 Kazakhstan [SNI-RU] stats.vk-portal.net-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,21 +51,82 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
+        "🇱🇻 Latvia [SNI-RU] m.vk.com",
+        "🇰🇿 Kazakhstan [SNI-RU] stats.vk-portal.net",
+        "🇩🇪 Germany [SNI-RU] yastatic.net",
         "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3",
-        "🇱🇻 Latvia [SNI-RU] m.vk.com"
+        "🇰🇿 Kazakhstan [SNI-RU] stats.vk-portal.net-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
+      "tag": "🇱🇻 Latvia [SNI-RU] m.vk.com",
       "type": "vless",
-      "server": "138.124.125.193",
+      "server": "45.38.143.210",
+      "server_port": 30584,
+      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
+      "tls": {
+        "enabled": true,
+        "server_name": "m.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
+          "short_id": "67ece882d65d0f1a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇿 Kazakhstan [SNI-RU] stats.vk-portal.net",
+      "type": "vless",
+      "server": "45.8.98.88",
+      "server_port": 443,
+      "uuid": "f2a584cb-540e-4373-b3d6-44e3727d4682",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "stats.vk-portal.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc",
+          "short_id": "e76f536369f582ce"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [SNI-RU] yastatic.net",
+      "type": "vless",
+      "server": "177.3.213.177",
+      "server_port": 8446,
+      "uuid": "43add026-128a-47d3-a403-b3875b4638db",
+      "tls": {
+        "enabled": true,
+        "server_name": "yastatic.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q",
+          "short_id": "bcefc042d39188e0"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+      "type": "vless",
+      "server": "178.172.227.228",
       "server_port": 10444,
-      "uuid": "e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4",
+      "uuid": "b6e5dc56-836f-48c1-9163-b0b0b43b647d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -82,86 +143,19 @@
       }
     },
     {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+      "tag": "🇰🇿 Kazakhstan [SNI-RU] stats.vk-portal.net-2",
       "type": "vless",
-      "server": "178.172.227.124",
-      "server_port": 10444,
-      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
+      "server": "45.8.98.88",
+      "server_port": 443,
+      "uuid": "f2a584cb-540e-4373-b3d6-44e3727d4682",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "ads.x5.ru",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "stats.vk-portal.net",
         "reality": {
           "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
-      "type": "vless",
-      "server": "178.172.227.124",
-      "server_port": 10444,
-      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ads.x5.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3",
-      "type": "vless",
-      "server": "178.172.227.124",
-      "server_port": 10444,
-      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ads.x5.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇱🇻 Latvia [SNI-RU] m.vk.com",
-      "type": "vless",
-      "server": "45.38.143.210",
-      "server_port": 30584,
-      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
-      "tls": {
-        "enabled": true,
-        "server_name": "m.vk.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
-          "short_id": "67ece882d65d0f1a"
+          "public_key": "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc",
+          "short_id": "e76f536369f582ce"
         },
         "utls": {
           "enabled": true,

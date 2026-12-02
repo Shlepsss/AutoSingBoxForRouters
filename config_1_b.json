@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3",
-        "🇳🇱 The Netherlands [*CIDR]-4",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline"
+        "🇳🇱 The Netherlands [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,35 +51,77 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3",
-        "🇳🇱 The Netherlands [*CIDR]-4",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline"
+        "🇳🇱 The Netherlands [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
       "type": "vless",
-      "server": "5.23.53.44",
+      "server": "159.194.213.167",
       "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "uuid": "69c46bb3-f4dd-4ee8-8dc3-6c17e6586624",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
+        "server_name": "de.chick-chirik.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY",
+          "short_id": "4098a82e9c343413"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "vless",
+      "server": "201.51.11.65",
+      "server_port": 443,
+      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "absolute-disaster.org",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "reality": {
+          "enabled": true,
+          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
+          "short_id": ""
         },
-        "path": "/"
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+      "type": "vless",
+      "server": "168.113.142.223",
+      "server_port": 443,
+      "uuid": "d681bcb3-19d0-42f1-abd2-e5fbbffe5839",
+      "tls": {
+        "enabled": true,
+        "server_name": "d681bcb3.ferrin.uk",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
       }
     },
     {
@@ -91,12 +133,9 @@
       "tls": {
         "enabled": true,
         "server_name": "baza221.wba-pn.ru",
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -110,7 +149,7 @@
     {
       "tag": "🇳🇱 The Netherlands [*CIDR]-3",
       "type": "vless",
-      "server": "72.56.38.83",
+      "server": "201.51.11.65",
       "server_port": 443,
       "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
       "flow": "xtls-rprx-vision",
@@ -119,49 +158,12 @@
         "server_name": "absolute-disaster.org",
         "reality": {
           "enabled": true,
-          "public_key": "ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8",
+          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
           "short_id": ""
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-4",
-      "type": "vless",
-      "server": "104.171.135.229",
-      "server_port": 443,
-      "uuid": "06ec3898-f952-52a5-8547-51ae1e6f0a62",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "absolute-disaster.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-      "type": "vless",
-      "server": "66.90.91.125",
-      "server_port": 443,
-      "uuid": "90cb13ce-b7c3-459a-bc97-72de31af6006",
-      "tls": {
-        "enabled": true,
-        "server_name": "90cb13ce.ferrin.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "edge"
         }
       }
     }
