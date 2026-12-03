@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3"
+        "🇩🇪 Germany [*CIDR]",
+        "🇫🇮 Finland | [*CIDR]",
+        "🇫🇷 France | 🌐 | [*CIDR]",
+        "🇫🇷 France | 🌐 | [*CIDR]-2",
+        "🇩🇪 Germany | 🌐 | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,29 +51,54 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3"
+        "🇩🇪 Germany [*CIDR]",
+        "🇫🇮 Finland | [*CIDR]",
+        "🇫🇷 France | 🌐 | [*CIDR]",
+        "🇫🇷 France | 🌐 | [*CIDR]-2",
+        "🇩🇪 Germany | 🌐 | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
+      "tag": "🇩🇪 Germany [*CIDR]",
       "type": "vless",
-      "server": "159.194.213.167",
+      "server": "airlines-sl-nl.containerapps.ru",
       "server_port": 443,
-      "uuid": "69c46bb3-f4dd-4ee8-8dc3-6c17e6586624",
+      "uuid": "690e6f65-d0c1-5c3d-b1eb-28d89eedabe0",
+      "tls": {
+        "enabled": true,
+        "server_name": "airlines-sl-nl.containerapps.ru",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "airlines-sl-nl.containerapps.ru"
+        },
+        "path": "/slws"
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | [*CIDR]",
+      "type": "vless",
+      "server": "5.42.114.179",
+      "server_port": 443,
+      "uuid": "9c16f982-f006-45ad-bdc3-79d5de9207ad",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de.chick-chirik.com",
+        "server_name": "usagi.edgemint.net",
         "reality": {
           "enabled": true,
-          "public_key": "bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY",
-          "short_id": "4098a82e9c343413"
+          "public_key": "adRPgUHEl3gRWZZpN4kBik0ECmYvtOtjnVmkgbBCKUg",
+          "short_id": "93ebd274cd953d08"
         },
         "utls": {
           "enabled": true,
@@ -82,89 +107,67 @@
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇫🇷 France | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "201.51.11.65",
+      "server": "45.151.137.196",
       "server_port": 443,
-      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
-      "flow": "xtls-rprx-vision",
+      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
       "tls": {
         "enabled": true,
-        "server_name": "absolute-disaster.org",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "pinterest.com",
         "reality": {
           "enabled": true,
-          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
-          "short_id": ""
+          "public_key": "w8XjclU-AWhGOiDDJ2PP_s7bWgf8Bh-iLq-aTUb4THQ",
+          "short_id": "f04f2dce"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+      "tag": "🇫🇷 France | 🌐 | [*CIDR]-2",
       "type": "vless",
-      "server": "168.113.142.223",
+      "server": "45.151.137.196",
       "server_port": 443,
-      "uuid": "d681bcb3-19d0-42f1-abd2-e5fbbffe5839",
+      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
       "tls": {
         "enabled": true,
-        "server_name": "d681bcb3.ferrin.uk",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "pinterest.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "w8XjclU-AWhGOiDDJ2PP_s7bWgf8Bh-iLq-aTUb4THQ",
+          "short_id": "f04f2dce"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "safari"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
+      "tag": "🇩🇪 Germany | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "5.23.53.44",
+      "server": "45.151.62.146",
       "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
+        "server_name": "pinterest.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "chfkP8NkiaxvRygMn84pcy004BNP-z3RwHeQzzWWhAk",
+          "short_id": "e880144f"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-3",
-      "type": "vless",
-      "server": "201.51.11.65",
-      "server_port": 443,
-      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "absolute-disaster.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        "type": "grpc",
+        "service_name": "grpc"
       }
     }
   ],
