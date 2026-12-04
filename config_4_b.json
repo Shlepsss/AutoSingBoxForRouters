@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 Latvia [SNI-RU] m.vk.com",
-        "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
         "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+        "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
         "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru-2",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2"
+        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,32 +51,55 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 Latvia [SNI-RU] m.vk.com",
-        "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
         "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
+        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+        "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
         "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru-2",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2"
+        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇱🇻 Latvia [SNI-RU] m.vk.com",
+      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
       "type": "vless",
-      "server": "45.38.143.210",
-      "server_port": 30584,
-      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
+      "server": "178.172.227.124",
+      "server_port": 10444,
+      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "m.vk.com",
+        "server_name": "ads.x5.ru",
         "reality": {
           "enabled": true,
-          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
-          "short_id": "67ece882d65d0f1a"
+          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
+          "short_id": "8debcf36f1cc69ff"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
+        }
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+      "type": "vless",
+      "server": "178.172.227.124",
+      "server_port": 10444,
+      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ads.x5.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
+          "short_id": "8debcf36f1cc69ff"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
         }
       }
     },
@@ -97,28 +120,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
-      "type": "vless",
-      "server": "178.172.227.228",
-      "server_port": 10444,
-      "uuid": "b6e5dc56-836f-48c1-9163-b0b0b43b647d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ads.x5.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -144,7 +146,7 @@
       }
     },
     {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3",
       "type": "vless",
       "server": "178.172.227.124",
       "server_port": 10444,
@@ -152,7 +154,12 @@
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
+        "insecure": true,
         "server_name": "ads.x5.ru",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "reality": {
           "enabled": true,
           "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
@@ -160,7 +167,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "safari"
         }
       }
     }

@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇦🇹 Austria [*CIDR] VK",
         "🇨🇿 Czechia [*CIDR]",
-        "🇫🇮 Finland | 🌐 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇨🇿 Czechia [*CIDR]-2"
+        "🇩🇪 Germany [*CIDR] VK",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +51,33 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇦🇹 Austria [*CIDR] VK",
         "🇨🇿 Czechia [*CIDR]",
-        "🇫🇮 Finland | 🌐 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇨🇿 Czechia [*CIDR]-2"
+        "🇩🇪 Germany [*CIDR] VK",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🇦🇹 Austria [*CIDR] VK",
+      "type": "trojan",
+      "server": "185.86.145.134",
+      "server_port": 2222,
+      "password": "7GQ1You5cQ6AYeBtpccRLBtaRunz7WtK",
+      "tls": {
+        "enabled": true,
+        "server_name": "vkc.secured-by-tenzo.sbs",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
     },
     {
       "tag": "🇨🇿 Czechia [*CIDR]",
@@ -77,27 +96,6 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "46.149.68.20",
-      "server_port": 2101,
-      "uuid": "4e2534df-7edd-40a7-9da9-9e8eb80cd4e9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ads.x5.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U",
-          "short_id": "af6bd9c40ec3b19b"
-        },
-        "utls": {
-          "enabled": true,
           "fingerprint": "random"
         }
       }
@@ -105,66 +103,57 @@
     {
       "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
-      "server": "baza221.wba-pn.ru",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "server": "nl.alpheratzz.org",
+      "server_port": 8443,
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
+        "server_name": "api-v1-6b10251e.vmagnum.win",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR] VK",
+      "type": "vless",
+      "server": "onl.freetato-converting.ru",
+      "server_port": 2083,
+      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+      "tls": {
+        "enabled": true,
+        "server_name": "onl.freetato-converting.ru",
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
+      "type": "vless",
+      "server": "sw-api.telemetryapi.org",
+      "server_port": 443,
+      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw-api.telemetryapi.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
       },
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "baza221.wba-pn.ru"
+          "Host": "sw-api.telemetryapi.org"
         },
-        "path": "/"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "188.225.44.208",
-      "server_port": 443,
-      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
-      "tls": {
-        "enabled": true,
-        "server_name": "origin.dgmasterai.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "rpc.v2.ObjectService"
-      }
-    },
-    {
-      "tag": "🇨🇿 Czechia [*CIDR]-2",
-      "type": "vless",
-      "server": "176.108.245.73",
-      "server_port": 443,
-      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pawuk.belka.tv",
-        "reality": {
-          "enabled": true,
-          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
-          "short_id": "a9dc98a7dc87a7dc"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
+        "path": "/api/v2/client/session/connect"
       }
     }
   ],
