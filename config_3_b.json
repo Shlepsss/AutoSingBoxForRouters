@@ -41,9 +41,9 @@
         "🇷🇺 Russia [*CIDR] VK-5",
         "🇷🇺 Russia [*CIDR] VK-6",
         "🇷🇺 Russia [*CIDR] VK-7",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN",
         "🇷🇺 Russia [*CIDR] VK-8",
-        "🇷🇺 Russia [*CIDR] VK-9",
-        "🇷🇺 Russia [*CIDR] VK-10"
+        "🇷🇺 Russia [*CIDR] VK-9"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -63,9 +63,9 @@
         "🇷🇺 Russia [*CIDR] VK-5",
         "🇷🇺 Russia [*CIDR] VK-6",
         "🇷🇺 Russia [*CIDR] VK-7",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN",
         "🇷🇺 Russia [*CIDR] VK-8",
-        "🇷🇺 Russia [*CIDR] VK-9",
-        "🇷🇺 Russia [*CIDR] VK-10"
+        "🇷🇺 Russia [*CIDR] VK-9"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -92,7 +92,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "random"
         }
       }
     },
@@ -105,7 +105,6 @@
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "insecure": true,
         "server_name": "birch-ledger.justext.space",
         "alpn": [
           "h2",
@@ -118,7 +117,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
       }
     },
@@ -139,7 +138,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -160,7 +159,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         }
       }
     },
@@ -173,6 +172,7 @@
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
+        "insecure": true,
         "server_name": "birch-ledger.justext.space",
         "alpn": [
           "h2",
@@ -185,7 +185,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -206,7 +206,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       }
     },
@@ -220,6 +220,10 @@
       "tls": {
         "enabled": true,
         "server_name": "birch-ledger.justext.space",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "reality": {
           "enabled": true,
           "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
@@ -227,8 +231,33 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "random"
         }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN",
+      "type": "vless",
+      "server": "46.243.232.222",
+      "server_port": 2053,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "tls": {
+        "enabled": true,
+        "server_name": "scarletlagoon.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "scarletlagoon.com"
+        },
+        "path": "/api/v1/updates"
       }
     },
     {
@@ -253,7 +282,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "safari"
         }
       }
     },
@@ -267,10 +296,6 @@
       "tls": {
         "enabled": true,
         "server_name": "birch-ledger.justext.space",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "reality": {
           "enabled": true,
           "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
@@ -278,33 +303,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia [*CIDR] VK-10",
-      "type": "vless",
-      "server": "212.233.90.78",
-      "server_port": 443,
-      "uuid": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "birch-ledger.justext.space",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "reality": {
-          "enabled": true,
-          "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
-          "short_id": "2c6df23e"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
       }
     }

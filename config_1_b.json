@@ -35,10 +35,10 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇱 The Netherlands [*CIDR]",
+        "🇨🇿 Czechia [*CIDR]",
         "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
-        "🌐 Anycast-IP | 🇮🇹 🇺🇸 [*CIDR]"
+        "🇳🇱 The Netherlands [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -52,10 +52,10 @@
       "outbounds": [
         "auto",
         "🇳🇱 The Netherlands [*CIDR]",
+        "🇨🇿 Czechia [*CIDR]",
         "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
-        "🌐 Anycast-IP | 🇮🇹 🇺🇸 [*CIDR]"
+        "🇳🇱 The Netherlands [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -71,7 +71,7 @@
         "server_name": "baza221.wba-pn.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "random"
         }
       },
       "transport": {
@@ -80,62 +80,33 @@
           "Host": "baza221.wba-pn.ru"
         },
         "path": "/"
+      }
+    },
+    {
+      "tag": "🇨🇿 Czechia [*CIDR]",
+      "type": "vless",
+      "server": "176.108.245.73",
+      "server_port": 443,
+      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pawuk.belka.tv",
+        "reality": {
+          "enabled": true,
+          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
+          "short_id": "a9dc98a7dc87a7dc"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
       }
     },
     {
       "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
       "type": "vless",
       "server": "sw-api.telemetryapi.org",
-      "server_port": 443,
-      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw-api.telemetryapi.org",
-        "alpn": [
-          "http%2F1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sw-api.telemetryapi.org"
-        },
-        "path": "/api/v2/client/session/connect"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
-      "type": "vless",
-      "server": "5.23.53.44",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
-      "type": "vless",
-      "server": "185.178.208.167",
       "server_port": 443,
       "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
       "tls": {
@@ -155,24 +126,49 @@
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇮🇹 🇺🇸 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
       "type": "vless",
-      "server": "90.156.210.113",
+      "server": "201.51.11.65",
       "server_port": 443,
-      "uuid": "d6e78fde-772f-4124-90c6-7d83ff55ee4c",
+      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "edge.copperkiln.top",
+        "server_name": "absolute-disaster.org",
         "reality": {
           "enabled": true,
-          "public_key": "_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM",
-          "short_id": "3f8f63d4b2a5226f"
+          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
+          "short_id": ""
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]-3",
+      "type": "vless",
+      "server": "5.23.53.44",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "baza221.wba-pn.ru",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "baza221.wba-pn.ru"
+        },
+        "path": "/"
       }
     }
   ],

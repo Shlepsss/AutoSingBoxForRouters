@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇹 Austria [*CIDR] VK",
-        "🇨🇿 Czechia [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🇩🇪 Germany [*CIDR] VK",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
+        "🇮🇹 Italy [*CIDR]",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] CDN",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
+        "🇩🇪 Germany [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,83 +51,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇹 Austria [*CIDR] VK",
-        "🇨🇿 Czechia [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🇩🇪 Germany [*CIDR] VK",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
+        "🇮🇹 Italy [*CIDR]",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] CDN",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
+        "🇩🇪 Germany [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇦🇹 Austria [*CIDR] VK",
-      "type": "trojan",
-      "server": "185.86.145.134",
-      "server_port": 2222,
-      "password": "7GQ1You5cQ6AYeBtpccRLBtaRunz7WtK",
-      "tls": {
-        "enabled": true,
-        "server_name": "vkc.secured-by-tenzo.sbs",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇿 Czechia [*CIDR]",
+      "tag": "🇮🇹 Italy [*CIDR]",
       "type": "vless",
-      "server": "176.108.245.73",
+      "server": "168.113.143.31",
       "server_port": 443,
-      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "pawuk.belka.tv",
+        "server_name": "glyphs.larchstatic.com",
         "reality": {
           "enabled": true,
-          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
-          "short_id": "a9dc98a7dc87a7dc"
+          "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
+          "short_id": "c41e35299956dfb4"
         },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "server_port": 8443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v1-6b10251e.vmagnum.win",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany [*CIDR] VK",
-      "type": "vless",
-      "server": "onl.freetato-converting.ru",
-      "server_port": 2083,
-      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
-      "tls": {
-        "enabled": true,
-        "server_name": "onl.freetato-converting.ru",
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -143,9 +90,12 @@
       "tls": {
         "enabled": true,
         "server_name": "sw-api.telemetryapi.org",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -154,6 +104,72 @@
           "Host": "sw-api.telemetryapi.org"
         },
         "path": "/api/v2/client/session/connect"
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] CDN",
+      "type": "vless",
+      "server": "46.243.232.222",
+      "server_port": 8443,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "tls": {
+        "enabled": true,
+        "server_name": "scarletlagoon.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "scarletlagoon.com"
+        },
+        "path": "/api/v1/updates"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
+      "type": "vless",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw-api.telemetryapi.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "sw-api.telemetryapi.org"
+        },
+        "path": "/api/v2/client/session/connect"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR]",
+      "type": "vless",
+      "server": "212.115.55.88",
+      "server_port": 8443,
+      "uuid": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesnoy-cherdak.duckdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
       }
     }
   ],
