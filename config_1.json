@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇸🇪 Sweden | 🌐 [*CIDR]",
-        "🇪🇪 Estonia | 🌐 [*CIDR] VK",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2"
+        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,103 +51,105 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇸🇪 Sweden | 🌐 [*CIDR]",
-        "🇪🇪 Estonia | 🌐 [*CIDR] VK",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2"
+        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
+      "tag": "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
       "type": "vless",
-      "server": "66.90.92.141",
-      "server_port": 443,
-      "uuid": "06adca5b-8767-4f71-998d-e67659526060",
+      "server": "195.10.205.225",
+      "server_port": 8503,
+      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "06adca5b.ferrin.uk",
+        "server_name": "tuzema.karzino-connected.com",
         "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-      "type": "vless",
-      "server": "vps3.nemnogogo.com",
-      "server_port": 443,
-      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-      "tls": {
-        "enabled": true,
-        "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
       }
     },
     {
-      "tag": "🇸🇪 Sweden | 🌐 [*CIDR]",
+      "tag": "🇺🇸 United States [*CIDR]",
       "type": "vless",
-      "server": "bmw.sdohnite.org",
-      "server_port": 52006,
-      "uuid": "db68bdb8-4f2f-32c8-8ac3-bc82d3c1b13f",
+      "server": "176.108.243.168",
+      "server_port": 443,
+      "uuid": "42382799-7f97-45c6-9836-1caf92d7cfa1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bmw.sdohnite.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇪🇪 Estonia | 🌐 [*CIDR] VK",
-      "type": "vless",
-      "server": "89.208.210.17",
-      "server_port": 2104,
-      "uuid": "396c8904-49bf-4d4f-828e-ce86298e19f6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "419ec9.relay-edge.net",
+        "server_name": "web.belka.tv",
         "reality": {
           "enabled": true,
-          "public_key": "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI",
-          "short_id": "11f303a9ff001d7c"
+          "public_key": "D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo",
+          "short_id": "26e2b503fada0e3a"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2",
+      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "66.90.92.140",
+      "server": "terrace.elvano.website",
       "server_port": 443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "uuid": "4a292e08-0b34-4c0c-8452-9f18b93563e7",
       "tls": {
         "enabled": true,
-        "server_name": "fedcf544.ferrin.uk",
+        "server_name": "terrace.elvano.website",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "vless",
+      "server": "baza221.wba-pn.ru",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "baza221.wba-pn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "baza221.wba-pn.ru"
+        },
+        "path": "/"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | 🌐 [*CIDR]-2",
+      "type": "vless",
+      "server": "copperplate.gerqix.online",
+      "server_port": 443,
+      "uuid": "4a292e08-0b34-4c0c-8452-9f18b93563e7",
+      "tls": {
+        "enabled": true,
+        "server_name": "copperplate.gerqix.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     }

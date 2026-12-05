@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany [SNI-RU] max.ru",
         "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+        "🇩🇪 Germany [SNI-RU] yastatic.net",
         "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3"
+        "🇩🇪 Germany [SNI-RU] max.ru",
+        "🇱🇻 Latvia [SNI-RU] m.vk.com"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,35 +51,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany [SNI-RU] max.ru",
         "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+        "🇩🇪 Germany [SNI-RU] yastatic.net",
         "🇬🇧 United Kingdom [SNI-RU] ads.x5.ru",
-        "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3"
+        "🇩🇪 Germany [SNI-RU] max.ru",
+        "🇱🇻 Latvia [SNI-RU] m.vk.com"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
-    },
-    {
-      "tag": "🇩🇪 Germany [SNI-RU] max.ru",
-      "type": "vless",
-      "server": "direct.newsportal.click",
-      "server_port": 8443,
-      "uuid": "554c6aaa-2265-4fe4-be51-f2d3b32b4250",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "max.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI",
-          "short_id": "10e8df4315515493"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
     },
     {
       "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru",
@@ -90,12 +69,7 @@
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "insecure": true,
         "server_name": "ads.x5.ru",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "reality": {
           "enabled": true,
           "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
@@ -103,34 +77,32 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-2",
+      "tag": "🇩🇪 Germany [SNI-RU] yastatic.net",
       "type": "vless",
-      "server": "178.172.227.124",
-      "server_port": 10444,
-      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
-      "flow": "xtls-rprx-vision",
+      "server": "177.3.213.177",
+      "server_port": 8444,
+      "uuid": "43add026-128a-47d3-a403-b3875b4638db",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "ads.x5.ru",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "yastatic.net",
         "reality": {
           "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
+          "public_key": "1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q",
+          "short_id": "bcefc042d39188e0"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -160,26 +132,45 @@
       }
     },
     {
-      "tag": "🇧🇾 Belarus [SNI-RU] ads.x5.ru-3",
+      "tag": "🇩🇪 Germany [SNI-RU] max.ru",
       "type": "vless",
-      "server": "178.172.227.124",
-      "server_port": 10444,
-      "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
+      "server": "2.26.81.71",
+      "server_port": 8443,
+      "uuid": "554c6aaa-2265-4fe4-be51-f2d3b32b4250",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ads.x5.ru",
+        "server_name": "max.ru",
         "reality": {
           "enabled": true,
-          "public_key": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-          "short_id": "8debcf36f1cc69ff"
+          "public_key": "eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI",
+          "short_id": "10e8df4315515493"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
-      },
-      "packet_encoding": "xudp"
+      }
+    },
+    {
+      "tag": "🇱🇻 Latvia [SNI-RU] m.vk.com",
+      "type": "vless",
+      "server": "45.38.143.210",
+      "server_port": 30584,
+      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
+      "tls": {
+        "enabled": true,
+        "server_name": "m.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
+          "short_id": "67ece882d65d0f1a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      }
     }
   ],
   "route": {

@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 Czechia [*CIDR]",
-        "🇸🇪 Sweden | 🌐 [*CIDR]",
+        "🇩🇪 Germany [*CIDR]",
+        "🇨🇭 Switzerland [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline"
+        "🇨🇿 Czechia [*CIDR]",
+        "🇨🇿 Czechia [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +51,82 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 Czechia [*CIDR]",
-        "🇸🇪 Sweden | 🌐 [*CIDR]",
+        "🇩🇪 Germany [*CIDR]",
+        "🇨🇭 Switzerland [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline"
+        "🇨🇿 Czechia [*CIDR]",
+        "🇨🇿 Czechia [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR]",
+      "type": "vless",
+      "server": "212.115.55.88",
+      "server_port": 8443,
+      "uuid": "ccfeb51c-4d82-498c-a35a-d5681e2e17ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesnoy-cherdak.duckdns.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
+      }
+    },
+    {
+      "tag": "🇨🇭 Switzerland [*CIDR]",
+      "type": "vless",
+      "server": "136.234.20.131",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "tls": {
+        "enabled": true,
+        "server_name": "6484e3g.ch3.nodegate.club",
+        "reality": {
+          "enabled": true,
+          "public_key": "KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI",
+          "short_id": "f385d1e19e771e35"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbc9077ac9ef"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "vless",
+      "server": "baza221.wba-pn.ru",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "baza221.wba-pn.ru",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "baza221.wba-pn.ru"
+        },
+        "path": "/"
+      }
     },
     {
       "tag": "🇨🇿 Czechia [*CIDR]",
@@ -77,83 +145,28 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇪 Sweden | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "bmw.sdohnite.org",
-      "server_port": 52006,
-      "uuid": "db68bdb8-4f2f-32c8-8ac3-bc82d3c1b13f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bmw.sdohnite.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
-      "type": "vless",
-      "server": "201.51.11.65",
-      "server_port": 443,
-      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "absolute-disaster.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-      "type": "vless",
-      "server": "ru1.japancase.site",
-      "server_port": 443,
-      "uuid": "db80088c-32a1-4cb8-a907-0f3cb7844152",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru1.japancase.site",
-        "reality": {
-          "enabled": true,
-          "public_key": "SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc",
-          "short_id": "5b555442d5975d6b"
-        },
-        "utls": {
-          "enabled": true,
           "fingerprint": "edge"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
+      "tag": "🇨🇿 Czechia [*CIDR]-2",
       "type": "vless",
-      "server": "66.90.92.140",
+      "server": "176.108.245.73",
       "server_port": 443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fedcf544.ferrin.uk",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "pawuk.belka.tv",
+        "reality": {
+          "enabled": true,
+          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
+          "short_id": "a9dc98a7dc87a7dc"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       }
     }
