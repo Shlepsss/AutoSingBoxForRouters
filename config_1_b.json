@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands [*CIDR]",
+        "🇩🇪 Germany [*CIDR]",
         "🇨🇿 Czechia [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3"
+        "🇮🇹 Italy [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇮🇹 Italy [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,35 +51,37 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands [*CIDR]",
+        "🇩🇪 Germany [*CIDR]",
         "🇨🇿 Czechia [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3"
+        "🇮🇹 Italy [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇮🇹 Italy [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇩🇪 Germany [*CIDR]",
       "type": "vless",
-      "server": "baza221.wba-pn.ru",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "server": "193.233.250.187",
+      "server_port": 8443,
+      "uuid": "3cc13bc8-add7-451c-bb99-4893734559cd",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
+        "server_name": "editorial.lindenmark-studio.de",
+        "reality": {
+          "enabled": true,
+          "public_key": "gsuQHti6SLz-veMOx3f2VdWGQMgaOwgKsvK2jVrLw0M",
+          "short_id": "560a5152"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
-        },
-        "path": "/"
+        "type": "grpc",
+        "service_name": "cas-de"
       }
     },
     {
@@ -99,76 +101,66 @@
         },
         "utls": {
           "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇹 Italy [*CIDR]",
+      "type": "vless",
+      "server": "168.113.143.31",
+      "server_port": 443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "glyphs.larchstatic.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
+          "short_id": "c41e35299956dfb4"
+        },
+        "utls": {
+          "enabled": true,
           "fingerprint": "safari"
         }
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
-      "server": "sw-api.telemetryapi.org",
-      "server_port": 443,
-      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw-api.telemetryapi.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sw-api.telemetryapi.org"
-        },
-        "path": "/api/v2/client/session/connect"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
-      "type": "vless",
-      "server": "201.51.11.65",
-      "server_port": 443,
-      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
+      "server": "196.240.125.226",
+      "server_port": 8443,
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "absolute-disaster.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8",
-          "short_id": ""
-        },
+        "server_name": "api-v1-6b0f0c5e.vmagnum.win",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-3",
+      "tag": "🇮🇹 Italy [*CIDR]-2",
       "type": "vless",
-      "server": "5.23.53.44",
+      "server": "168.113.143.31",
       "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "glyphs.larchstatic.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
+          "short_id": "c41e35299956dfb4"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "edge"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
-        },
-        "path": "/"
       }
     }
   ],
