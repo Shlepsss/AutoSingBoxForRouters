@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 [*CIDR]",
+        "🇸🇬 Singapore [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇦🇪 United Arab Emirates [*CIDR] YA",
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR] Beeline"
+        "🇳🇱 The Netherlands [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,50 +51,72 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 [*CIDR]",
+        "🇸🇬 Singapore [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇦🇪 United Arab Emirates [*CIDR] YA",
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR] Beeline"
+        "🇳🇱 The Netherlands [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 [*CIDR]",
-      "type": "vless",
-      "server": "sw-api.telemetryapi.org",
-      "server_port": 443,
-      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
+      "tag": "🌐 Anycast-IP | 🇬🇧 [*CIDR]",
+      "type": "trojan",
+      "server": "159.194.246.98",
+      "server_port": 2095,
+      "password": "5GLNLmNZFM",
       "tls": {
         "enabled": true,
-        "server_name": "sw-api.telemetryapi.org",
+        "server_name": "159.194.246.98",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sw-api.telemetryapi.org"
+      }
+    },
+    {
+      "tag": "🇸🇬 Singapore [*CIDR]",
+      "type": "vless",
+      "server": "13.143.137.15",
+      "server_port": 31004,
+      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "919c2e654b58.j.cloudfront.hls.ttvnw.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs",
+          "short_id": "c5e4c2396145e553"
         },
-        "path": "/api/v2/client/session/connect"
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
     },
     {
       "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
-      "server": "196.240.125.20",
-      "server_port": 8443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "server": "dsafdsdfg.whitenw.net",
+      "server_port": 12349,
+      "uuid": "de587e69-c294-4c6f-b529-0f40607b8838",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "api-v1-6b10251e.vmagnum.win",
+        "server_name": "ligastavok.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s",
+          "short_id": "c9f29eea"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         }
       }
     },
@@ -112,7 +134,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "random"
         }
       },
       "transport": {
@@ -124,41 +146,25 @@
       }
     },
     {
-      "tag": "🇦🇪 United Arab Emirates [*CIDR] YA",
+      "tag": "🇳🇱 The Netherlands [*CIDR]-3",
       "type": "vless",
-      "server": "93.77.191.33",
-      "server_port": 8560,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "server": "5.23.53.44",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM",
-          "short_id": "d8fb7d63"
-        },
+        "server_name": "baza221.wba-pn.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇩🇪 [*CIDR] Beeline",
-      "type": "vless",
-      "server": "66.90.92.140",
-      "server_port": 443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "tls": {
-        "enabled": true,
-        "server_name": "fedcf544.ferrin.uk",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "baza221.wba-pn.ru"
+        },
+        "path": "%2F"
       }
     }
   ],
