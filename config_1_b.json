@@ -34,9 +34,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇬🇧 [*CIDR]",
-        "🇸🇬 Singapore [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
+        "🇩🇪 Germany [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
         "🇳🇱 The Netherlands [*CIDR]-3"
       ],
@@ -51,9 +51,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇬🇧 [*CIDR]",
-        "🇸🇬 Singapore [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
+        "🇩🇪 Germany [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
         "🇳🇱 The Netherlands [*CIDR]-3"
       ],
@@ -61,67 +61,7 @@
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇬🇧 [*CIDR]",
-      "type": "trojan",
-      "server": "159.194.246.98",
-      "server_port": 2095,
-      "password": "5GLNLmNZFM",
-      "tls": {
-        "enabled": true,
-        "server_name": "159.194.246.98",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 Singapore [*CIDR]",
-      "type": "vless",
-      "server": "13.143.137.15",
-      "server_port": 31004,
-      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "919c2e654b58.j.cloudfront.hls.ttvnw.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs",
-          "short_id": "c5e4c2396145e553"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "🇳🇱 The Netherlands [*CIDR]",
-      "type": "vless",
-      "server": "dsafdsdfg.whitenw.net",
-      "server_port": 12349,
-      "uuid": "de587e69-c294-4c6f-b529-0f40607b8838",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ligastavok.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s",
-          "short_id": "c9f29eea"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
       "type": "vless",
       "server": "5.23.53.44",
       "server_port": 443,
@@ -134,7 +74,71 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "baza221.wba-pn.ru"
+        },
+        "path": "/"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
+      "type": "vless",
+      "server": "188.225.35.207",
+      "server_port": 443,
+      "uuid": "ab439f3f-f2be-40f5-8035-09c5ca9a84d1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ag.coffeezavr.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE",
+          "short_id": "1276479846f68521"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR]",
+      "type": "vless",
+      "server": "13.143.137.15",
+      "server_port": 31001,
+      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc",
+          "short_id": "5bc6cbb663c9561d"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
+      "type": "vless",
+      "server": "5.23.53.44",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "baza221.wba-pn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
         }
       },
       "transport": {
@@ -156,15 +160,14 @@
         "server_name": "baza221.wba-pn.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
         "type": "ws",
         "headers": {
           "Host": "baza221.wba-pn.ru"
-        },
-        "path": "%2F"
+        }
       }
     }
   ],
