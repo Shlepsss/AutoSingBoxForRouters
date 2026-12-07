@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
-        "🌐 Anycast-IP | 🇫🇷 [*CIDR]"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] CDN",
+        "🇩🇪 Germany | 🌐 [*CIDR] VK",
+        "🌐 Anycast-IP | 🇳🇱 [*CIDR] Beeline",
+        "🇷🇴 Romania [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,25 +51,69 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
-        "🌐 Anycast-IP | 🇫🇷 [*CIDR]"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] CDN",
+        "🇩🇪 Germany | 🌐 [*CIDR] VK",
+        "🌐 Anycast-IP | 🇳🇱 [*CIDR] Beeline",
+        "🇷🇴 Romania [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "196.240.125.22",
-      "server_port": 8443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "server": "185.254.189.85",
+      "server_port": 443,
+      "uuid": "b12f4515-d42a-44e8-a657-61aca6203cb9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "api-v1-6b10251e.vmagnum.win",
+        "server_name": "sub2.seguroservice.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "ZME21iVONFkrjqhTq-sq_rI6RTLdrRQyNeoLUKSH4FU",
+          "short_id": "0ec87f5575bcd41d"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria [*CIDR] CDN",
+      "type": "vless",
+      "server": "37.18.15.127",
+      "server_port": 444,
+      "uuid": "7dd69047-047e-422e-a2ba-ed773c34fd1a",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "brookhaven.moltex.click",
+      "server_port": 443,
+      "uuid": "6628ffb7-9def-41d0-827b-aced6bc5b074",
+      "tls": {
+        "enabled": true,
+        "server_name": "brookhaven.moltex.click",
         "alpn": [
           "h2"
         ],
@@ -77,103 +121,48 @@
           "enabled": true,
           "fingerprint": "firefox"
         }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
-      "type": "vless",
-      "server": "sw-api.telemetryapi.org",
-      "server_port": 443,
-      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw-api.telemetryapi.org",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sw-api.telemetryapi.org"
-        },
-        "path": "/api/v2/client/session/connect"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
-      "type": "vless",
-      "server": "5.23.53.44",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]-2",
-      "type": "vless",
-      "server": "sw-api.telemetryapi.org",
-      "server_port": 443,
-      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
-      "tls": {
-        "enabled": true,
-        "server_name": "sw-api.telemetryapi.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sw-api.telemetryapi.org"
-        },
-        "path": "/api/v2/client/session/connect"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇫🇷 [*CIDR]",
-      "type": "vless",
-      "server": "45.91.54.166",
-      "server_port": 33812,
-      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
-      "tls": {
-        "enabled": true,
-        "server_name": "fr.jetstoreapp.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c",
-          "short_id": "6fb688b3edeccf54"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "2cc6475aba20"
+        "service_name": "glush.wifi.v1"
       }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇳🇱 [*CIDR] Beeline",
+      "type": "vless",
+      "server": "66.90.92.138",
+      "server_port": 443,
+      "uuid": "7d01ce6f-a998-4f16-b76f-ca42461d44f3",
+      "tls": {
+        "enabled": true,
+        "server_name": "7d01ce6f.ferrin.uk",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇴 Romania [*CIDR]",
+      "type": "vless",
+      "server": "13.143.137.15",
+      "server_port": 31503,
+      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs",
+          "short_id": "baae652d789193fc"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "packet_encoding": "xudp"
     }
   ],
   "route": {
