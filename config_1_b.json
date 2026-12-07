@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] VK",
         "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
-        "🇩🇪 Germany [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +51,32 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] VK",
         "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
-        "🇩🇪 Germany [*CIDR]",
         "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇳🇱 The Netherlands [*CIDR]-3"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "89.208.211.44",
+      "server_port": 443,
+      "uuid": "755c079d-0ac7-4e1f-abc7-ce3393823282",
+      "tls": {
+        "enabled": true,
+        "server_name": "755c079d.ferrin.uk",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
     },
     {
       "tag": "🇳🇱 The Netherlands [*CIDR]",
@@ -74,70 +92,6 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "baza221.wba-pn.ru"
-        },
-        "path": "/"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
-      "type": "vless",
-      "server": "188.225.35.207",
-      "server_port": 443,
-      "uuid": "ab439f3f-f2be-40f5-8035-09c5ca9a84d1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ag.coffeezavr.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE",
-          "short_id": "1276479846f68521"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany [*CIDR]",
-      "type": "vless",
-      "server": "13.143.137.15",
-      "server_port": 31001,
-      "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
-        "reality": {
-          "enabled": true,
-          "public_key": "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc",
-          "short_id": "5bc6cbb663c9561d"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
-      "type": "vless",
-      "server": "5.23.53.44",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
-        "utls": {
-          "enabled": true,
           "fingerprint": "safari"
         }
       },
@@ -150,24 +104,63 @@
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-3",
+      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
       "type": "vless",
-      "server": "5.23.53.44",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "server": "196.240.125.22",
+      "server_port": 8443,
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
+        "server_name": "api-v1-6b10251e.vmagnum.win",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+      "type": "vless",
+      "server": "nl.alpheratzz.org",
+      "server_port": 8443,
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b10251e.vmagnum.win",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR]",
+      "type": "vless",
+      "server": "sw-api.telemetryapi.org",
+      "server_port": 443,
+      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883",
+      "tls": {
+        "enabled": true,
+        "server_name": "sw-api.telemetryapi.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       },
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "baza221.wba-pn.ru"
-        }
+          "Host": "sw-api.telemetryapi.org"
+        },
+        "path": "/api/v2/client/session/connect"
       }
     }
   ],
