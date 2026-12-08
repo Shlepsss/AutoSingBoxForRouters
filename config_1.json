@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | [*CIDR] Beeline",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        "🇳🇱 The Netherlands | [*CIDR] Beeline-2",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR] VK",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR]-2",
+        "🇩🇪 Germany | [*CIDR] VK-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,57 +51,29 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | [*CIDR] Beeline",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        "🇳🇱 The Netherlands | [*CIDR] Beeline-2",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR] VK",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR]-2",
+        "🇩🇪 Germany | [*CIDR] VK-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR] Beeline",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "66.90.93.76",
+      "server": "186.246.10.91",
       "server_port": 443,
-      "uuid": "cbe70612-893d-4cfb-b002-39068ea0d991",
+      "uuid": "5ddab364-9a35-4041-9c3f-2cb577a2778f",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cbe70612.ferrin.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-      "type": "vless",
-      "server": "66.90.93.76",
-      "server_port": 443,
-      "uuid": "b8b1708f-e323-4d82-ba34-98aa75e0b784",
-      "tls": {
-        "enabled": true,
-        "server_name": "b8b1708f.ferrin.uk",
+        "server_name": "nl1.zipmarine.pro",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR] Beeline-2",
-      "type": "vless",
-      "server": "66.90.93.76",
-      "server_port": 443,
-      "uuid": "cbe70612-893d-4cfb-b002-39068ea0d991",
-      "tls": {
-        "enabled": true,
-        "server_name": "cbe70612.ferrin.uk",
         "utls": {
           "enabled": true,
           "fingerprint": "safari"
@@ -109,14 +81,81 @@
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "129.101.99.45",
+      "server": "45.10.219.15",
       "server_port": 443,
-      "uuid": "db8494dd-389e-4bda-985a-14f79ccabe79",
+      "uuid": "e97ab971-7b2b-4add-9243-f39e64c5b9ac",
       "tls": {
         "enabled": true,
-        "server_name": "vod1.fragbase.club",
+        "server_name": "teamviewer.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE",
+          "short_id": "abbcd128"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ads.x5.ru"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR] VK",
+      "type": "vless",
+      "server": "84.23.55.108",
+      "server_port": 443,
+      "uuid": "e7cfc7af-3551-4126-ad91-ad6455d4d595",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.juk.su",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR]-2",
+      "type": "vless",
+      "server": "45.10.219.15",
+      "server_port": 443,
+      "uuid": "e97ab971-7b2b-4add-9243-f39e64c5b9ac",
+      "tls": {
+        "enabled": true,
+        "server_name": "teamviewer.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE",
+          "short_id": "abbcd128"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ads.x5.ru"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR] VK-2",
+      "type": "vless",
+      "server": "84.23.55.108",
+      "server_port": 443,
+      "uuid": "e7cfc7af-3551-4126-ad91-ad6455d4d595",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.juk.su",
         "alpn": [
           "h2"
         ],
@@ -124,24 +163,10 @@
           "enabled": true,
           "fingerprint": "qq"
         }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2",
-      "type": "vless",
-      "server": "66.90.93.76",
-      "server_port": 443,
-      "uuid": "cbe70612-893d-4cfb-b002-39068ea0d991",
-      "tls": {
-        "enabled": true,
-        "server_name": "cbe70612.ferrin.uk",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     }
   ],
