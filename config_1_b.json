@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR] VK",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇫🇷 France | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇫🇮 Finland | 🌐 | [*CIDR]",
+        "🇮🇹 Italy | [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,115 +51,118 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR] VK",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇫🇷 France | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇫🇮 Finland | 🌐 | [*CIDR]",
+        "🇮🇹 Italy | [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+      "tag": "🇫🇷 France | [*CIDR]",
       "type": "vless",
-      "server": "45.10.219.15",
-      "server_port": 443,
-      "uuid": "e97ab971-7b2b-4add-9243-f39e64c5b9ac",
+      "server": "45.151.182.38",
+      "server_port": 33813,
+      "uuid": "e12d6313-f094-484d-9bb7-7d232cc2eea3",
       "tls": {
         "enabled": true,
-        "server_name": "teamviewer.com",
+        "server_name": "fr.jetstoreapp.ru",
         "reality": {
           "enabled": true,
-          "public_key": "RJETAkoZ6lowmwc5f0HtPy00c3dfojqQuypriLExXRE",
-          "short_id": "abbcd128"
+          "public_key": "II6g_b8VD3GRIVy5rsIhui9oc56SRFjq0AfLKqgEYFQ",
+          "short_id": "0674c5dab1c736cd"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "android"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ads.x5.ru"
       }
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR] VK",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "84.23.55.108",
+      "server": "95.129.236.149",
       "server_port": 443,
-      "uuid": "e7cfc7af-3551-4126-ad91-ad6455d4d595",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.juk.su",
+        "server_name": "d.nehtar.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "d.nehtar.ru"
+        },
+        "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "vless",
+      "server": "196.240.125.237",
+      "server_port": 8443,
+      "uuid": "6b79c862-21da-4a27-aba4-40a08d4a5464",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b18bb8f.sirius.com.de",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | 🌐 | [*CIDR]",
+      "type": "vless",
+      "server": "ss.bb.dopus.club",
+      "server_port": 443,
+      "uuid": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+      "tls": {
+        "enabled": true,
+        "server_name": "id.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc"
+        "service_name": "vless-grpc-reality"
       }
     },
     {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "tag": "🇮🇹 Italy | [*CIDR] VK",
       "type": "vless",
-      "server": "r9.pythonmakemigreat.wiki",
-      "server_port": 8443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": {
-        "enabled": true,
-        "server_name": "stream.study.golangwikito.cfd",
-        "reality": {
-          "enabled": true,
-          "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-      "type": "vless",
-      "server": "r9.pythonmakemigreat.wiki",
-      "server_port": 8443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": {
-        "enabled": true,
-        "server_name": "stream.study.golangwikito.cfd",
-        "reality": {
-          "enabled": true,
-          "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
-      "type": "vless",
-      "server": "186.246.10.91",
+      "server": "217.16.31.193",
       "server_port": 443,
-      "uuid": "5ddab364-9a35-4041-9c3f-2cb577a2778f",
+      "uuid": "5788c099-b46c-470b-b984-11a31a67ac64",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl1.zipmarine.pro",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "mxc.mtmajestic.space",
+        "reality": {
+          "enabled": true,
+          "public_key": "aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk",
+          "short_id": ""
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         }
       }
     }
