@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 France | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
+        "🇬🇧 United Kingdom | [*CIDR]",
         "🇫🇮 Finland | 🌐 | [*CIDR]",
-        "🇮🇹 Italy | [*CIDR] VK"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇬🇧 United Kingdom | [*CIDR]-2",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,33 +51,57 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 France | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
+        "🇬🇧 United Kingdom | [*CIDR]",
         "🇫🇮 Finland | 🌐 | [*CIDR]",
-        "🇮🇹 Italy | [*CIDR] VK"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇬🇧 United Kingdom | [*CIDR]-2",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇫🇷 France | [*CIDR]",
+      "tag": "🇬🇧 United Kingdom | [*CIDR]",
       "type": "vless",
-      "server": "45.151.182.38",
-      "server_port": 33813,
-      "uuid": "e12d6313-f094-484d-9bb7-7d232cc2eea3",
+      "server": "a.webcraft-lab.org",
+      "server_port": 9446,
+      "uuid": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
       "tls": {
         "enabled": true,
-        "server_name": "fr.jetstoreapp.ru",
+        "server_name": "a.webcraft-lab.org",
         "reality": {
           "enabled": true,
-          "public_key": "II6g_b8VD3GRIVy5rsIhui9oc56SRFjq0AfLKqgEYFQ",
-          "short_id": "0674c5dab1c736cd"
+          "public_key": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
+          "short_id": "cd02457b7409923f"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | 🌐 | [*CIDR]",
+      "type": "vless",
+      "server": "168.113.180.81",
+      "server_port": 443,
+      "uuid": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+      "tls": {
+        "enabled": true,
+        "server_name": "id.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
       }
     },
     {
@@ -91,7 +115,7 @@
         "server_name": "d.nehtar.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -103,67 +127,45 @@
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇬🇧 United Kingdom | [*CIDR]-2",
       "type": "vless",
-      "server": "196.240.125.237",
-      "server_port": 8443,
-      "uuid": "6b79c862-21da-4a27-aba4-40a08d4a5464",
-      "flow": "xtls-rprx-vision",
+      "server": "a.webcraft-lab.org",
+      "server_port": 9446,
+      "uuid": "fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241",
       "tls": {
         "enabled": true,
-        "server_name": "api-v1-6b18bb8f.sirius.com.de",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "a.webcraft-lab.org",
+        "reality": {
+          "enabled": true,
+          "public_key": "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ",
+          "short_id": "cd02457b7409923f"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": "🇫🇮 Finland | 🌐 | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]-2",
       "type": "vless",
-      "server": "ss.bb.dopus.club",
+      "server": "95.129.236.149",
       "server_port": 443,
-      "uuid": "490a0a86-65d5-49ce-9770-6badbcd0efa2",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "id.vk.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        },
+        "server_name": "d.nehtar.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "vless-grpc-reality"
-      }
-    },
-    {
-      "tag": "🇮🇹 Italy | [*CIDR] VK",
-      "type": "vless",
-      "server": "217.16.31.193",
-      "server_port": 443,
-      "uuid": "5788c099-b46c-470b-b984-11a31a67ac64",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "mxc.mtmajestic.space",
-        "reality": {
-          "enabled": true,
-          "public_key": "aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk",
-          "short_id": ""
+        "type": "ws",
+        "headers": {
+          "Host": "d.nehtar.ru"
         },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
       }
     }
   ],
