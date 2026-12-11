@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]-2",
-        "🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]-3",
-        "🇩🇪 Germany [*CIDR]"
+        "🇧🇾 Belarus | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR] VK",
+        "🇬🇧 United Kingdom | [*CIDR] VK",
+        "🇯🇵 Japan [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,49 +51,45 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]-2",
-        "🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]-3",
-        "🇩🇪 Germany [*CIDR]"
+        "🇧🇾 Belarus | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR] VK",
+        "🇬🇧 United Kingdom | [*CIDR] VK",
+        "🇯🇵 Japan [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]",
+      "tag": "🇧🇾 Belarus | [*CIDR]",
       "type": "vless",
-      "server": "37.9.4.138",
+      "server": "89.232.177.203",
       "server_port": 443,
-      "uuid": "0b3f63ee-c1ba-4832-96b8-92a526c53bb5",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "png.createsomepictures.online",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "by2.nfnpx.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8",
+          "short_id": "105c8ced5e3ffd65"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]-2",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "185.178.208.167",
+      "server": "95.129.236.149",
       "server_port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "inetdostup.com",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "d.nehtar.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
@@ -102,20 +98,41 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "s677777.autokupol.ru"
+          "Host": "d.nehtar.ru"
         },
-        "path": "/api/v2/stream"
+        "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇨🇦 🇸🇪 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
       "type": "vless",
-      "server": "45.95.203.214",
-      "server_port": 8443,
-      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb",
+      "server": "185.86.145.66",
+      "server_port": 7443,
+      "uuid": "5e58ddd9-8007-4644-b984-0139279838b0",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "v9-eim.pages.dev",
+        "server_name": "s1.cdnguard.org",
+        "reality": {
+          "enabled": true,
+          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
+          "short_id": "f7d9e9a2e78e9a17"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 United Kingdom | [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.79",
+      "server_port": 443,
+      "uuid": "5e58ddd9-8007-4644-b984-0139279838b0",
+      "tls": {
+        "enabled": true,
+        "server_name": "planmark.pro",
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -124,55 +141,30 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "v9-eim.pages.dev"
+          "Host": "planmark.pro"
         },
-        "path": "/"
+        "path": "/checkout/step/NQ0Nbf7xA3_m"
       }
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]-3",
+      "tag": "🇯🇵 Japan [*CIDR] VK",
       "type": "vless",
-      "server": "de.questlobby.com",
-      "server_port": 443,
-      "uuid": "f47b9a05-6332-4d86-83f1-448b38319eb0",
+      "server": "89.208.196.130",
+      "server_port": 7447,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
+        "server_name": "www.oracle.com",
+        "reality": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/flow/"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany [*CIDR]",
-      "type": "vless",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
-      "tls": {
-        "enabled": true,
-        "server_name": "inetdostup.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "s677777.autokupol.ru"
+          "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
+          "short_id": "c643a34162d37587"
         },
-        "path": "/api/v2/stream"
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
       }
     }
   ],

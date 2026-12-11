@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]-2",
-        "🇱🇹 Lithuania [*CIDR]",
-        "🇱🇹 Lithuania [*CIDR]-2",
-        "🇩🇪 Germany | [*CIDR]-3"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇯🇵 Japan | [*CIDR] VK",
+        "🇧🇾 Belarus | [*CIDR]",
+        "🇯🇵 Japan [*CIDR] VK",
+        "🇵🇱 Poland | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,27 +51,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]-2",
-        "🇱🇹 Lithuania [*CIDR]",
-        "🇱🇹 Lithuania [*CIDR]-2",
-        "🇩🇪 Germany | [*CIDR]-3"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇯🇵 Japan | [*CIDR] VK",
+        "🇧🇾 Belarus | [*CIDR]",
+        "🇯🇵 Japan [*CIDR] VK",
+        "🇵🇱 Poland | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "185.178.208.167",
+      "server": "95.129.236.149",
       "server_port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
-        "server_name": "inetdostup.com",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "d.nehtar.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
@@ -80,101 +77,93 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "s677777.autokupol.ru"
+          "Host": "d.nehtar.ru"
         },
-        "path": "/api/v2/stream"
+        "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
       }
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]-2",
+      "tag": "🇯🇵 Japan | [*CIDR] VK",
       "type": "vless",
-      "server": "37.9.4.138",
-      "server_port": 443,
-      "uuid": "0b3f63ee-c1ba-4832-96b8-92a526c53bb5",
+      "server": "89.208.196.130",
+      "server_port": 7447,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "png.createsomepictures.online",
+        "server_name": "www.oracle.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
+          "short_id": "c643a34162d37587"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
-      "tag": "🇱🇹 Lithuania [*CIDR]",
+      "tag": "🇧🇾 Belarus | [*CIDR]",
       "type": "vless",
-      "server": "main.skelmoridianservice.com",
+      "server": "89.232.177.203",
       "server_port": 443,
-      "uuid": "58b3a7e0-e709-4241-a55a-837616735601",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.velunatrixes.com",
+        "server_name": "by2.nfnpx.online",
         "reality": {
           "enabled": true,
-          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
-          "short_id": "a1b2c3d4e5f6a7b8"
+          "public_key": "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8",
+          "short_id": "105c8ced5e3ffd65"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 Japan [*CIDR] VK",
+      "type": "vless",
+      "server": "89.208.196.130",
+      "server_port": 7447,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
+          "short_id": "c643a34162d37587"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "moktana.net.v1.StreamService"
       }
     },
     {
-      "tag": "🇱🇹 Lithuania [*CIDR]-2",
+      "tag": "🇵🇱 Poland | [*CIDR]",
       "type": "vless",
-      "server": "200.169.185.28",
+      "server": "85.208.86.249",
       "server_port": 443,
-      "uuid": "58b3a7e0-e709-4241-a55a-837616735601",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.velunatrixes.com",
+        "server_name": "pl5.starmy.store",
         "reality": {
           "enabled": true,
-          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
-          "short_id": "a1b2c3d4e5f6a7b8"
+          "public_key": "qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8",
+          "short_id": "ae31864abedb1b6a"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "moktana.net.v1.StreamService"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | [*CIDR]-3",
-      "type": "vless",
-      "server": "91.215.43.114",
-      "server_port": 443,
-      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-      "tls": {
-        "enabled": true,
-        "server_name": "uplink.session.stream-stars.org",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "uplink.session.stream-stars.org"
-        },
-        "path": "/api/v4/media/stream/620b926127"
       }
     }
   ],
