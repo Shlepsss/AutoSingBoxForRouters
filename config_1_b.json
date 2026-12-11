@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 Sweden | 🌐 | [*CIDR]",
-        "🇸🇪 Sweden | 🌐 | [*CIDR]-2",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]-2",
-        "🇬🇧 United Kingdom | [*CIDR]"
+        "🇩🇪 Germany | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇱🇹 Lithuania [*CIDR]",
+        "🇱🇹 Lithuania [*CIDR]-2",
+        "🇩🇪 Germany | [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,124 +51,130 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 Sweden | 🌐 | [*CIDR]",
-        "🇸🇪 Sweden | 🌐 | [*CIDR]-2",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]-2",
-        "🇬🇧 United Kingdom | [*CIDR]"
+        "🇩🇪 Germany | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇱🇹 Lithuania [*CIDR]",
+        "🇱🇹 Lithuania [*CIDR]-2",
+        "🇩🇪 Germany | [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇸🇪 Sweden | 🌐 | [*CIDR]",
+      "tag": "🇩🇪 Germany | [*CIDR]",
       "type": "vless",
-      "server": "37.228.117.66",
+      "server": "185.178.208.167",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "flow": "xtls-rprx-vision",
+      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
       "tls": {
         "enabled": true,
-        "server_name": "city-notes.ru",
+        "server_name": "inetdostup.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "s677777.autokupol.ru"
+        },
+        "path": "/api/v2/stream"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]-2",
+      "type": "vless",
+      "server": "37.9.4.138",
+      "server_port": 443,
+      "uuid": "0b3f63ee-c1ba-4832-96b8-92a526c53bb5",
+      "tls": {
+        "enabled": true,
+        "server_name": "png.createsomepictures.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "tag": "🇱🇹 Lithuania [*CIDR]",
+      "type": "vless",
+      "server": "main.skelmoridianservice.com",
+      "server_port": 443,
+      "uuid": "58b3a7e0-e709-4241-a55a-837616735601",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.velunatrixes.com",
         "reality": {
           "enabled": true,
-          "public_key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "short_id": "0ce2fa2646efd228"
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
       }
     },
     {
-      "tag": "🇸🇪 Sweden | 🌐 | [*CIDR]-2",
+      "tag": "🇱🇹 Lithuania [*CIDR]-2",
       "type": "vless",
-      "server": "37.228.117.66",
+      "server": "200.169.185.28",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "flow": "xtls-rprx-vision",
+      "uuid": "58b3a7e0-e709-4241-a55a-837616735601",
       "tls": {
         "enabled": true,
-        "server_name": "city-notes.ru",
+        "server_name": "www.velunatrixes.com",
         "reality": {
           "enabled": true,
-          "public_key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "short_id": "0ce2fa2646efd228"
+          "public_key": "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4",
+          "short_id": "a1b2c3d4e5f6a7b8"
         },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]",
-      "type": "vless",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "122153a9-76e6-459e-a41c-415406cd9505",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-ingest.cyou",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "tochkacdn.top"
-        },
-        "path": "/static/collect/62da59037c30/"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-2",
-      "type": "vless",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "122153a9-76e6-459e-a41c-415406cd9505",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-ingest.cyou",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "tochkacdn.top"
-        },
-        "path": "/static/collect/62da59037c30/"
-      }
-    },
-    {
-      "tag": "🇬🇧 United Kingdom | [*CIDR]",
-      "type": "vless",
-      "server": "46.243.205.32",
-      "server_port": 443,
-      "uuid": "ae587558-e8d0-45da-bcd4-608b077955ea",
-      "tls": {
-        "enabled": true,
-        "server_name": "dvorkam.online",
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       },
       "transport": {
+        "type": "grpc",
+        "service_name": "moktana.net.v1.StreamService"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]-3",
+      "type": "vless",
+      "server": "91.215.43.114",
+      "server_port": 443,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "tls": {
+        "enabled": true,
+        "server_name": "uplink.session.stream-stars.org",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
         "type": "ws",
         "headers": {
-          "Host": "dvorkam.online"
+          "Host": "uplink.session.stream-stars.org"
         },
-        "path": "/cart/sync/cjXHtJS716lM"
+        "path": "/api/v4/media/stream/620b926127"
       }
     }
   ],

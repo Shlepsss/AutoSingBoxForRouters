@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 Sweden | 🌐 | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]-2",
-        "🇬🇧 United Kingdom | [*CIDR]",
-        "🇬🇧 United Kingdom | [*CIDR]-2"
+        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | 🌐 [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇩🇪 Germany | [*CIDR]-3",
+        "🇺🇸 United States | 🌐 [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,81 +51,70 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 Sweden | 🌐 | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]-2",
-        "🇬🇧 United Kingdom | [*CIDR]",
-        "🇬🇧 United Kingdom | [*CIDR]-2"
+        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | 🌐 [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇩🇪 Germany | [*CIDR]-3",
+        "🇺🇸 United States | 🌐 [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇸🇪 Sweden | 🌐 | [*CIDR]",
+      "tag": "🇩🇪 Germany | [*CIDR]",
       "type": "vless",
-      "server": "37.228.117.66",
+      "server": "de.questlobby.com",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "flow": "xtls-rprx-vision",
+      "uuid": "f47b9a05-6332-4d86-83f1-448b38319eb0",
       "tls": {
         "enabled": true,
-        "server_name": "city-notes.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-          "short_id": "0ce2fa2646efd228"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
-      "type": "vless",
-      "server": "130.49.175.88",
-      "server_port": 443,
-      "uuid": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-      "tls": {
-        "enabled": true,
-        "server_name": "h3-100.meshbeat.online",
         "alpn": [
-          "h3"
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/flow/"
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
+      "tag": "🇺🇸 United States | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "130.49.175.88",
+      "server": "ledger79.illustrates.help",
       "server_port": 443,
-      "uuid": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
+      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
       "tls": {
         "enabled": true,
-        "server_name": "h3-100.meshbeat.online",
+        "server_name": "ledger79.illustrates.help",
         "alpn": [
-          "h3"
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "ledger79.illustrates.help"
+        },
+        "path": "/api/ledger/v79-de"
       }
     },
     {
-      "tag": "🇬🇧 United Kingdom | [*CIDR]",
+      "tag": "🇩🇪 Germany | [*CIDR]-2",
       "type": "vless",
-      "server": "46.243.205.32",
+      "server": "91.215.43.114",
       "server_port": 443,
-      "uuid": "ae587558-e8d0-45da-bcd4-608b077955ea",
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
       "tls": {
         "enabled": true,
-        "server_name": "dvorkam.online",
+        "server_name": "uplink.session.stream-stars.org",
         "alpn": [
           "http/1.1"
         ],
@@ -137,34 +126,57 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "dvorkam.online"
+          "Host": "uplink.session.stream-stars.org"
         },
-        "path": "/cart/sync/cjXHtJS716lM"
+        "path": "/api/v4/media/stream/620b926127"
       }
     },
     {
-      "tag": "🇬🇧 United Kingdom | [*CIDR]-2",
+      "tag": "🇩🇪 Germany | [*CIDR]-3",
       "type": "vless",
-      "server": "46.243.205.32",
-      "server_port": 443,
-      "uuid": "ae587558-e8d0-45da-bcd4-608b077955ea",
+      "server": "151.248.116.172",
+      "server_port": 2055,
+      "uuid": "a0ab93d4-9e8b-4e1d-9ca7-5e3013e537e8",
       "tls": {
         "enabled": true,
-        "server_name": "dvorkam.online",
+        "server_name": "speed.sheyxvpn.shop",
         "alpn": [
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/",
+        "host": "speed.sheyxvpn.shop"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "notes128.gazette.help",
+      "server_port": 443,
+      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
         }
       },
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "dvorkam.online"
+          "Host": "notes128.gazette.help"
         },
-        "path": "/cart/sync/cjXHtJS716lM"
+        "path": "/api/notes/v128-de"
       }
     }
   ],

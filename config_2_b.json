@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 Finland | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]-2",
-        "🇬🇧 United Kingdom | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]-2"
+        "🇯🇵 Japan | [*CIDR] VK",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | 🌐 [*CIDR] VK",
+        "🇮🇱 Israel [*CIDR] VK",
+        "🇺🇸 United States | 🌐 [*CIDR] VK-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,24 +51,116 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]-2",
-        "🇬🇧 United Kingdom | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]-2"
+        "🇯🇵 Japan | [*CIDR] VK",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | 🌐 [*CIDR] VK",
+        "🇮🇱 Israel [*CIDR] VK",
+        "🇺🇸 United States | 🌐 [*CIDR] VK-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": "🇯🇵 Japan | [*CIDR] VK",
       "type": "vless",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "122153a9-76e6-459e-a41c-415406cd9505",
+      "server": "vk1.sparxiecn.com",
+      "server_port": 7447,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "edge-ingest.cyou",
+        "server_name": "www.oracle.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
+          "short_id": "c643a34162d37587"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]",
+      "type": "vless",
+      "server": "151.248.116.172",
+      "server_port": 2055,
+      "uuid": "a0ab93d4-9e8b-4e1d-9ca7-5e3013e537e8",
+      "tls": {
+        "enabled": true,
+        "server_name": "speed.sheyxvpn.shop",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/",
+        "host": "speed.sheyxvpn.shop"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "notes128.gazette.help",
+      "server_port": 443,
+      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-de"
+      }
+    },
+    {
+      "tag": "🇮🇱 Israel [*CIDR] VK",
+      "type": "vless",
+      "server": "37.139.32.36",
+      "server_port": 443,
+      "uuid": "1d9ca6ef-1cbd-4024-92ae-8aee194cd88e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl1.zipmarine.pro",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | 🌐 [*CIDR] VK-2",
+      "type": "vless",
+      "server": "notes128.gazette.help",
+      "server_port": 443,
+      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -77,92 +169,9 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "tochkacdn.top"
+          "Host": "notes128.gazette.help"
         },
-        "path": "/static/collect/62da59037c30/"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
-      "type": "vless",
-      "server": "130.49.175.88",
-      "server_port": 443,
-      "uuid": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-      "tls": {
-        "enabled": true,
-        "server_name": "h3-100.meshbeat.online",
-        "alpn": [
-          "h3"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
-      "type": "vless",
-      "server": "130.49.175.82",
-      "server_port": 443,
-      "uuid": "5a65c79c-13b4-41ea-ad5b-6c8b784b3e62",
-      "tls": {
-        "enabled": true,
-        "server_name": "h3-98.meshbeat.online",
-        "alpn": [
-          "h3"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇬🇧 United Kingdom | [*CIDR]",
-      "type": "vless",
-      "server": "46.243.205.32",
-      "server_port": 443,
-      "uuid": "ae587558-e8d0-45da-bcd4-608b077955ea",
-      "tls": {
-        "enabled": true,
-        "server_name": "dvorkam.online",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "dvorkam.online"
-        },
-        "path": "/cart/sync/cjXHtJS716lM"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-2",
-      "type": "vless",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "122153a9-76e6-459e-a41c-415406cd9505",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-ingest.cyou",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "tochkacdn.top"
-        },
-        "path": "/static/collect/62da59037c30/"
+        "path": "/api/notes/v128-de"
       }
     }
   ],
