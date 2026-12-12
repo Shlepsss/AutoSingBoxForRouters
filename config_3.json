@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 Japan [*CIDR] VK",
+        "🇯🇵 Japan | [*CIDR] VK",
+        "🇯🇵 Japan | [*CIDR] VK-2",
         "🇮🇱 Israel | [*CIDR] VK",
         "🇮🇱 Israel | [*CIDR] VK-2",
-        "🇮🇱 Israel [*CIDR] VK",
-        "🇮🇱 Israel | [*CIDR] VK-3"
+        "🇮🇱 Israel [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,17 +51,38 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 Japan [*CIDR] VK",
+        "🇯🇵 Japan | [*CIDR] VK",
+        "🇯🇵 Japan | [*CIDR] VK-2",
         "🇮🇱 Israel | [*CIDR] VK",
         "🇮🇱 Israel | [*CIDR] VK-2",
-        "🇮🇱 Israel [*CIDR] VK",
-        "🇮🇱 Israel | [*CIDR] VK-3"
+        "🇮🇱 Israel [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇯🇵 Japan [*CIDR] VK",
+      "tag": "🇯🇵 Japan | [*CIDR] VK",
+      "type": "vless",
+      "server": "vk1.sparxiecn.com",
+      "server_port": 7447,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "6-REVWq51xr9OwJAE4VlW98QvZN9NCYe3BK5RKd7YBw",
+          "short_id": "c643a34162d37587"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 Japan | [*CIDR] VK-2",
       "type": "vless",
       "server": "89.208.196.130",
       "server_port": 7447,
@@ -84,9 +105,9 @@
     {
       "tag": "🇮🇱 Israel | [*CIDR] VK",
       "type": "vless",
-      "server": "37.139.32.36",
+      "server": "pl1.zipmarine.pro",
       "server_port": 443,
-      "uuid": "1d9ca6ef-1cbd-4024-92ae-8aee194cd88e",
+      "uuid": "b4ff2055-e1df-42ac-be03-da1aa96bceb5",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -97,24 +118,20 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       }
     },
     {
       "tag": "🇮🇱 Israel | [*CIDR] VK-2",
       "type": "vless",
-      "server": "37.139.32.36",
+      "server": "pl1.zipmarine.pro",
       "server_port": 443,
-      "uuid": "1d9ca6ef-1cbd-4024-92ae-8aee194cd88e",
+      "uuid": "b4ff2055-e1df-42ac-be03-da1aa96bceb5",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "pl1.zipmarine.pro",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "android"
@@ -124,9 +141,9 @@
     {
       "tag": "🇮🇱 Israel [*CIDR] VK",
       "type": "vless",
-      "server": "37.139.32.36",
+      "server": "pl1.zipmarine.pro",
       "server_port": 443,
-      "uuid": "1d9ca6ef-1cbd-4024-92ae-8aee194cd88e",
+      "uuid": "b4ff2055-e1df-42ac-be03-da1aa96bceb5",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -137,23 +154,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇱 Israel | [*CIDR] VK-3",
-      "type": "vless",
-      "server": "37.139.32.36",
-      "server_port": 443,
-      "uuid": "1d9ca6ef-1cbd-4024-92ae-8aee194cd88e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl1.zipmarine.pro",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "edge"
         }
       }
     }

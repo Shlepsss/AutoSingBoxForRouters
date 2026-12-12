@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇾 Belarus | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR] VK",
-        "🇬🇧 United Kingdom | [*CIDR] VK",
-        "🇯🇵 Japan [*CIDR] VK"
+        "🇯🇵 Japan [*CIDR] VK",
+        "🌐 Anycast-IP | 🇩🇪 🇸🇪 [*CIDR]",
+        "🇵🇱 Poland [*CIDR]",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK",
+        "🌐 Anycast-IP | 🇩🇪 🇸🇪 [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,100 +51,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇾 Belarus | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR] VK",
-        "🇬🇧 United Kingdom | [*CIDR] VK",
-        "🇯🇵 Japan [*CIDR] VK"
+        "🇯🇵 Japan [*CIDR] VK",
+        "🌐 Anycast-IP | 🇩🇪 🇸🇪 [*CIDR]",
+        "🇵🇱 Poland [*CIDR]",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK",
+        "🌐 Anycast-IP | 🇩🇪 🇸🇪 [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
-    },
-    {
-      "tag": "🇧🇾 Belarus | [*CIDR]",
-      "type": "vless",
-      "server": "89.232.177.203",
-      "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "by2.nfnpx.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8",
-          "short_id": "105c8ced5e3ffd65"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "95.129.236.149",
-      "server_port": 443,
-      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
-      "tls": {
-        "enabled": true,
-        "server_name": "d.nehtar.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "d.nehtar.ru"
-        },
-        "path": "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
-      "type": "vless",
-      "server": "185.86.145.66",
-      "server_port": 7443,
-      "uuid": "5e58ddd9-8007-4644-b984-0139279838b0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "s1.cdnguard.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
-          "short_id": "f7d9e9a2e78e9a17"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇬🇧 United Kingdom | [*CIDR] VK",
-      "type": "vless",
-      "server": "185.86.145.79",
-      "server_port": 443,
-      "uuid": "5e58ddd9-8007-4644-b984-0139279838b0",
-      "tls": {
-        "enabled": true,
-        "server_name": "planmark.pro",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "planmark.pro"
-        },
-        "path": "/checkout/step/NQ0Nbf7xA3_m"
-      }
     },
     {
       "tag": "🇯🇵 Japan [*CIDR] VK",
@@ -163,7 +77,76 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇸🇪 [*CIDR]",
+      "type": "vless",
+      "server": "87.228.32.188",
+      "server_port": 443,
+      "uuid": "6a372143-4382-428c-863b-1c74a032f2a4",
+      "tls": {
+        "enabled": true,
+        "server_name": "3.fan-video.study",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇵🇱 Poland [*CIDR]",
+      "type": "vless",
+      "server": "178.170.177.238",
+      "server_port": 443,
+      "uuid": "f74514f6-6e00-4952-8e31-b6a619f1900f",
+      "tls": {
+        "enabled": true,
+        "server_name": "mama542.baklajann.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR] VK",
+      "type": "vless",
+      "server": "90.156.218.126",
+      "server_port": 18563,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc",
+          "short_id": "89e0494514ec"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇸🇪 [*CIDR]-2",
+      "type": "vless",
+      "server": "87.228.32.188",
+      "server_port": 443,
+      "uuid": "6a372143-4382-428c-863b-1c74a032f2a4",
+      "tls": {
+        "enabled": true,
+        "server_name": "3.fan-video.study",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }
