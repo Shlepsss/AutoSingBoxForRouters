@@ -34,13 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 Russia [*CIDR]",
-        "🇵🇱 Poland | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]",
-        "🇷🇺 Russia [*CIDR]-2",
-        "🇷🇺 Russia [*CIDR]-3",
-        "🌐 Anycast-IP | 🇦🇿 [*CIDR]",
-        "🇷🇺 Russia [*CIDR]-4"
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇫🇷 France | [*CIDR]",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇸🇬 Singapore [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -53,73 +51,65 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 Russia [*CIDR]",
-        "🇵🇱 Poland | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]",
-        "🇷🇺 Russia [*CIDR]-2",
-        "🇷🇺 Russia [*CIDR]-3",
-        "🌐 Anycast-IP | 🇦🇿 [*CIDR]",
-        "🇷🇺 Russia [*CIDR]-4"
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇫🇷 France | [*CIDR]",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇸🇬 Singapore [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇷🇺 Russia [*CIDR]",
+      "tag": "🇫🇮 Finland [*CIDR] VK",
       "type": "vless",
-      "server": "87.242.94.131",
+      "server": "notes128.gazette.help",
       "server_port": 443,
-      "uuid": "0082ebba-1f43-41f6-a603-89ca050b6fc9",
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": {
         "enabled": true,
-        "server_name": "www.teplomontag.xyz",
+        "server_name": "notes128.gazette.help",
         "alpn": [
           "http/1.1"
         ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "www.teplomontag.xyz"
-        },
-        "path": "/checkout/step/mO68knIaNX70"
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland | [*CIDR]",
-      "type": "vless",
-      "server": "189.74.116.19",
-      "server_port": 443,
-      "uuid": "e37c7460-0d52-4c47-bc4e-930aa4d933b4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api.vistulamap.cc",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
         "utls": {
           "enabled": true,
           "fingerprint": "android"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
       }
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
-      "server": "189.74.106.195",
+      "server": "ru-nltw1.wemakecode.ru",
       "server_port": 443,
-      "uuid": "e37c7460-0d52-4c47-bc4e-930aa4d933b4",
+      "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
+      "tls": {
+        "enabled": true,
+        "server_name": "ru-nltw1.wemakecode.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷 France | [*CIDR]",
+      "type": "vless",
+      "server": "189.74.117.21",
+      "server_port": 443,
+      "uuid": "43cc896f-b530-48f9-9232-349b5b3d5e5f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "api.lindenfluss.top",
+        "server_name": "api.riveatlas.cc",
         "reality": {
           "enabled": true,
           "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
@@ -127,102 +117,52 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "🇷🇺 Russia [*CIDR]-2",
+      "tag": "🇳🇴 Norway | [*CIDR]",
       "type": "vless",
-      "server": "87.242.94.131",
-      "server_port": 443,
-      "uuid": "0082ebba-1f43-41f6-a603-89ca050b6fc9",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
       "tls": {
         "enabled": true,
-        "server_name": "www.teplomontag.xyz",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
+        "server_name": "dl.google.com",
+        "reality": {
           "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "www.teplomontag.xyz"
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
         },
-        "path": "/checkout/step/mO68knIaNX70"
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia [*CIDR]-3",
-      "type": "vless",
-      "server": "87.242.94.131",
-      "server_port": 443,
-      "uuid": "0082ebba-1f43-41f6-a603-89ca050b6fc9",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.teplomontag.xyz",
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "www.teplomontag.xyz"
-        },
-        "path": "/checkout/step/mO68knIaNX70"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇦🇿 [*CIDR]",
-      "type": "vless",
-      "server": "95.129.234.108",
-      "server_port": 8443,
-      "uuid": "d86e6fda-e519-46ab-98eb-9ff9a9da5984",
-      "tls": {
-        "enabled": true,
-        "server_name": "rowan-quay.cdn.cachefleet.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
         "type": "grpc",
-        "service_name": "01ef4cdceb3b3439"
+        "service_name": "grpc-tunnel"
       }
     },
     {
-      "tag": "🇷🇺 Russia [*CIDR]-4",
+      "tag": "🇸🇬 Singapore [*CIDR]",
       "type": "vless",
-      "server": "87.242.94.131",
+      "server": "sgp-02.file-rkat.online",
       "server_port": 443,
-      "uuid": "0082ebba-1f43-41f6-a603-89ca050b6fc9",
+      "uuid": "b6bb120a-b681-43a4-a454-f9e2dcb435e2",
       "tls": {
         "enabled": true,
-        "server_name": "www.teplomontag.xyz",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "sgp-02.file-rkat.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "HixyY-AS5LDk3aPvdJq5xrMNjuQyECKgmFqo4wTAJjI",
+          "short_id": "965ca6458e75a20b"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "ios"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "www.teplomontag.xyz"
-        },
-        "path": "/checkout/step/mO68knIaNX70"
       }
     }
   ],
