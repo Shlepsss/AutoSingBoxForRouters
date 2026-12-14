@@ -35,10 +35,10 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 United States [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR] VK",
         "🇺🇸 United States [*CIDR] VK-2",
         "🇺🇸 United States [*CIDR] VK-3",
-        "🇫🇮 Finland [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK-4"
+        "🇫🇮 Finland | 🌐 [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -52,10 +52,10 @@
       "outbounds": [
         "auto",
         "🇺🇸 United States [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR] VK",
         "🇺🇸 United States [*CIDR] VK-2",
         "🇺🇸 United States [*CIDR] VK-3",
-        "🇫🇮 Finland [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK-4"
+        "🇫🇮 Finland | 🌐 [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -74,7 +74,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "ios"
         }
       },
       "transport": {
@@ -83,6 +83,31 @@
           "Host": "cedar74.tidecanvas.top"
         },
         "path": "/api/wash/v74-de"
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | [*CIDR] VK",
+      "type": "vless",
+      "server": "37.139.40.128",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
       }
     },
     {
@@ -99,7 +124,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -124,7 +149,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -136,7 +161,7 @@
       }
     },
     {
-      "tag": "🇫🇮 Finland [*CIDR] VK",
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
       "type": "vless",
       "server": "notes128.gazette.help",
       "server_port": 443,
@@ -149,7 +174,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -158,31 +183,6 @@
           "Host": "notes128.gazette.help"
         },
         "path": "/api/notes/v128-fi"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR] VK-4",
-      "type": "vless",
-      "server": "146.185.242.74",
-      "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cedar74.tidecanvas.top",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "cedar74.tidecanvas.top"
-        },
-        "path": "/api/wash/v74-de"
       }
     }
   ],
