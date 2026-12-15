@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 Finland | [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK",
-        "🇫🇮 Finland | [*CIDR] VK-2",
-        "🇫🇮 Finland | 🌐 [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK-2"
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN",
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇩🇪 Germany [*CIDR] VK",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
+        "🇩🇪 Germany [*CIDR] VK-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,17 +51,38 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 Finland | [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK",
-        "🇫🇮 Finland | [*CIDR] VK-2",
-        "🇫🇮 Finland | 🌐 [*CIDR] VK",
-        "🇺🇸 United States [*CIDR] VK-2"
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN",
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇩🇪 Germany [*CIDR] VK",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
+        "🇩🇪 Germany [*CIDR] VK-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR] VK",
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN",
+      "type": "vless",
+      "server": "46.243.234.230",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "burstwe.net",
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "burstwe.net"
+        },
+        "path": "/api/v2/events"
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland [*CIDR] VK",
       "type": "vless",
       "server": "notes128.gazette.help",
       "server_port": 443,
@@ -86,36 +107,11 @@
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR] VK",
-      "type": "vless",
-      "server": "cedar74.tidecanvas.top",
-      "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cedar74.tidecanvas.top",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "cedar74.tidecanvas.top"
-        },
-        "path": "/api/wash/v74-de"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR] VK-2",
+      "tag": "🇩🇪 Germany [*CIDR] VK",
       "type": "vless",
       "server": "37.139.40.128",
       "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "uuid": "e598c27d-3a29-4e29-83bb-58f0feb7a0c1",
       "tls": {
         "enabled": true,
         "server_name": "notes128.gazette.help",
@@ -124,7 +120,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -132,36 +128,36 @@
         "headers": {
           "Host": "notes128.gazette.help"
         },
-        "path": "/api/notes/v128-fi"
+        "path": "/api/notes/v128-de"
       }
     },
     {
-      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
       "type": "vless",
-      "server": "notes128.gazette.help",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "server": "46.243.232.222",
+      "server_port": 2053,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
       "tls": {
         "enabled": true,
-        "server_name": "notes128.gazette.help",
+        "server_name": "scarletlagoon.com",
         "alpn": [
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "notes128.gazette.help"
+          "Host": "scarletlagoon.com"
         },
-        "path": "/api/notes/v128-fi"
+        "path": "/api/v1/updates"
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR] VK-2",
+      "tag": "🇩🇪 Germany [*CIDR] VK-2",
       "type": "vless",
       "server": "146.185.242.74",
       "server_port": 443,
@@ -174,7 +170,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         }
       },
       "transport": {

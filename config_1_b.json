@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🇹🇷 Turkey [*CIDR]",
-        "🇸🇬 Singapore [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇫🇮 Finland | [*CIDR] VK"
+        "🇩🇪 Germany [*CIDR]",
+        "🌐 Anycast-IP | 🇦🇹 🇬🇧 [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]-2",
+        "🇩🇪 Germany [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,102 +51,85 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🇹🇷 Turkey [*CIDR]",
-        "🇸🇬 Singapore [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇫🇮 Finland | [*CIDR] VK"
+        "🇩🇪 Germany [*CIDR]",
+        "🌐 Anycast-IP | 🇦🇹 🇬🇧 [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]-2",
+        "🇩🇪 Germany [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇩🇪 Germany [*CIDR]",
       "type": "vless",
-      "server": "72.56.245.92",
+      "server": "188.225.77.75",
       "server_port": 443,
-      "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
+      "uuid": "c94c07eb-8bb1-43b0-ba33-88f0b0e89a7b",
       "tls": {
         "enabled": true,
-        "server_name": "ru-nltw1.wemakecode.ru",
+        "server_name": "kk-22542220.testkknegr.online",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vlgrpc"
       }
     },
     {
-      "tag": "🇹🇷 Turkey [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇦🇹 🇬🇧 [*CIDR]",
       "type": "vless",
-      "server": "turk-04.file-rkat.online",
+      "server": "168.113.187.116",
       "server_port": 443,
-      "uuid": "b6bb120a-b681-43a4-a454-f9e2dcb435e2",
-      "tls": {
-        "enabled": true,
-        "server_name": "turk-04.file-rkat.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI",
-          "short_id": "c662ca5c26ebe0cc"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 Singapore [*CIDR]",
-      "type": "vless",
-      "server": "sgp-02.file-rkat.online",
-      "server_port": 443,
-      "uuid": "b6bb120a-b681-43a4-a454-f9e2dcb435e2",
-      "tls": {
-        "enabled": true,
-        "server_name": "sgp-02.file-rkat.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "HixyY-AS5LDk3aPvdJq5xrMNjuQyECKgmFqo4wTAJjI",
-          "short_id": "965ca6458e75a20b"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]",
-      "type": "vless",
-      "server": "45.128.131.6",
-      "server_port": 443,
-      "uuid": "e6233a37-2b77-4742-979a-24b2d51529f5",
+      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "api.ashfieldatlas.top",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
+        "server_name": "files.vpvi.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR] VK",
+      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "notes128.gazette.help",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "server": "72.56.243.30",
+      "server_port": 25566,
+      "uuid": "ab1cd3b1-db08-4088-9a1a-c4de97a62789",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "notes128.gazette.help",
+        "server_name": "kookas.fi",
+        "reality": {
+          "enabled": true,
+          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+          "short_id": "43dcff53849b81e6"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | 🌐 [*CIDR]-2",
+      "type": "vless",
+      "server": "72.56.238.135",
+      "server_port": 443,
+      "uuid": "d4aa1277-4763-40ca-9f8e-aac23dd09f34",
+      "tls": {
+        "enabled": true,
+        "server_name": "cobblestone.merlano.monster",
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
@@ -154,11 +137,33 @@
         }
       },
       "transport": {
+        "type": "grpc",
+        "service_name": "glush.de5.v1"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR] VK",
+      "type": "vless",
+      "server": "cedar74.tidecanvas.top",
+      "server_port": 443,
+      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+      "tls": {
+        "enabled": true,
+        "server_name": "cedar74.tidecanvas.top",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
         "type": "ws",
         "headers": {
-          "Host": "notes128.gazette.help"
+          "Host": "cedar74.tidecanvas.top"
         },
-        "path": "/api/notes/v128-fi"
+        "path": "/api/wash/v74-de"
       }
     }
   ],

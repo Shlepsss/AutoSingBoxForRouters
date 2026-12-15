@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇯🇵 Japan [*CIDR]",
-        "🇵🇱 Poland | 🌐 [*CIDR]",
-        "🇵🇱 Poland | 🌐 [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]"
+        "🌐 Anycast-IP | 🇦🇹 🇬🇧 [*CIDR]",
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇩🇪 Germany [*CIDR] VK",
+        "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]",
+        "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,63 +51,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇯🇵 Japan [*CIDR]",
-        "🇵🇱 Poland | 🌐 [*CIDR]",
-        "🇵🇱 Poland | 🌐 [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]"
+        "🌐 Anycast-IP | 🇦🇹 🇬🇧 [*CIDR]",
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇩🇪 Germany [*CIDR] VK",
+        "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]",
+        "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇦🇹 🇬🇧 [*CIDR]",
       "type": "vless",
-      "server": "72.56.245.92",
+      "server": "168.113.187.116",
       "server_port": 443,
-      "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru-nltw1.wemakecode.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇯🇵 Japan [*CIDR]",
-      "type": "vless",
-      "server": "188.120.225.85",
-      "server_port": 41448,
-      "uuid": "3f65c8c2-43e1-4552-89f1-912fa683ad41",
+      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.booking.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I",
-          "short_id": "09f696119a54ea3c"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "178.170.177.61",
-      "server_port": 443,
-      "uuid": "781cdc1d-dc23-4025-8438-3c40d10d6457",
-      "tls": {
-        "enabled": true,
-        "server_name": "51.baklajann.ru",
+        "server_name": "files.vpvi.store",
         "alpn": [
-          "h3",
-          "h2",
           "http/1.1"
         ],
         "utls": {
@@ -117,43 +80,91 @@
       }
     },
     {
-      "tag": "🇵🇱 Poland | 🌐 [*CIDR]-2",
+      "tag": "🇫🇮 Finland [*CIDR] VK",
       "type": "vless",
-      "server": "178.170.177.61",
+      "server": "37.139.40.128",
       "server_port": 443,
-      "uuid": "781cdc1d-dc23-4025-8438-3c40d10d6457",
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": {
         "enabled": true,
-        "server_name": "51.baklajann.ru",
+        "server_name": "notes128.gazette.help",
         "alpn": [
-          "h3",
-          "h2",
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR] VK",
+      "type": "vless",
+      "server": "146.185.242.74",
+      "server_port": 443,
+      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+      "tls": {
+        "enabled": true,
+        "server_name": "cedar74.tidecanvas.top",
+        "utls": {
+          "enabled": true,
           "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "cedar74.tidecanvas.top"
+        },
+        "path": "/api/wash/v74-de"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]",
+      "type": "vless",
+      "server": "94.103.83.238",
+      "server_port": 443,
+      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rumicro426.grizpliz.am",
+        "reality": {
+          "enabled": true,
+          "public_key": "va5GjfWYXmPPoHdGXsh9OaVqDhkglGQwI25KUhjfCi4",
+          "short_id": "a5e6b09c34e9397f"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
         }
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]-2",
       "type": "vless",
-      "server": "45.128.131.6",
+      "server": "83.217.213.99",
       "server_port": 443,
-      "uuid": "e6233a37-2b77-4742-979a-24b2d51529f5",
+      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "api.ashfieldatlas.top",
+        "server_name": "rumicro574.richhoodfoc.com",
         "reality": {
           "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
+          "public_key": "aGwELnu1ODCqHDdPZ1rWMg4vbd-h2e5exYGl_-zfK2U",
+          "short_id": "cf3d1ff327749ad3"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       }
     }
