@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇹 Italy [*CIDR]",
-        "🇱🇹 Lithuania [*CIDR]",
-        "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]"
+        "🇵🇱 Poland [*CIDR]",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "🇯🇵 Japan [*CIDR]",
+        "🇦🇱 Albania [*CIDR]",
+        "🇮🇪 Ireland [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,115 +51,125 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇹 Italy [*CIDR]",
-        "🇱🇹 Lithuania [*CIDR]",
-        "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]"
+        "🇵🇱 Poland [*CIDR]",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "🇯🇵 Japan [*CIDR]",
+        "🇦🇱 Albania [*CIDR]",
+        "🇮🇪 Ireland [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇮🇹 Italy [*CIDR]",
+      "tag": "🇵🇱 Poland [*CIDR]",
       "type": "vless",
-      "server": "r2bs.waterof.shop",
+      "server": "5.129.198.91",
       "server_port": 443,
-      "uuid": "86b61e5b-fc55-45cc-841f-3fc63797e0e7",
-      "flow": "xtls-rprx-vision",
+      "uuid": "ea6efc82-613f-4ca2-aa7e-80cd5b6c69e2",
       "tls": {
         "enabled": true,
-        "server_name": "it.waterof.shop",
+        "server_name": "max.ru",
         "reality": {
           "enabled": true,
-          "public_key": "HWrccq4xfZNnkdwL3C1aIh_zBxa2gT7IrfcNaqZZBRo",
-          "short_id": "aa87508adcd5eff5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇱🇹 Lithuania [*CIDR]",
-      "type": "vless",
-      "server": "app-sh-8.worlds-aii-agents.com",
-      "server_port": 443,
-      "uuid": "08af031d-a1a8-4e1c-be3b-f99c89d428b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "assets-sh-8.worlds-aii-agents.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "KPbYXbf4MkdHRYm-J9eppDfu1dsMK3DN0zTed69Bimw",
-          "short_id": "c1f4f0440051d708"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "randomized"
-        }
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇭🇳 🇳🇱 [*CIDR]",
-      "type": "vless",
-      "server": "138.16.176.31",
-      "server_port": 443,
-      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "rumicro406.grizpliz.am",
-        "reality": {
-          "enabled": true,
-          "public_key": "jjd17t3-in0dZPUGrqytFb2z5yOGFfe-mDbNcVPBbV8",
-          "short_id": "09edfc593202fda6"
+          "public_key": "ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4",
+          "short_id": "e586ab4cb26fd3ab"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vosk-grpc"
       }
     },
     {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
       "type": "vless",
-      "server": "xsru2.freeddns.org",
+      "server": "notes128.gazette.help",
       "server_port": 443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": {
         "enabled": true,
-        "server_name": "xsru2.freeddns.org",
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         }
       },
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "xsru2.freeddns.org"
+          "Host": "notes128.gazette.help"
         },
-        "path": "/wsru"
+        "path": "/api/notes/v128-fi"
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇯🇵 Japan [*CIDR]",
       "type": "vless",
-      "server": "ru-nltw1.wemakecode.ru",
-      "server_port": 443,
-      "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
+      "server": "188.120.225.85",
+      "server_port": 41448,
+      "uuid": "3f65c8c2-43e1-4552-89f1-912fa683ad41",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ru-nltw1.wemakecode.ru",
+        "server_name": "www.booking.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I",
+          "short_id": "09f696119a54ea3c"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇱 Albania [*CIDR]",
+      "type": "vless",
+      "server": "153.80.254.12",
+      "server_port": 443,
+      "uuid": "e777327e-b885-4aba-9a4f-e0d0fc0986fb",
+      "tls": {
+        "enabled": true,
+        "server_name": "f776ae32.al4.hopnode.icu",
+        "reality": {
+          "enabled": true,
+          "public_key": "Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik",
+          "short_id": "dc05dd1014774457"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       }
+    },
+    {
+      "tag": "🇮🇪 Ireland [*CIDR]",
+      "type": "vless",
+      "server": "russia-tcp.h1.vpnprime.ru",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

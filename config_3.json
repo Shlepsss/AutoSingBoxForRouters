@@ -36,9 +36,14 @@
       "outbounds": [
         "🇷🇺 Russia | 🌐 [*CIDR] CDN",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
-        "🇳🇱 The Netherlands [*CIDR] VK",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
-        "🇷🇺 Russia | 🌐 [*CIDR] CDN-4"
+        "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-7",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -53,9 +58,14 @@
         "auto",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
-        "🇳🇱 The Netherlands [*CIDR] VK",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
-        "🇷🇺 Russia | 🌐 [*CIDR] CDN-4"
+        "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
+        "🇷🇺 Russia | 🌐 [*CIDR] CDN-7",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -68,7 +78,10 @@
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "burstwe.net"
+        "server_name": "burstwe.net",
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "ws",
@@ -80,6 +93,109 @@
     },
     {
       "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
+      "type": "vless",
+      "server": "46.243.232.100",
+      "server_port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "warmgull.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
+      "type": "vless",
+      "server": "warmgull.com",
+      "server_port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "warmgull.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇮 [*CIDR] VK",
+      "type": "vless",
+      "server": "37.139.40.128",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "notes128.gazette.help",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
+      "type": "vless",
+      "server": "46.243.232.100",
+      "server_port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "warmgull.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
       "type": "vless",
       "server": "warmgull.com",
       "server_port": 2083,
@@ -94,25 +210,7 @@
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
-      "type": "vless",
-      "server": "185.86.147.204",
-      "server_port": 14443,
-      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
-      "tls": {
-        "enabled": true,
-        "server_name": "ras.rtkdvbr.cc"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "ras.rtkdvbr.cc"
-        },
-        "path": "/euapws"
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
       "type": "vless",
       "server": "46.243.232.222",
       "server_port": 2053,
@@ -137,17 +235,14 @@
       }
     },
     {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-7",
       "type": "vless",
       "server": "46.243.234.230",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "burstwe.net",
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "burstwe.net"
       },
       "transport": {
         "type": "ws",
@@ -155,6 +250,31 @@
           "Host": "burstwe.net"
         },
         "path": "/api/v2/events"
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
+      "type": "vless",
+      "server": "notes128.gazette.help",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
       }
     }
   ],
