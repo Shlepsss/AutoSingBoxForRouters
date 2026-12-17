@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇳🇱 The Netherlands [*CIDR]",
         "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR] VK",
-        "🇬🇧 United Kingdom [*CIDR]",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇮🇪 Ireland [*CIDR]"
+        "🇮🇪 Ireland [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]-2",
+        "🇮🇪 Ireland [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +51,36 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇳🇱 The Netherlands [*CIDR]",
         "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR] VK",
-        "🇬🇧 United Kingdom [*CIDR]",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇮🇪 Ireland [*CIDR]"
+        "🇮🇪 Ireland [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]-2",
+        "🇮🇪 Ireland [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "vless",
+      "server": "189.74.114.88",
+      "server_port": 443,
+      "uuid": "be54f849-d393-45c5-beaf-1da20e88ab54",
+      "tls": {
+        "enabled": true,
+        "server_name": "deltafiberline.top",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3e99d50d5740985d"
+      }
     },
     {
       "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
@@ -77,24 +99,45 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
+      "tag": "🇮🇪 Ireland [*CIDR]",
       "type": "vless",
-      "server": "sub-edge-07-1g.whitenw.net",
-      "server_port": 20004,
-      "uuid": "6768eb9f-48c7-456d-93ab-06dbd21bdce2",
+      "server": "russia-tcp.h1.vpnprime.ru",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
+      "type": "vless",
+      "server": "138.16.160.132",
+      "server_port": 443,
+      "uuid": "Fluffy_VPN-IrUwcGXw",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ligastavok.ru",
+        "server_name": "ya.ru",
         "reality": {
           "enabled": true,
-          "public_key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
-          "short_id": "f28145401b4f633a"
+          "public_key": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY",
+          "short_id": ""
         },
         "utls": {
           "enabled": true,
@@ -103,42 +146,7 @@
       }
     },
     {
-      "tag": "🇬🇧 United Kingdom [*CIDR]",
-      "type": "vless",
-      "server": "136.234.9.12",
-      "server_port": 55751,
-      "uuid": "251512ff-864f-5f97-a812-cf5a90cdc6c5",
-      "tls": {
-        "enabled": true,
-        "server_name": "9c3ba1g.uk1.hopnode.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "DHGkUUV5xIakBYQYkPhZh0YUkPP8ZBCxnnsh9J3xri8",
-          "short_id": "17ae1caee6c2d981"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "66.90.96.20",
-      "server_port": 443,
-      "uuid": "1b908f0c-0dc9-4c45-af22-e3e91a261e2d",
-      "tls": {
-        "enabled": true,
-        "server_name": "1b908f0c.wezen.download",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇪 Ireland [*CIDR]",
+      "tag": "🇮🇪 Ireland [*CIDR]-2",
       "type": "vless",
       "server": "russia-tcp.h1.vpnprime.ru",
       "server_port": 443,
