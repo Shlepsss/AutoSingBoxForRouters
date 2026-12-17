@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-        "🇮🇪 Ireland [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇮🇪 Ireland [*CIDR]-2"
+        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK",
+        "🇹🇷 Turkey | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK-2",
+        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,27 +51,74 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands [*CIDR]",
-        "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-        "🇮🇪 Ireland [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]-2",
-        "🇮🇪 Ireland [*CIDR]-2"
+        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK",
+        "🇹🇷 Turkey | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK-2",
+        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK",
       "type": "vless",
-      "server": "189.74.114.88",
+      "server": "90.156.218.248",
       "server_port": 443,
-      "uuid": "be54f849-d393-45c5-beaf-1da20e88ab54",
+      "uuid": "42d73cb9-aba1-480c-b2e0-240d99f30915",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "deltafiberline.top",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "prints.saimaaframes.org",
+        "reality": {
+          "enabled": true,
+          "public_key": "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk",
+          "short_id": "06ed416aa320c622"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 Turkey | [*CIDR]",
+      "type": "vless",
+      "server": "136.234.21.171",
+      "server_port": 58556,
+      "uuid": "6289c848-d920-4fc2-a965-756a988d1cf4",
+      "tls": {
+        "enabled": true,
+        "server_name": "e9da12g.de24.hopnode.icu",
+        "reality": {
+          "enabled": true,
+          "public_key": "rWhoozTOrxh6ZoODyHHtKEaCWPUP3snfynZp5P62nnk",
+          "short_id": "99e0099df39b25cc"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "2eab25483a33"
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway [*CIDR]",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -79,23 +126,23 @@
       },
       "transport": {
         "type": "grpc",
-        "service_name": "3e99d50d5740985d"
+        "service_name": "grpc-tunnel"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK-2",
       "type": "vless",
-      "server": "188.68.220.238",
+      "server": "90.156.218.248",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "uuid": "42d73cb9-aba1-480c-b2e0-240d99f30915",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tea-notes.online",
+        "server_name": "prints.saimaaframes.org",
         "reality": {
           "enabled": true,
-          "public_key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-          "short_id": "9b4763fb945788d6"
+          "public_key": "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk",
+          "short_id": "06ed416aa320c622"
         },
         "utls": {
           "enabled": true,
@@ -104,67 +151,25 @@
       }
     },
     {
-      "tag": "🇮🇪 Ireland [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK-3",
       "type": "vless",
-      "server": "russia-tcp.h1.vpnprime.ru",
+      "server": "185.86.144.239",
       "server_port": 443,
-      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
-      "tls": {
-        "enabled": true,
-        "server_name": "90ac46t.msk1.safetunn.shop",
-        "reality": {
-          "enabled": true,
-          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-          "short_id": "ec25ece1e3a2ca63"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
-      "type": "vless",
-      "server": "138.16.160.132",
-      "server_port": 443,
-      "uuid": "Fluffy_VPN-IrUwcGXw",
+      "uuid": "42d73cb9-aba1-480c-b2e0-240d99f30915",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ya.ru",
+        "server_name": "media.saimaaframes.org",
         "reality": {
           "enabled": true,
-          "public_key": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇪 Ireland [*CIDR]-2",
-      "type": "vless",
-      "server": "russia-tcp.h1.vpnprime.ru",
-      "server_port": 443,
-      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
-      "tls": {
-        "enabled": true,
-        "server_name": "90ac46t.msk1.safetunn.shop",
-        "reality": {
-          "enabled": true,
-          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-          "short_id": "ec25ece1e3a2ca63"
+          "public_key": "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk",
+          "short_id": "06ed416aa320c622"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "packet_encoding": "xudp"
+      }
     }
   ],
   "route": {
