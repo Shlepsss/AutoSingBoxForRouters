@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇷🇺 Russia | 🌐 [*CIDR] VK",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
-        "🇷🇺 Russia | 🌐 [*CIDR] VK",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-7",
@@ -56,11 +56,11 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇷🇺 Russia | 🌐 [*CIDR] VK",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
-        "🇷🇺 Russia | 🌐 [*CIDR] VK",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
         "🇷🇺 Russia | 🌐 [*CIDR] CDN-7",
@@ -71,7 +71,120 @@
       "interrupt_exist_connections": false
     },
     {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "smallyak.com"
+        },
+        "path": "/api/v2/events"
+      }
+    },
+    {
       "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN",
+      "type": "vless",
+      "server": "46.243.232.100",
+      "server_port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "warmgull.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
+      "type": "vless",
+      "server": "46.243.234.230",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "burstwe.net"
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "burstwe.net"
+        },
+        "path": "/api/v2/events"
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
+      "type": "vless",
+      "server": "warmgull.com",
+      "server_port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "warmgull.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
+      "type": "vless",
+      "server": "46.243.234.230",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "burstwe.net",
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "burstwe.net"
+        },
+        "path": "/api/v2/events"
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
+      "type": "vless",
+      "server": "46.243.232.100",
+      "server_port": 2083,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "warmgull.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
       "type": "vless",
       "server": "46.243.232.222",
       "server_port": 2053,
@@ -96,115 +209,6 @@
       }
     },
     {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-2",
-      "type": "vless",
-      "server": "46.243.232.100",
-      "server_port": 2083,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "warmgull.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-3",
-      "type": "vless",
-      "server": "46.243.234.230",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "burstwe.net",
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "burstwe.net"
-        },
-        "path": "/api/v2/events"
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-4",
-      "type": "vless",
-      "server": "warmgull.com",
-      "server_port": 2083,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "warmgull.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] VK",
-      "type": "vless",
-      "server": "smallyak.com",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "smallyak.com",
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "smallyak.com"
-        },
-        "path": "/api/v2/events"
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-5",
-      "type": "vless",
-      "server": "46.243.234.230",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "burstwe.net"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "burstwe.net"
-        },
-        "path": "/api/v2/events"
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-6",
-      "type": "vless",
-      "server": "46.243.232.100",
-      "server_port": 2083,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "warmgull.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-7",
       "type": "vless",
       "server": "46.243.232.100",
@@ -213,10 +217,6 @@
       "tls": {
         "enabled": true,
         "server_name": "warmgull.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -226,7 +226,7 @@
     {
       "tag": "🇷🇺 Russia | 🌐 [*CIDR] CDN-8",
       "type": "vless",
-      "server": "46.243.232.100",
+      "server": "warmgull.com",
       "server_port": 2083,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
@@ -241,7 +241,7 @@
     {
       "tag": "🇷🇺 Russia | 🌐 [*CIDR] VK-2",
       "type": "vless",
-      "server": "185.86.145.118",
+      "server": "smallyak.com",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {

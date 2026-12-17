@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
-        "🇮🇪 Ireland [*CIDR]",
         "🇫🇮 Finland | 🌐 [*CIDR] VK",
-        "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
-        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]-2"
+        "🇱🇾 Libya [*CIDR]",
+        "🇮🇪 Ireland [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇳🇴 Norway [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,32 +51,58 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
-        "🇮🇪 Ireland [*CIDR]",
         "🇫🇮 Finland | 🌐 [*CIDR] VK",
-        "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
-        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]-2"
+        "🇱🇾 Libya [*CIDR]",
+        "🇮🇪 Ireland [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇳🇴 Norway [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
       "type": "vless",
-      "server": "195.10.205.225",
-      "server_port": 8503,
-      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
-      "flow": "xtls-rprx-vision",
+      "server": "37.139.40.128",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": {
         "enabled": true,
-        "server_name": "tuzema.karzino-connected.com",
+        "server_name": "notes128.gazette.help",
         "alpn": [
-          "h2",
           "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "android"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "notes128.gazette.help"
+        },
+        "path": "/api/notes/v128-fi"
+      }
+    },
+    {
+      "tag": "🇱🇾 Libya [*CIDR]",
+      "type": "vless",
+      "server": "83.171.241.164",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "da1c91t.es2.hopnode.icu",
+        "reality": {
+          "enabled": true,
+          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
+          "short_id": "495b02e4ce9bacd3"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },
@@ -102,66 +128,48 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
+      "tag": "🇺🇸 United States [*CIDR]",
       "type": "vless",
-      "server": "37.139.40.128",
+      "server": "45.128.131.12",
       "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "tls": {
-        "enabled": true,
-        "server_name": "notes128.gazette.help",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "notes128.gazette.help"
-        },
-        "path": "/api/notes/v128-fi"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
-      "type": "vless",
-      "server": "37.139.40.128",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "tls": {
-        "enabled": true,
-        "server_name": "notes128.gazette.help",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "notes128.gazette.help"
-        },
-        "path": "/api/notes/v128-fi"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]-2",
-      "type": "vless",
-      "server": "195.10.205.225",
-      "server_port": 8503,
-      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
+      "uuid": "719fa6b7-d129-45e3-982d-a4f1300fdd4f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tuzema.karzino-connected.com",
+        "server_name": "volgadock.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway [*CIDR]",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
       }
     }
   ],
