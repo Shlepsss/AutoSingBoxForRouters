@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 Ireland [*CIDR]",
-        "🇱🇹 Lithuania | 🌐 [*CIDR]",
         "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-        "🇱🇻 Latvia | 🌐 [*CIDR]",
-        "🇫🇮 Finland [*CIDR] VK"
+        "🇳🇱 The Netherlands [*CIDR] VK",
+        "🇬🇧 United Kingdom [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🇮🇪 Ireland [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +51,91 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 Ireland [*CIDR]",
-        "🇱🇹 Lithuania | 🌐 [*CIDR]",
         "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-        "🇱🇻 Latvia | 🌐 [*CIDR]",
-        "🇫🇮 Finland [*CIDR] VK"
+        "🇳🇱 The Netherlands [*CIDR] VK",
+        "🇬🇧 United Kingdom [*CIDR]",
+        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🇮🇪 Ireland [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
+      "type": "vless",
+      "server": "188.68.220.238",
+      "server_port": 443,
+      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tea-notes.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
+          "short_id": "9b4763fb945788d6"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
+      "type": "vless",
+      "server": "sub-edge-07-1g.whitenw.net",
+      "server_port": 20004,
+      "uuid": "6768eb9f-48c7-456d-93ab-06dbd21bdce2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ligastavok.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "short_id": "f28145401b4f633a"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 United Kingdom [*CIDR]",
+      "type": "vless",
+      "server": "136.234.9.12",
+      "server_port": 55751,
+      "uuid": "251512ff-864f-5f97-a812-cf5a90cdc6c5",
+      "tls": {
+        "enabled": true,
+        "server_name": "9c3ba1g.uk1.hopnode.icu",
+        "reality": {
+          "enabled": true,
+          "public_key": "DHGkUUV5xIakBYQYkPhZh0YUkPP8ZBCxnnsh9J3xri8",
+          "short_id": "17ae1caee6c2d981"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
+      "type": "vless",
+      "server": "66.90.96.20",
+      "server_port": 443,
+      "uuid": "1b908f0c-0dc9-4c45-af22-e3e91a261e2d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1b908f0c.wezen.download",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
     },
     {
       "tag": "🇮🇪 Ireland [*CIDR]",
@@ -80,94 +157,6 @@
         }
       },
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇱🇹 Lithuania | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "157.22.192.234",
-      "server_port": 443,
-      "uuid": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.lamoda.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg",
-          "short_id": "14b06766e0c1d3b2"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 [*CIDR]",
-      "type": "vless",
-      "server": "188.68.220.238",
-      "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "tea-notes.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do",
-          "short_id": "9b4763fb945788d6"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇱🇻 Latvia | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "194.55.245.93",
-      "server_port": 443,
-      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lv-forward-test.chick-chirik.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
-          "short_id": "14cb261561314187"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland [*CIDR] VK",
-      "type": "vless",
-      "server": "37.139.40.128",
-      "server_port": 443,
-      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
-      "tls": {
-        "enabled": true,
-        "server_name": "notes128.gazette.help",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "notes128.gazette.help"
-        },
-        "path": "/api/notes/v128-fi"
-      }
     }
   ],
   "route": {
