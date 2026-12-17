@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
         "🇮🇪 Ireland [*CIDR]",
-        "🇳🇴 Norway [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK"
+        "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
+        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,35 +51,33 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
+        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
         "🇮🇪 Ireland [*CIDR]",
-        "🇳🇴 Norway [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK"
+        "🇫🇮 Finland | 🌐 [*CIDR] VK",
+        "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
+        "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]",
       "type": "vless",
-      "server": "72.56.238.135",
-      "server_port": 443,
-      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
+      "server": "195.10.205.225",
+      "server_port": 8503,
+      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cobblestone.merlano.monster",
+        "server_name": "tuzema.karzino-connected.com",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "glush.de5.v1"
       }
     },
     {
@@ -104,63 +102,39 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇳🇴 Norway [*CIDR]",
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK",
       "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "server": "37.139.40.128",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": {
         "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
+        "server_name": "notes128.gazette.help",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 [*CIDR] VK",
-      "type": "vless",
-      "server": "146.185.242.74",
-      "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cedar74.tidecanvas.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
         "type": "ws",
         "headers": {
-          "Host": "cedar74.tidecanvas.top"
+          "Host": "notes128.gazette.help"
         },
-        "path": "/api/wash/v74-de"
+        "path": "/api/notes/v128-fi"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 [*CIDR] VK",
+      "tag": "🇫🇮 Finland | 🌐 [*CIDR] VK-2",
       "type": "vless",
-      "server": "cedar74.tidecanvas.top",
+      "server": "37.139.40.128",
       "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
       "tls": {
         "enabled": true,
-        "server_name": "cedar74.tidecanvas.top",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "notes128.gazette.help",
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
@@ -169,9 +143,25 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "cedar74.tidecanvas.top"
+          "Host": "notes128.gazette.help"
         },
-        "path": "/api/wash/v74-de"
+        "path": "/api/notes/v128-fi"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇨🇦 🇳🇱 [*CIDR]-2",
+      "type": "vless",
+      "server": "195.10.205.225",
+      "server_port": 8503,
+      "uuid": "9360ee71-271c-40f2-9252-579aa5b5ccc5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tuzema.karzino-connected.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     }
   ],

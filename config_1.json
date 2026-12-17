@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]-2",
         "🇮🇪 Ireland [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR] VK",
-        "🇩🇪 Germany | 🌐 [*CIDR]-2"
+        "🇺🇸 United States [*CIDR]",
+        "🇨🇱 Chile [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,52 +51,42 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]-2",
         "🇮🇪 Ireland [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR] VK",
-        "🇩🇪 Germany | 🌐 [*CIDR]-2"
+        "🇺🇸 United States [*CIDR]",
+        "🇨🇱 Chile [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
-      "server": "sienna.merlano.monster",
+      "server": "109.196.102.70",
       "server_port": 443,
-      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
+      "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
       "tls": {
         "enabled": true,
-        "server_name": "sienna.merlano.monster",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "ru-nltw1.wemakecode.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sienna.merlano.monster"
-        },
-        "path": "/api/de4/stream"
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]-2",
       "type": "vless",
-      "server": "66.90.96.19",
+      "server": "ru-nltw1.wemakecode.ru",
       "server_port": 443,
-      "uuid": "f3748fc6-3d0f-4346-85cf-2be33d407465",
+      "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
       "tls": {
         "enabled": true,
-        "server_name": "f3748fc6.ferrin.uk",
+        "server_name": "ru-nltw1.wemakecode.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -122,35 +112,44 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
+      "tag": "🇺🇸 United States [*CIDR]",
       "type": "vless",
-      "server": "185.86.147.204",
-      "server_port": 14443,
-      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
-      "tls": {
-        "enabled": true,
-        "server_name": "ras.rtkdvbr.cc"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "ras.rtkdvbr.cc"
-        },
-        "path": "/euapws"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | 🌐 [*CIDR]-2",
-      "type": "vless",
-      "server": "72.56.238.135",
+      "server": "157.22.192.233",
       "server_port": 443,
-      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
+      "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lowland.moltex.click",
+        "server_name": "www.wildberries.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+          "short_id": "843f1527bf032568"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇱 Chile [*CIDR]",
+      "type": "vless",
+      "server": "5.182.4.113",
+      "server_port": 2117,
+      "uuid": "5d6d00c7-04b0-44f4-9393-15ccf1b1eb21",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "s3-msk.storage.bymsystems.uk",
+        "reality": {
+          "enabled": true,
+          "public_key": "_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo",
+          "short_id": "9141cf074f5a8f54"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }
