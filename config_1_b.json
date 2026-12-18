@@ -35,9 +35,9 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 Germany | [*CIDR]",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
+        "🇺🇸 United States | 🌐 | [*CIDR]",
         "🇳🇴 Norway [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
@@ -52,9 +52,9 @@
       "outbounds": [
         "auto",
         "🇩🇪 Germany | [*CIDR]",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
+        "🇺🇸 United States | 🌐 | [*CIDR]",
         "🇳🇴 Norway [*CIDR]"
       ],
       "default": "auto",
@@ -63,18 +63,55 @@
     {
       "tag": "🇩🇪 Germany | [*CIDR]",
       "type": "vless",
-      "server": "45.66.12.59",
-      "server_port": 10001,
-      "uuid": "5b422ca3-79c1-489e-bf54-f9cfa937749d",
-      "flow": "xtls-rprx-vision",
+      "server": "service.13sub.top",
+      "server_port": 8443,
+      "uuid": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
       "tls": {
         "enabled": true,
-        "server_name": "de1.seliora.ru",
+        "server_name": "www.ozon.ru",
         "reality": {
           "enabled": true,
-          "public_key": "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8",
-          "short_id": "7f3a9c1e5b8d2460"
+          "public_key": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
+          "short_id": "de4f7eb4c550e8dd"
         },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
@@ -82,68 +119,23 @@
       }
     },
     {
-      "tag": "🇳🇴 Norway | [*CIDR]",
+      "tag": "🇺🇸 United States | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | 🌐 | [*CIDR]",
-      "type": "vless",
-      "server": "135.106.211.202",
-      "server_port": 2053,
-      "uuid": "83dad086-2410-4b51-9327-4c9e79f255aa",
+      "server": "service.13sub.top",
+      "server_port": 2088,
+      "uuid": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "msk.2dsk.site",
+        "server_name": "www.ozon.ru",
         "reality": {
           "enabled": true,
-          "public_key": "ehuvJ4Bpi-ahi9AI5Z9Czox6Y_WxKAvqOzq8LRa6sUg",
-          "short_id": "50aa33fe34575744"
+          "public_key": "aOQg_YwR1Kv0F60Z132coDe5kD8nUaur1OSZKGO9NGc",
+          "short_id": "a899f920ee758000"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇬🇧 🇸🇪 | [*CIDR] VK",
-      "type": "vless",
-      "server": "90.156.218.248",
-      "server_port": 443,
-      "uuid": "42d73cb9-aba1-480c-b2e0-240d99f30915",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "prints.saimaaframes.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "D967HV2b-oug_wu-wsa86AWRGjHKYsoFIUADwdNqQkk",
-          "short_id": "06ed416aa320c622"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
         }
       }
     },
@@ -163,7 +155,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
