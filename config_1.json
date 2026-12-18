@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-        "🇩🇪 Germany | [*CIDR]",
         "🇧🇬 Bulgaria | [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇧🇬 Bulgaria [*CIDR] VK"
+        "🇧🇬 Bulgaria | [*CIDR] VK-2",
+        "🇺🇸 United States | [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇧🇬 Bulgaria [*CIDR] VK-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,49 +51,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-        "🇩🇪 Germany | [*CIDR]",
         "🇧🇬 Bulgaria | [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇧🇬 Bulgaria [*CIDR] VK"
+        "🇧🇬 Bulgaria | [*CIDR] VK-2",
+        "🇺🇸 United States | [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇧🇬 Bulgaria [*CIDR] VK-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
-    },
-    {
-      "tag": "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-      "type": "vless",
-      "server": "slimelk.com",
-      "server_port": 443,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "dearsail.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | [*CIDR]",
-      "type": "vless",
-      "server": "service.13sub.top",
-      "server_port": 8443,
-      "uuid": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ozon.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
-          "short_id": "de4f7eb4c550e8dd"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      }
     },
     {
       "tag": "🇧🇬 Bulgaria | [*CIDR] VK",
@@ -104,18 +69,14 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "safari"
         }
       }
     },
     {
-      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+      "tag": "🇧🇬 Bulgaria | [*CIDR] VK-2",
       "type": "vless",
       "server": "185.86.145.118",
       "server_port": 443,
@@ -123,14 +84,29 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | [*CIDR]",
+      "type": "vless",
+      "server": "usa2.vpndirect.net",
+      "server_port": 443,
+      "uuid": "47729307-45aa-44d8-bdca-5d5e061c54e9",
+      "tls": {
+        "enabled": true,
+        "server_name": "20hnkjdt90.usa2.vpndirect.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v1.segment.Nr-Tn3ezckqTa8zH.ts"
       }
     },
     {
@@ -142,13 +118,24 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria [*CIDR] VK-2",
+      "type": "vless",
+      "server": "slimelk.com",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
         }
       }
     }

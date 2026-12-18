@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇺🇸 United States | [*CIDR]-2",
         "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
-        "🇺🇸 United States | 🌐 | [*CIDR]",
-        "🇳🇴 Norway [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,58 +51,38 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇺🇸 United States | [*CIDR]-2",
         "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
-        "🇺🇸 United States | 🌐 | [*CIDR]",
-        "🇳🇴 Norway [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR]",
+      "tag": "🇺🇸 United States | [*CIDR]",
       "type": "vless",
-      "server": "service.13sub.top",
-      "server_port": 8443,
-      "uuid": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ozon.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "Bx2E8gshJ7qHrj24BxC8J5jsp4hGg6NU2x_ICaclogI",
-          "short_id": "de4f7eb4c550e8dd"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-      "type": "vless",
-      "server": "185.86.145.118",
+      "server": "usa2.vpndirect.net",
       "server_port": 443,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "uuid": "47729307-45aa-44d8-bdca-5d5e061c54e9",
       "tls": {
         "enabled": true,
-        "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1",
-          "h2"
-        ],
+        "server_name": "20hnkjdt90.usa2.vpndirect.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "ios"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v1.segment.Nr-Tn3ezckqTa8zH.ts"
       }
     },
     {
-      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
+      "tag": "🇧🇬 Bulgaria [*CIDR] VK",
       "type": "vless",
-      "server": "185.86.145.118",
+      "server": "slimelk.com",
       "server_port": 443,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
@@ -119,48 +99,58 @@
       }
     },
     {
-      "tag": "🇺🇸 United States | 🌐 | [*CIDR]",
+      "tag": "🇺🇸 United States | [*CIDR]-2",
       "type": "vless",
-      "server": "service.13sub.top",
-      "server_port": 2088,
-      "uuid": "69776f37-933a-40ab-b77b-cf13dd46f6d2",
-      "flow": "xtls-rprx-vision",
+      "server": "usa2.vpndirect.net",
+      "server_port": 443,
+      "uuid": "47729307-45aa-44d8-bdca-5d5e061c54e9",
       "tls": {
         "enabled": true,
-        "server_name": "www.ozon.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "aOQg_YwR1Kv0F60Z132coDe5kD8nUaur1OSZKGO9NGc",
-          "short_id": "a899f920ee758000"
-        },
+        "server_name": "20hnkjdt90.usa2.vpndirect.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc-tunnel"
+        "service_name": "v1.segment.Nr-Tn3ezckqTa8zH.ts"
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "type": "vless",
+      "server": "94.141.162.76",
+      "server_port": 4443,
+      "uuid": "8182a5f5-f32c-47de-ac38-010e8681d7cb",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-maps.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE",
+          "short_id": "3f645109a2aeec5c"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       }
     }
   ],
