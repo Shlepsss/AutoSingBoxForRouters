@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇳🇱 The Netherlands [*CIDR]",
         "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇫🇮 Finland | [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +51,32 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇳🇱 The Netherlands [*CIDR]",
         "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇫🇮 Finland | [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇺🇸 United States | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "type": "vless",
+      "server": "66.90.96.20",
+      "server_port": 443,
+      "uuid": "f00e12ff-78e6-4da6-8f4b-d07a47d67618",
+      "tls": {
+        "enabled": true,
+        "server_name": "f00e12ff.wezen.download",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
@@ -69,54 +87,18 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | 🌐 | [*CIDR]",
-      "type": "vless",
-      "server": "31.177.111.156",
-      "server_port": 443,
-      "uuid": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
-      "tls": {
-        "enabled": true,
-        "server_name": "31.177.111.156",
         "alpn": [
-          "http/1.1"
+          "http/1.1",
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "31.177.111.156"
-        },
-        "path": "/static/events/91b3d224a202/"
-      }
-    },
-    {
-      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-      "type": "vless",
-      "server": "185.86.145.118",
-      "server_port": 443,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "dearsail.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "android"
         }
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
       "type": "vless",
       "server": "kx7.pythonmakemigreat.wiki",
       "server_port": 8443,
@@ -131,28 +113,53 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "tag": "🇩🇪 Germany | [*CIDR]",
       "type": "vless",
-      "server": "r8.pythonmakemigreat.wiki",
-      "server_port": 8443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
+      "server": "189.74.106.150",
+      "server_port": 443,
+      "uuid": "e440fe74-cfdc-47ef-9c83-d36b27f41c0b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.study.golangwikito.cfd",
+        "server_name": "api.kieselgarten.top",
         "reality": {
           "enabled": true,
-          "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "short_id": ""
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | [*CIDR]",
+      "type": "vless",
+      "server": "136.234.21.166",
+      "server_port": 22436,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "tls": {
+        "enabled": true,
+        "server_name": "a67a39g.us14.garnetvale.icu",
+        "reality": {
+          "enabled": true,
+          "public_key": "S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs",
+          "short_id": "28b99a1914c6d218"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "27275890f08a"
       }
     }
   ],
