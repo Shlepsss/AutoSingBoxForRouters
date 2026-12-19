@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 United States | [*CIDR]",
-        "🇫🇷 France | [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇧🇬 Bulgaria | [*CIDR] VK",
-        "🇨🇿 Czechia | [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇵🇱 Poland | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,25 +51,47 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 United States | [*CIDR]",
-        "🇫🇷 France | [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇧🇬 Bulgaria | [*CIDR] VK",
-        "🇨🇿 Czechia | [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇵🇱 Poland | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇺🇸 United States | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "45.128.131.16",
+      "server": "189.74.114.121",
       "server_port": 443,
-      "uuid": "3a1555fc-4dca-4e00-843d-c43c506246de",
+      "uuid": "dde7d804-9383-4945-a66f-cdec9738215d",
+      "tls": {
+        "enabled": true,
+        "server_name": "portal.noordeno.space",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3e99d50d5740985d"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]",
+      "type": "vless",
+      "server": "189.74.106.234",
+      "server_port": 443,
+      "uuid": "d7d97a0d-b1d9-4a40-b1a9-3d754bd13784",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "atlanticmesh.top",
+        "server_name": "api.kieselgarten.top",
         "reality": {
           "enabled": true,
           "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
@@ -77,53 +99,12 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "🇫🇷 France | [*CIDR]",
-      "type": "vless",
-      "server": "189.74.117.36",
-      "server_port": 443,
-      "uuid": "61693a52-93c4-4e34-ab1f-d75094f5e36a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "apiv2.navorel.my",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-      "type": "vless",
-      "server": "r8.pythonmakemigreat.wiki",
-      "server_port": 8443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.study.golangwikito.cfd",
-        "reality": {
-          "enabled": true,
-          "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇬 Bulgaria | [*CIDR] VK",
+      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
       "type": "vless",
       "server": "185.86.145.118",
       "server_port": 443,
@@ -131,6 +112,9 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
+        "alpn": [
+          "http/1.1,h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
@@ -138,17 +122,19 @@
       }
     },
     {
-      "tag": "🇨🇿 Czechia | [*CIDR]",
+      "tag": "🇳🇴 Norway | [*CIDR]",
       "type": "vless",
-      "server": "189.74.118.12",
-      "server_port": 443,
-      "uuid": "3a1555fc-4dca-4e00-843d-c43c506246de",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
       "tls": {
         "enabled": true,
-        "server_name": "api.visteno.site",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "android"
@@ -156,7 +142,29 @@
       },
       "transport": {
         "type": "grpc",
-        "service_name": "r7Kp4mN9tQ2v"
+        "service_name": "grpc-tunnel"
+      }
+    },
+    {
+      "tag": "🇵🇱 Poland | [*CIDR]",
+      "type": "vless",
+      "server": "72.56.237.246",
+      "server_port": 9470,
+      "uuid": "abe0ebb4-16af-4927-9ced-b975951f7390",
+      "tls": {
+        "enabled": true,
+        "server_name": "photos.dotameridian.com",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     }
   ],
