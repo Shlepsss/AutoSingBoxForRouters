@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 Norway | [*CIDR]",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇳🇴 Norway [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]",
-        "🇳🇴 Norway [*CIDR]-2"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇹🇷 Turkey | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]-2",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,37 +51,98 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇳🇴 Norway [*CIDR]",
-        "🇩🇪 Germany | [*CIDR]",
-        "🇳🇴 Norway [*CIDR]-2"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇹🇷 Turkey | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]-2",
+        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇴 Norway | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "server": "189.74.114.124",
+      "server_port": 443,
+      "uuid": "3118312f-91a7-4d61-88bb-3d357cd7c70a",
       "tls": {
         "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
+        "server_name": "portal.noordeno.space",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "ios"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc-tunnel"
+        "service_name": "3e99d50d5740985d"
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 Turkey | [*CIDR]",
+      "type": "vless",
+      "server": "194.87.118.215",
+      "server_port": 443,
+      "uuid": "58af6ee0-1732-45fe-b7ee-9797a7d1795d",
+      "tls": {
+        "enabled": true,
+        "server_name": "desk-t1.roundtable-conf.com",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
+      "type": "vless",
+      "server": "189.74.114.124",
+      "server_port": 443,
+      "uuid": "3118312f-91a7-4d61-88bb-3d357cd7c70a",
+      "tls": {
+        "enabled": true,
+        "server_name": "portal.noordeno.space",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3e99d50d5740985d"
       }
     },
     {
@@ -93,85 +154,10 @@
       "tls": {
         "enabled": true,
         "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1,h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | [*CIDR]",
-      "type": "vless",
-      "server": "185.229.9.238",
-      "server_port": 49000,
-      "uuid": "aae9008c-fb9d-4c1a-8985-5137858c3a83",
-      "tls": {
-        "enabled": true,
-        "server_name": "delpress.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "RTGhqzswF8dM7bcApvmM3CvwgNWCU6RVLsImQ80iCzE",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "delivery.v1.Stream"
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]-2",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
       }
     }
   ],

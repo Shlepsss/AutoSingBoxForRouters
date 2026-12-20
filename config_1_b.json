@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK-2",
-        "🇳🇴 Norway | [*CIDR]",
+        "🇧🇬 Bulgaria | [*CIDR] VK",
+        "🇧🇬 Bulgaria [*CIDR] VK",
         "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2"
+        "🇳🇴 Norway [*CIDR]",
+        "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,37 +51,19 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK-2",
-        "🇳🇴 Norway | [*CIDR]",
+        "🇧🇬 Bulgaria | [*CIDR] VK",
+        "🇧🇬 Bulgaria [*CIDR] VK",
         "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
-        "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2"
+        "🇳🇴 Norway [*CIDR]",
+        "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK",
+      "tag": "🇧🇬 Bulgaria | [*CIDR] VK",
       "type": "vless",
       "server": "185.86.145.118",
-      "server_port": 443,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1,h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇬 Bulgaria | 🌐 | [*CIDR] VK-2",
-      "type": "vless",
-      "server": "slimelk.com",
       "server_port": 443,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
@@ -93,12 +75,46 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "🇳🇴 Norway | [*CIDR]",
+      "tag": "🇧🇬 Bulgaria [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "alpn": [
+          "http/1.1",
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.118",
+      "server_port": 443,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "dearsail.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway [*CIDR]",
       "type": "vless",
       "server": "176.108.243.97",
       "server_port": 9881,
@@ -113,7 +129,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
       },
       "transport": {
@@ -122,35 +138,23 @@
       }
     },
     {
-      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK",
+      "tag": "🌐 Anycast-IP | 🇪🇪 🇳🇱 | [*CIDR] VK",
       "type": "vless",
-      "server": "185.86.145.118",
-      "server_port": 443,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "server": "sub-edge-07-1g.whitenw.net",
+      "server_port": 20004,
+      "uuid": "ab7b79b4-b95a-444d-b04e-aa7afb59fbdd",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "dearsail.com",
-        "alpn": [
-          "http/1.1,h2"
-        ],
+        "server_name": "ligastavok.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+          "short_id": "f28145401b4f633a"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇬 Bulgaria | 🌐 [*CIDR] VK-2",
-      "type": "vless",
-      "server": "185.86.145.118",
-      "server_port": 443,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "dearsail.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         }
       }
     }
