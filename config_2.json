@@ -34,11 +34,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🌐 Anycast-IP | 🇪🇸 🇷🇺 [*CIDR]",
-        "🌐 Anycast-IP | 🇪🇸 🇷🇺 [*CIDR]-2",
-        "🇪🇪 Estonia [*CIDR]"
+        "🇷🇺 Russia | [*CIDR]",
+        "🇷🇺 Russia [*CIDR]",
+        "🇷🇺 Russia | [*CIDR]-2",
+        "🌐 Anycast-IP | 🇦🇹 🇩🇪 | [*CIDR] VK",
+        "🇷🇺 Russia | [*CIDR]-3",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇷🇺 Russia | [*CIDR]-4"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,132 +53,165 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🌐 Anycast-IP | 🇪🇸 🇷🇺 [*CIDR]",
-        "🌐 Anycast-IP | 🇪🇸 🇷🇺 [*CIDR]-2",
-        "🇪🇪 Estonia [*CIDR]"
+        "🇷🇺 Russia | [*CIDR]",
+        "🇷🇺 Russia [*CIDR]",
+        "🇷🇺 Russia | [*CIDR]-2",
+        "🌐 Anycast-IP | 🇦🇹 🇩🇪 | [*CIDR] VK",
+        "🇷🇺 Russia | [*CIDR]-3",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇷🇺 Russia | [*CIDR]-4"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇺🇸 United States | [*CIDR]",
+      "tag": "🇷🇺 Russia | [*CIDR]",
       "type": "vless",
-      "server": "81.163.23.130",
-      "server_port": 443,
-      "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+      "server": "194.87.148.98",
+      "server_port": 8443,
+      "uuid": "085c77f2-6e31-4f6f-9226-c809525690f4",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "spb1.tffee.com",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "github.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia [*CIDR]",
+      "type": "vless",
+      "server": "194.87.148.98",
+      "server_port": 8443,
+      "uuid": "085c77f2-6e31-4f6f-9226-c809525690f4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "github.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]-2",
+      "type": "vless",
+      "server": "194.87.148.98",
+      "server_port": 8443,
+      "uuid": "085c77f2-6e31-4f6f-9226-c809525690f4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "github.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI",
+          "short_id": ""
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "spb1.tffee.com"
-        },
-        "path": "/cdn/chunks/9SkueXpRPtSP"
       }
     },
     {
-      "tag": "🇺🇸 United States | [*CIDR]-2",
+      "tag": "🌐 Anycast-IP | 🇦🇹 🇩🇪 | [*CIDR] VK",
       "type": "vless",
-      "server": "lists.soloramtin.cyou",
+      "server": "89.208.216.136",
       "server_port": 443,
-      "uuid": "67eb6b17-7797-4ded-bf52-423c4c5f6cbd",
+      "uuid": "f1ebbe79-99d3-4415-b897-a37258b99a50",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.foxsports.com",
+        "server_name": "eh.vk.com",
         "reality": {
           "enabled": true,
-          "public_key": "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY",
-          "short_id": "91af08b1ce1f"
+          "public_key": "X_-JKu_ogAklZ-TJW8lvwL-ZYFElVRTSqPfiIgiYRF0",
+          "short_id": "d26923a86ceced16"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]-3",
+      "type": "vless",
+      "server": "194.87.148.98",
+      "server_port": 8443,
+      "uuid": "085c77f2-6e31-4f6f-9226-c809525690f4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "github.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway | [*CIDR]",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]-4",
+      "type": "vless",
+      "server": "194.87.148.98",
+      "server_port": 8443,
+      "uuid": "085c77f2-6e31-4f6f-9226-c809525690f4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "github.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "1KY_jqa2yPLBEBa-3TG77zs4ak2zQLGul4eexxCueyI",
+          "short_id": ""
         },
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
         }
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇪🇸 🇷🇺 [*CIDR]",
-      "type": "vless",
-      "server": "watch.vr.nehtar.ru",
-      "server_port": 443,
-      "uuid": "6a3569da-fe30-4bbd-926f-f47658e4ddca",
-      "tls": {
-        "enabled": true,
-        "server_name": "watch.vr.nehtar.ru",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "watch.vr.nehtar.ru"
-        },
-        "path": "/api/v4/media/session"
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇪🇸 🇷🇺 [*CIDR]-2",
-      "type": "vless",
-      "server": "watch.vr.nehtar.ru",
-      "server_port": 443,
-      "uuid": "6a3569da-fe30-4bbd-926f-f47658e4ddca",
-      "tls": {
-        "enabled": true,
-        "server_name": "watch.vr.nehtar.ru",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "watch.vr.nehtar.ru"
-        },
-        "path": "/api/v4/media/session"
-      }
-    },
-    {
-      "tag": "🇪🇪 Estonia [*CIDR]",
-      "type": "vless",
-      "server": "95.163.2.48",
-      "server_port": 443,
-      "uuid": "75cfbb62-ae75-4559-a21f-eff2fd1ca542",
-      "tls": {
-        "enabled": true,
-        "server_name": "zisvpn.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "zisvpn.online"
-        },
-        "path": "/vless-ee"
       }
     }
   ],
