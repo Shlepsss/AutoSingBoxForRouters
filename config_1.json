@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
+        "🇫🇷 France | [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
         ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
         ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇦🇹 Austria | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,93 +51,38 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
+        "🇫🇷 France | [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
         ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
         ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇦🇹 Austria | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany | 🌐 | [*CIDR]",
+      "tag": "🇫🇷 France | [*CIDR]",
       "type": "vless",
-      "server": "31.177.111.156",
+      "server": "189.74.117.42",
       "server_port": 443,
-      "uuid": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
+      "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "31.177.111.156",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "riveloire.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "31.177.111.156"
-        },
-        "path": "/static/events/91b3d224a202/"
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
-      "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
-      "tls": {
-        "enabled": true,
-        "server_name": "finn.centermass.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-      "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
-      "tls": {
-        "enabled": true,
-        "server_name": "finn.centermass.net",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-      "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
-      "tls": {
-        "enabled": true,
-        "server_name": "finn.centermass.net",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
       "server": "renderer-bridge-1-707.mirra.now",
       "server_port": 443,
@@ -145,14 +90,74 @@
       "tls": {
         "enabled": true,
         "server_name": "renderer-bridge-1-707.mirra.now",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "safari"
         }
       },
       "transport": {
         "type": "grpc",
         "service_name": "VideoRenderer"
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "type": "vless",
+      "server": "153.79.180.173",
+      "server_port": 443,
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "entry20.hagrid-connected.com",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
+      "type": "vless",
+      "server": "153.79.180.173",
+      "server_port": 443,
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "entry20.hagrid-connected.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇹 Austria | [*CIDR]",
+      "type": "vless",
+      "server": "189.74.115.10",
+      "server_port": 443,
+      "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.erlenwiese.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
       }
     }
   ],

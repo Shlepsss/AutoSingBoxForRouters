@@ -35,10 +35,10 @@
       "tag": "auto",
       "outbounds": [
         ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]-2",
-        "🇫🇮 Finland | [*CIDR]-3"
+        "NO GEO [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇦🇹 Austria | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -52,10 +52,10 @@
       "outbounds": [
         "auto",
         ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇩🇪 Germany | 🌐 | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]-2",
-        "🇫🇮 Finland | [*CIDR]-3"
+        "NO GEO [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇦🇹 Austria | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -63,30 +63,73 @@
     {
       "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
       "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
+      "server": "153.79.180.173",
+      "server_port": 443,
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "finn.centermass.net",
+        "server_name": "entry20.hagrid-connected.com",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": "NO GEO [*CIDR]",
       "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
+      "server": "153.79.180.173",
+      "server_port": 443,
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "finn.centermass.net",
+        "server_name": "entry20.hagrid-connected.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "type": "vless",
+      "server": "renderer-bridge-1-707.mirra.now",
+      "server_port": 443,
+      "uuid": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
+      "tls": {
+        "enabled": true,
+        "server_name": "renderer-bridge-1-707.mirra.now",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "VideoRenderer"
+      }
+    },
+    {
+      "tag": "🇦🇹 Austria | [*CIDR]",
+      "type": "vless",
+      "server": "189.74.115.10",
+      "server_port": 443,
+      "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.erlenwiese.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -94,58 +137,22 @@
       }
     },
     {
-      "tag": "🇩🇪 Germany | 🌐 | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
       "type": "vless",
-      "server": "31.177.111.156",
+      "server": "renderer-bridge-1-707.mirra.now",
       "server_port": 443,
-      "uuid": "c0b4e3ab-ab4b-4736-898e-b04fa5e532f8",
+      "uuid": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
       "tls": {
         "enabled": true,
-        "server_name": "31.177.111.156",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "renderer-bridge-1-707.mirra.now",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "android"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "31.177.111.156"
-        },
-        "path": "/static/events/91b3d224a202/"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-2",
-      "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
-      "tls": {
-        "enabled": true,
-        "server_name": "finn.centermass.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-3",
-      "type": "vless",
-      "server": "87.242.95.201",
-      "server_port": 6003,
-      "uuid": "1ca6edef-a703-486f-9ebc-e4dbd09d0e64",
-      "tls": {
-        "enabled": true,
-        "server_name": "finn.centermass.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
+        "type": "grpc",
+        "service_name": "VideoRenderer"
       }
     }
   ],
