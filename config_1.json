@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇬 Singapore | [*CIDR]",
-        "🇳🇴 Norway [*CIDR]",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇳🇴 Norway [*CIDR]-2",
-        "🇳🇴 Norway [*CIDR]-3"
+        "🇺🇸 United States | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇸🇬 Singapore | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,19 +51,112 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇬 Singapore | [*CIDR]",
-        "🇳🇴 Norway [*CIDR]",
-        "🇩🇪 Germany | 🌐 [*CIDR]",
-        "🇳🇴 Norway [*CIDR]-2",
-        "🇳🇴 Norway [*CIDR]-3"
+        "🇺🇸 United States | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇸🇬 Singapore | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
+      "tag": "🇺🇸 United States | [*CIDR]",
+      "type": "vless",
+      "server": "45.128.131.23",
+      "server_port": 443,
+      "uuid": "c9228c00-7c85-43f6-b20e-35cbfdc414a9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "blueridgelink.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇿 Czechia | [*CIDR]",
+      "type": "vless",
+      "server": "189.74.118.18",
+      "server_port": 443,
+      "uuid": "c9228c00-7c85-43f6-b20e-35cbfdc414a9",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.visteno.site",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]",
+      "type": "vless",
+      "server": "87.228.33.106",
+      "server_port": 443,
+      "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+      "tls": {
+        "enabled": true,
+        "server_name": "rmjadz.tffee.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "rmjadz.tffee.com"
+        },
+        "path": "/cdn/chunks/9SkueXpRPtSP"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]-2",
+      "type": "vless",
+      "server": "87.228.33.106",
+      "server_port": 443,
+      "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
+      "tls": {
+        "enabled": true,
+        "server_name": "rmjadz.tffee.com",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "rmjadz.tffee.com"
+        },
+        "path": "%2Fcdn%2Fchunks%2F9SkueXpRPtSP"
+      }
+    },
+    {
       "tag": "🇸🇬 Singapore | [*CIDR]",
       "type": "vless",
-      "server": "87.228.92.111",
+      "server": "136.234.20.132",
       "server_port": 50475,
       "uuid": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
       "tls": {
@@ -82,93 +175,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "3ed14bc3ade6"
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany | 🌐 [*CIDR]",
-      "type": "vless",
-      "server": "82.147.74.6",
-      "server_port": 18443,
-      "uuid": "385be406-5896-48fc-ad87-9db8da9a0e71",
-      "tls": {
-        "enabled": true,
-        "server_name": "app.ducksapi.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]-2",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]-3",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
       }
     }
   ],
