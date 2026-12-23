@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 Poland | 🌐 | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
+        "🇦🇹 Austria | [*CIDR]",
+        "🇱🇻 Latvia | [*CIDR] VK",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
         "🇳🇴 Norway | [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+        "🇺🇸 United States | [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,57 +51,74 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 Poland | 🌐 | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
+        "🇦🇹 Austria | [*CIDR]",
+        "🇱🇻 Latvia | [*CIDR] VK",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
         "🇳🇴 Norway | [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]"
+        "🇺🇸 United States | [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇵🇱 Poland | 🌐 | [*CIDR]",
+      "tag": "🇦🇹 Austria | [*CIDR]",
       "type": "vless",
-      "server": "in.pl2.chillguy.pro",
-      "server_port": 48443,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "server": "189.74.115.11",
+      "server_port": 443,
+      "uuid": "6445a5c4-5d09-4da1-9020-5bec0118e09e",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "s1.pl2.chillguy.pro",
+        "server_name": "api.erlenwiese.top",
         "reality": {
           "enabled": true,
-          "public_key": "lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE",
-          "short_id": "355f5ed0"
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": "🇱🇻 Latvia | [*CIDR] VK",
       "type": "vless",
-      "server": "168.113.255.225",
-      "server_port": 2443,
-      "uuid": "de31cdec-e392-4e93-a174-c505666a587a",
+      "server": "212.233.121.29",
+      "server_port": 895,
+      "uuid": "68ac59b1-9d3c-43c9-9bb0-5531cc842d35",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ru-cdn.cdn-ozon.icu",
+        "server_name": "app.perekrestok.ru",
         "reality": {
           "enabled": true,
-          "public_key": "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8",
-          "short_id": "ab90218fde328913"
+          "public_key": "nDq00UeDI5TKKFipI6rgdVCqiTO98ncHKn90Qp3EsBE",
+          "short_id": "f2b78452f9233f26"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "type": "vless",
+      "server": "renderer-bridge-1-707.mirra.now",
+      "server_port": 443,
+      "uuid": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
+      "tls": {
+        "enabled": true,
+        "server_name": "renderer-bridge-1-707.mirra.now",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc-service"
+        "service_name": "VideoRenderer"
       }
     },
     {
@@ -129,45 +146,23 @@
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
+      "tag": "🇺🇸 United States | [*CIDR] VK",
       "type": "vless",
-      "server": "renderer-bridge-1-707.mirra.now",
-      "server_port": 443,
-      "uuid": "f0797a52-285f-4ef0-98fe-4f24da9cd2d4",
-      "tls": {
-        "enabled": true,
-        "server_name": "renderer-bridge-1-707.mirra.now",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "VideoRenderer"
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-      "type": "vless",
-      "server": "159.194.202.218",
-      "server_port": 443,
-      "uuid": "12e533e2-acac-43f8-98b5-6e34bba02754",
+      "server": "185.86.145.50",
+      "server_port": 7443,
+      "uuid": "194f970c-0cae-41bc-9d07-a1969f59a220",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "node3.stopstars.sbs",
+        "server_name": "s1.cdnguard.org",
         "reality": {
           "enabled": true,
-          "public_key": "YtyQhU1Eb6cKRO52glMLVIchpUTVfQvZqQ2z48-0pFM",
-          "short_id": ""
+          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
+          "short_id": "f7d9e9a2e78e9a17"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "android"
         }
       }
     }

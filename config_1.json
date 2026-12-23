@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇬🇧 United Kingdom | [*CIDR]",
+        "🇺🇸 United States | [*CIDR] VK",
+        "🇨🇿 Czechia | [*CIDR]",
         "🇳🇴 Norway | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇵🇱 Poland | [*CIDR]"
+        "🇫🇷 France | [*CIDR]",
+        "🇺🇸 United States | [*CIDR] VK-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,54 +51,56 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇬🇧 United Kingdom | [*CIDR]",
+        "🇺🇸 United States | [*CIDR] VK",
+        "🇨🇿 Czechia | [*CIDR]",
         "🇳🇴 Norway | [*CIDR]",
-        "🇫🇮 Finland | [*CIDR]",
-        "🇵🇱 Poland | [*CIDR]"
+        "🇫🇷 France | [*CIDR]",
+        "🇺🇸 United States | [*CIDR] VK-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "tag": "🇺🇸 United States | [*CIDR] VK",
       "type": "vless",
-      "server": "153.79.180.173",
-      "server_port": 443,
-      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "server": "185.86.145.50",
+      "server_port": 7443,
+      "uuid": "194f970c-0cae-41bc-9d07-a1969f59a220",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "entry20.hagrid-connected.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "s1.cdnguard.org",
+        "reality": {
+          "enabled": true,
+          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
+          "short_id": "f7d9e9a2e78e9a17"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "qq"
         }
       }
     },
     {
-      "tag": "🇬🇧 United Kingdom | [*CIDR]",
+      "tag": "🇨🇿 Czechia | [*CIDR]",
       "type": "vless",
-      "server": "72.56.12.160",
+      "server": "189.74.118.20",
       "server_port": 443,
-      "uuid": "c8e6023b-2249-4e15-b909-ddfe33b441e4",
-      "flow": "xtls-rprx-vision",
+      "uuid": "6445a5c4-5d09-4da1-9020-5bec0118e09e",
       "tls": {
         "enabled": true,
-        "server_name": "uk.mother-earth.fyi",
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        },
+        "server_name": "api.visteno.site",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
       }
     },
     {
@@ -117,7 +119,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "ios"
         }
       },
       "transport": {
@@ -126,39 +128,15 @@
       }
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": "🇫🇷 France | [*CIDR]",
       "type": "vless",
-      "server": "168.113.255.225",
-      "server_port": 2443,
-      "uuid": "de31cdec-e392-4e93-a174-c505666a587a",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru-cdn.cdn-ozon.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8",
-          "short_id": "ab90218fde328913"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-service"
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland | [*CIDR]",
-      "type": "vless",
-      "server": "189.74.116.82",
+      "server": "189.74.117.43",
       "server_port": 443,
-      "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+      "uuid": "6445a5c4-5d09-4da1-9020-5bec0118e09e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "vistulacdn.top",
+        "server_name": "riveloire.top",
         "reality": {
           "enabled": true,
           "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
@@ -166,7 +144,28 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | [*CIDR] VK-2",
+      "type": "vless",
+      "server": "185.86.145.50",
+      "server_port": 7443,
+      "uuid": "194f970c-0cae-41bc-9d07-a1969f59a220",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "s1.cdnguard.org",
+        "reality": {
+          "enabled": true,
+          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
+          "short_id": "f7d9e9a2e78e9a17"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
         }
       }
     }
