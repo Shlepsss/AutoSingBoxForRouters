@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 Norway | [*CIDR]",
-        "🇺🇸 United States | [*CIDR] VK",
-        "🇺🇸 United States | [*CIDR] VK-2",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]"
+        "🇩🇪 Germany [*CIDR]",
+        "🇩🇪 Germany [*CIDR]-2",
+        "🇺🇸 United States | [*CIDR]",
+        "🇺🇸 United States | [*CIDR]-2",
+        "🇺🇸 United States [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,119 +51,112 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇺🇸 United States | [*CIDR] VK",
-        "🇺🇸 United States | [*CIDR] VK-2",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]"
+        "🇩🇪 Germany [*CIDR]",
+        "🇩🇪 Germany [*CIDR]-2",
+        "🇺🇸 United States | [*CIDR]",
+        "🇺🇸 United States | [*CIDR]-2",
+        "🇺🇸 United States [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇴 Norway | [*CIDR]",
+      "tag": "🇩🇪 Germany [*CIDR]",
       "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "server": "185.149.240.133",
+      "server_port": 443,
+      "uuid": "3b90c5a6-31f9-45e7-bcc3-e875221810a6",
       "tls": {
         "enabled": true,
-        "server_name": "dl.google.com",
+        "server_name": "splcdn.sbp.vg",
         "reality": {
           "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
+          "public_key": "R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4",
+          "short_id": "74442fccfc"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany [*CIDR]-2",
+      "type": "vless",
+      "server": "185.149.240.133",
+      "server_port": 443,
+      "uuid": "3b90c5a6-31f9-45e7-bcc3-e875221810a6",
+      "tls": {
+        "enabled": true,
+        "server_name": "splcdn.sbp.vg",
+        "reality": {
+          "enabled": true,
+          "public_key": "R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4",
+          "short_id": "74442fccfc"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | [*CIDR] VK",
-      "type": "vless",
-      "server": "tiles3.livemusic.ac",
-      "server_port": 7443,
-      "uuid": "194f970c-0cae-41bc-9d07-a1969f59a220",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "s1.cdnguard.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
-          "short_id": "f7d9e9a2e78e9a17"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | [*CIDR] VK-2",
-      "type": "vless",
-      "server": "185.86.145.50",
-      "server_port": 7443,
-      "uuid": "194f970c-0cae-41bc-9d07-a1969f59a220",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "s1.cdnguard.org",
-        "reality": {
-          "enabled": true,
-          "public_key": "wBB_aSYGm86IhxUcO8jccIsaBJZdNGlo3hTQlJFftkE",
-          "short_id": "f7d9e9a2e78e9a17"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-      "type": "vless",
-      "server": "r8.pythonmakemigreat.wiki",
-      "server_port": 443,
-      "uuid": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.study.golangwikito.cfd",
-        "reality": {
-          "enabled": true,
-          "public_key": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
         }
       }
     },
     {
       "tag": "🇺🇸 United States | [*CIDR]",
       "type": "vless",
-      "server": "45.128.131.25",
+      "server": "153.79.180.173",
       "server_port": 443,
-      "uuid": "6445a5c4-5d09-4da1-9020-5bec0118e09e",
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "blueridgelink.top",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
+        "server_name": "entry20.hagrid-connected.com",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | [*CIDR]-2",
+      "type": "vless",
+      "server": "153.79.180.173",
+      "server_port": 443,
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "entry20.hagrid-connected.com",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]",
+      "type": "vless",
+      "server": "153.79.180.173",
+      "server_port": 443,
+      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "entry20.hagrid-connected.com",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
         }
       }
     }
