@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 Germany [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🇩🇪 Germany [*CIDR]-2"
+        "🇫🇷 France | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇵🇱 Poland | [*CIDR]",
+        "🇫🇷 France | [*CIDR]-2",
+        "🇦🇹 Austria | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,69 +51,95 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 Germany [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🇩🇪 Germany [*CIDR]-2"
+        "🇫🇷 France | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇵🇱 Poland | [*CIDR]",
+        "🇫🇷 France | [*CIDR]-2",
+        "🇦🇹 Austria | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇩🇪 Germany [*CIDR]",
+      "tag": "🇫🇷 France | [*CIDR]",
       "type": "vless",
-      "server": "185.149.240.133",
+      "server": "loirepoint.top",
       "server_port": 443,
-      "uuid": "3b90c5a6-31f9-45e7-bcc3-e875221810a6",
+      "uuid": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "splcdn.sbp.vg",
+        "server_name": "loirepoint.top",
         "reality": {
           "enabled": true,
-          "public_key": "R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4",
-          "short_id": "74442fccfc"
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "android"
         }
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]",
+      "tag": "🇨🇿 Czechia | [*CIDR]",
       "type": "vless",
-      "server": "153.79.180.173",
+      "server": "189.74.118.20",
       "server_port": 443,
-      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
-      "flow": "xtls-rprx-vision",
+      "uuid": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
       "tls": {
         "enabled": true,
-        "server_name": "entry20.hagrid-connected.com",
+        "server_name": "api.visteno.site",
         "alpn": [
-          "h2",
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇵🇱 Poland | [*CIDR]",
+      "type": "vless",
+      "server": "189.74.116.85",
+      "server_port": 443,
+      "uuid": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "visladata.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
         }
       }
     },
     {
-      "tag": "🇺🇸 United States | [*CIDR]",
+      "tag": "🇫🇷 France | [*CIDR]-2",
       "type": "vless",
-      "server": "153.79.180.173",
+      "server": "loirepoint.top",
       "server_port": 443,
-      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "uuid": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "entry20.hagrid-connected.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "loirepoint.top",
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -121,38 +147,19 @@
       }
     },
     {
-      "tag": "🇺🇸 United States | [*CIDR]-2",
+      "tag": "🇦🇹 Austria | [*CIDR]",
       "type": "vless",
-      "server": "153.79.180.173",
+      "server": "189.74.115.12",
       "server_port": 443,
-      "uuid": "11cc4152-d5a2-2139-9d2a-9b97e5b1aedf",
+      "uuid": "833d7398-4ba5-41fd-bc1e-480e85ed0d51",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "entry20.hagrid-connected.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany [*CIDR]-2",
-      "type": "vless",
-      "server": "185.149.240.133",
-      "server_port": 443,
-      "uuid": "3b90c5a6-31f9-45e7-bcc3-e875221810a6",
-      "tls": {
-        "enabled": true,
-        "server_name": "splcdn.sbp.vg",
+        "server_name": "danubeflow.top",
         "reality": {
           "enabled": true,
-          "public_key": "R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4",
-          "short_id": "74442fccfc"
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
         },
         "utls": {
           "enabled": true,
