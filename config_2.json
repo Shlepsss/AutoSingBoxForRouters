@@ -34,13 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        "🇷🇺 Russia [*CIDR]",
-        "🇷🇺 Russia [*CIDR]-2",
-        "🇷🇺 Russia | [*CIDR]",
-        "🇵🇱 Poland [*CIDR] Beeline",
-        "🇷🇺 Russia | [*CIDR]-2",
-        "🇷🇺 Russia | [*CIDR]-3"
+        "🇺🇸 United States | 🌐 | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]-2",
+        "🇺🇸 United States | 🌐 | [*CIDR]-2",
+        "🇺🇸 United States | 🌐 | [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -53,161 +51,129 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        "🇷🇺 Russia [*CIDR]",
-        "🇷🇺 Russia [*CIDR]-2",
-        "🇷🇺 Russia | [*CIDR]",
-        "🇵🇱 Poland [*CIDR] Beeline",
-        "🇷🇺 Russia | [*CIDR]-2",
-        "🇷🇺 Russia | [*CIDR]-3"
+        "🇺🇸 United States | 🌐 | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇨🇿 Czechia | [*CIDR]-2",
+        "🇺🇸 United States | 🌐 | [*CIDR]-2",
+        "🇺🇸 United States | 🌐 | [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
+      "tag": "🇺🇸 United States | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "66.90.91.162",
-      "server_port": 443,
-      "uuid": "b7090f8f-13e9-4171-9671-04c12f634397",
+      "server": "155.212.168.133",
+      "server_port": 2096,
+      "uuid": "27c46e5e-7c81-4f6e-bd45-2b10e17fc26e",
       "tls": {
         "enabled": true,
-        "server_name": "b7090f8f.ferrin.uk",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "id.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia [*CIDR]",
-      "type": "vless",
-      "server": "sub.prekey.ru",
-      "server_port": 443,
-      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
-      "tls": {
-        "enabled": true,
-        "server_name": "sub.prekey.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "qq"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sub.prekey.ru"
-        },
-        "path": "/prekey-connect"
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
       }
     },
     {
-      "tag": "🇷🇺 Russia [*CIDR]-2",
+      "tag": "🇨🇿 Czechia | [*CIDR]",
       "type": "vless",
-      "server": "sub.prekey.ru",
+      "server": "189.74.118.23",
       "server_port": 443,
-      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "uuid": "58499b8f-224e-40ca-85e7-492878cf0a1d",
       "tls": {
         "enabled": true,
-        "server_name": "sub.prekey.ru",
+        "server_name": "kordivo.site",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sub.prekey.ru"
-        },
-        "path": "/prekey-connect"
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
       }
     },
     {
-      "tag": "🇷🇺 Russia | [*CIDR]",
+      "tag": "🇨🇿 Czechia | [*CIDR]-2",
       "type": "vless",
-      "server": "sub.prekey.ru",
+      "server": "189.74.118.23",
       "server_port": 443,
-      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "uuid": "58499b8f-224e-40ca-85e7-492878cf0a1d",
       "tls": {
         "enabled": true,
-        "server_name": "sub.prekey.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sub.prekey.ru"
-        },
-        "path": "/prekey-connect"
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland [*CIDR] Beeline",
-      "type": "vless",
-      "server": "66.90.90.11",
-      "server_port": 443,
-      "uuid": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
-      "tls": {
-        "enabled": true,
-        "server_name": "2b10f340.ferrin.uk",
+        "server_name": "kordivo.site",
         "alpn": [
           "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇺 Russia | [*CIDR]-2",
-      "type": "vless",
-      "server": "sub.prekey.ru",
-      "server_port": 443,
-      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
-      "tls": {
-        "enabled": true,
-        "server_name": "sub.prekey.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sub.prekey.ru"
-        },
-        "path": "/prekey-connect"
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
       }
     },
     {
-      "tag": "🇷🇺 Russia | [*CIDR]-3",
+      "tag": "🇺🇸 United States | 🌐 | [*CIDR]-2",
       "type": "vless",
-      "server": "sub.prekey.ru",
-      "server_port": 443,
-      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "server": "155.212.168.133",
+      "server_port": 2096,
+      "uuid": "27c46e5e-7c81-4f6e-bd45-2b10e17fc26e",
       "tls": {
         "enabled": true,
-        "server_name": "sub.prekey.ru",
+        "server_name": "id.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sub.prekey.ru"
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | 🌐 | [*CIDR]-3",
+      "type": "vless",
+      "server": "155.212.168.133",
+      "server_port": 2096,
+      "uuid": "27c46e5e-7c81-4f6e-bd45-2b10e17fc26e",
+      "tls": {
+        "enabled": true,
+        "server_name": "id.vk.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
         },
-        "path": "/prekey-connect"
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "vless-grpc-reality"
       }
     }
   ],
