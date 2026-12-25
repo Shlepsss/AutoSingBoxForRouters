@@ -34,11 +34,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇷🇺 Russia | [*CIDR]",
+        "🇷🇺 Russia | [*CIDR]-2",
+        "🇷🇺 Russia | [*CIDR]-3",
         "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        "🇳🇴 Norway [*CIDR]",
-        "🇵🇱 Poland | [*CIDR] Beeline",
-        "🇳🇴 Norway [*CIDR]-2",
-        "🇵🇱 Poland | [*CIDR] Beeline-2"
+        "🇷🇺 Russia | [*CIDR]-4",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2",
+        "🇷🇺 Russia | [*CIDR]-5"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,14 +53,82 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇷🇺 Russia | [*CIDR]",
+        "🇷🇺 Russia | [*CIDR]-2",
+        "🇷🇺 Russia | [*CIDR]-3",
         "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
-        "🇳🇴 Norway [*CIDR]",
-        "🇵🇱 Poland | [*CIDR] Beeline",
-        "🇳🇴 Norway [*CIDR]-2",
-        "🇵🇱 Poland | [*CIDR] Beeline-2"
+        "🇷🇺 Russia | [*CIDR]-4",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2",
+        "🇷🇺 Russia | [*CIDR]-5"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]",
+      "type": "vless",
+      "server": "sub.prekey.ru",
+      "server_port": 443,
+      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "tls": {
+        "enabled": true,
+        "server_name": "sub.prekey.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "sub.prekey.ru"
+        },
+        "path": "/prekey-connect"
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]-2",
+      "type": "vless",
+      "server": "sub.prekey.ru",
+      "server_port": 443,
+      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "tls": {
+        "enabled": true,
+        "server_name": "sub.prekey.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "sub.prekey.ru"
+        },
+        "path": "/prekey-connect"
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]-3",
+      "type": "vless",
+      "server": "sub.prekey.ru",
+      "server_port": 443,
+      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "tls": {
+        "enabled": true,
+        "server_name": "sub.prekey.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "sub.prekey.ru"
+        },
+        "path": "/prekey-connect"
+      }
     },
     {
       "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
@@ -69,38 +139,39 @@
       "tls": {
         "enabled": true,
         "server_name": "b7090f8f.ferrin.uk",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": "🇳🇴 Norway [*CIDR]",
+      "tag": "🇷🇺 Russia | [*CIDR]-4",
       "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "server": "sub.prekey.ru",
+      "server_port": 443,
+      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
       "tls": {
         "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
+        "server_name": "sub.prekey.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
+        "type": "ws",
+        "headers": {
+          "Host": "sub.prekey.ru"
+        },
+        "path": "/prekey-connect"
       }
     },
     {
-      "tag": "🇵🇱 Poland | [*CIDR] Beeline",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline-2",
       "type": "vless",
       "server": "66.90.90.11",
       "server_port": 443,
@@ -108,49 +179,35 @@
       "tls": {
         "enabled": true,
         "server_name": "2b10f340.ferrin.uk",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺 Russia | [*CIDR]-5",
+      "type": "vless",
+      "server": "sub.prekey.ru",
+      "server_port": 443,
+      "uuid": "32c77d10-bb4e-4603-a90d-bda9338b7c0e",
+      "tls": {
+        "enabled": true,
+        "server_name": "sub.prekey.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]-2",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland | [*CIDR] Beeline-2",
-      "type": "vless",
-      "server": "66.90.90.11",
-      "server_port": 443,
-      "uuid": "2b10f340-9fe5-46c8-8440-55251f2fc32b",
-      "tls": {
-        "enabled": true,
-        "server_name": "2b10f340.ferrin.uk",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "type": "ws",
+        "headers": {
+          "Host": "sub.prekey.ru"
+        },
+        "path": "/prekey-connect"
       }
     }
   ],
