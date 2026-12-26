@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇰🇿 🇳🇱 | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🇺🇸 United States | [*CIDR]-3",
-        "🇵🇱 Poland | [*CIDR]"
+        "🌐 Anycast-IP | 🇳🇱 [*CIDR] VK",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK",
+        "🇨🇿 Czechia | [*CIDR]-2",
+        "🇨🇿 Czechia | [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,117 +51,129 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇰🇿 🇳🇱 | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🇺🇸 United States | [*CIDR]-3",
-        "🇵🇱 Poland | [*CIDR]"
+        "🌐 Anycast-IP | 🇳🇱 [*CIDR] VK",
+        "🇨🇿 Czechia | [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK",
+        "🇨🇿 Czechia | [*CIDR]-2",
+        "🇨🇿 Czechia | [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇰🇿 🇳🇱 | [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇳🇱 [*CIDR] VK",
       "type": "vless",
-      "server": "ru-kz.x8lab.org",
-      "server_port": 443,
-      "uuid": "f3dbae6a-9128-45e7-8769-3357de5b99bc",
+      "server": "217.16.29.65",
+      "server_port": 10443,
+      "uuid": "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc",
       "tls": {
         "enabled": true,
-        "server_name": "tradingview.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
-          "short_id": "c44bcdb731f12c41"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | [*CIDR]",
-      "type": "vless",
-      "server": "45.128.131.28",
-      "server_port": 443,
-      "uuid": "cb624e0d-0706-4bc5-bee6-aac871b7374b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "blueridgelink.top",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
+        "server_name": "web.max.vapery.ru",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "web.max.vapery.ru"
+        },
+        "path": "/mediansk"
       }
     },
     {
-      "tag": "🇺🇸 United States | [*CIDR]-2",
+      "tag": "🇨🇿 Czechia | [*CIDR]",
       "type": "vless",
-      "server": "45.128.131.28",
+      "server": "volnagrid.top",
       "server_port": 443,
-      "uuid": "cb624e0d-0706-4bc5-bee6-aac871b7374b",
-      "flow": "xtls-rprx-vision",
+      "uuid": "7a84171f-d290-4243-a78a-56b805f01fb8",
       "tls": {
         "enabled": true,
-        "server_name": "blueridgelink.top",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | [*CIDR]-3",
-      "type": "vless",
-      "server": "45.128.131.28",
-      "server_port": 443,
-      "uuid": "cb624e0d-0706-4bc5-bee6-aac871b7374b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "blueridgelink.top",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
+        "server_name": "volnagrid.top",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
       }
     },
     {
-      "tag": "🇵🇱 Poland | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK",
       "type": "vless",
-      "server": "189.74.116.88",
-      "server_port": 443,
-      "uuid": "cb624e0d-0706-4bc5-bee6-aac871b7374b",
-      "flow": "xtls-rprx-vision",
+      "server": "217.16.29.65",
+      "server_port": 10443,
+      "uuid": "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc",
       "tls": {
         "enabled": true,
-        "server_name": "vistulamesh.top",
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
+        "server_name": "web.max.vapery.ru",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "web.max.vapery.ru"
+        },
+        "path": "/mediansk"
+      }
+    },
+    {
+      "tag": "🇨🇿 Czechia | [*CIDR]-2",
+      "type": "vless",
+      "server": "volnagrid.top",
+      "server_port": 443,
+      "uuid": "7a84171f-d290-4243-a78a-56b805f01fb8",
+      "tls": {
+        "enabled": true,
+        "server_name": "volnagrid.top",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
+      }
+    },
+    {
+      "tag": "🇨🇿 Czechia | [*CIDR]-3",
+      "type": "vless",
+      "server": "volnagrid.top",
+      "server_port": 443,
+      "uuid": "7a84171f-d290-4243-a78a-56b805f01fb8",
+      "tls": {
+        "enabled": true,
+        "server_name": "volnagrid.top",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
       }
     }
   ],
