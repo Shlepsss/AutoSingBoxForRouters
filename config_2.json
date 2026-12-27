@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 Norway | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR] VK",
         "🇳🇴 Norway [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇮 🇮🇷 [*CIDR]",
-        "🇳🇴 Norway [*CIDR]-2"
+        "🇳🇴 Norway | [*CIDR]",
+        "🇳🇴 Norway | [*CIDR]-2",
+        "🇳🇴 Norway | [*CIDR]-3",
+        "🇳🇴 Norway | [*CIDR]-4"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,17 +51,17 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇩🇪 Germany | [*CIDR] VK",
         "🇳🇴 Norway [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇮 🇮🇷 [*CIDR]",
-        "🇳🇴 Norway [*CIDR]-2"
+        "🇳🇴 Norway | [*CIDR]",
+        "🇳🇴 Norway | [*CIDR]-2",
+        "🇳🇴 Norway | [*CIDR]-3",
+        "🇳🇴 Norway | [*CIDR]-4"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇴 Norway | [*CIDR]",
+      "tag": "🇳🇴 Norway [*CIDR]",
       "type": "vless",
       "server": "176.108.243.97",
       "server_port": 9881,
@@ -76,7 +76,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -85,28 +85,7 @@
       }
     },
     {
-      "tag": "🇩🇪 Germany | [*CIDR] VK",
-      "type": "vless",
-      "server": "83.166.234.26",
-      "server_port": 443,
-      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "jijka.belka.tv",
-        "reality": {
-          "enabled": true,
-          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
-          "short_id": "a9dc98a7dc87a7dc"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]",
+      "tag": "🇳🇴 Norway | [*CIDR]",
       "type": "vless",
       "server": "176.108.243.97",
       "server_port": 9881,
@@ -130,31 +109,31 @@
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇫🇮 🇮🇷 [*CIDR]",
+      "tag": "🇳🇴 Norway | [*CIDR]-2",
       "type": "vless",
-      "server": "176.108.240.74",
-      "server_port": 2055,
-      "uuid": "8b052727-f424-4507-99b2-c4c2ff59bdf7",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
       "tls": {
         "enabled": true,
-        "server_name": "site.ya-go.online",
+        "server_name": "dl.google.com",
         "reality": {
           "enabled": true,
-          "public_key": "mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM",
-          "short_id": "5fe09cd60df21c41"
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "sonya-grpc"
+        "service_name": "grpc-tunnel"
       }
     },
     {
-      "tag": "🇳🇴 Norway [*CIDR]-2",
+      "tag": "🇳🇴 Norway | [*CIDR]-3",
       "type": "vless",
       "server": "176.108.243.97",
       "server_port": 9881,
@@ -170,6 +149,30 @@
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway | [*CIDR]-4",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
         }
       },
       "transport": {
