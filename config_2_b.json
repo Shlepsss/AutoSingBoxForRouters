@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 Sweden | [*CIDR]",
-        "🇹🇷 Turkey | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR] VK",
+        "🇳🇴 Norway [*CIDR]",
         "🇳🇴 Norway | [*CIDR]",
-        "🇸🇪 Sweden | [*CIDR]-2",
-        "🇸🇪 Sweden | [*CIDR]-3"
+        "🇩🇪 Germany | [*CIDR] VK-2",
+        "🌐 Anycast-IP | 🇫🇮 🇮🇷 [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,53 +51,58 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 Sweden | [*CIDR]",
-        "🇹🇷 Turkey | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR] VK",
+        "🇳🇴 Norway [*CIDR]",
         "🇳🇴 Norway | [*CIDR]",
-        "🇸🇪 Sweden | [*CIDR]-2",
-        "🇸🇪 Sweden | [*CIDR]-3"
+        "🇩🇪 Germany | [*CIDR] VK-2",
+        "🌐 Anycast-IP | 🇫🇮 🇮🇷 [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇸🇪 Sweden | [*CIDR]",
+      "tag": "🇩🇪 Germany | [*CIDR] VK",
       "type": "vless",
-      "server": "141.98.189.36",
+      "server": "83.166.234.26",
       "server_port": 443,
-      "uuid": "9f47b9cf-6704-4545-9375-1333f66bbce8",
+      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tr-grpc.offmode.tech",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "jijka.belka.tv",
+        "reality": {
+          "enabled": true,
+          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
+          "short_id": "a9dc98a7dc87a7dc"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway [*CIDR]",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "tr-grpc"
-      }
-    },
-    {
-      "tag": "🇹🇷 Turkey | [*CIDR]",
-      "type": "vless",
-      "server": "109.196.103.185",
-      "server_port": 443,
-      "uuid": "dca9f3da-cb53-4be7-8805-637424f7437d",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-t1.roundtable-conf.com",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
+        "service_name": "grpc-tunnel"
       }
     },
     {
@@ -125,44 +130,48 @@
       }
     },
     {
-      "tag": "🇸🇪 Sweden | [*CIDR]-2",
+      "tag": "🇩🇪 Germany | [*CIDR] VK-2",
       "type": "vless",
-      "server": "141.98.189.36",
+      "server": "83.166.234.26",
       "server_port": 443,
-      "uuid": "9f47b9cf-6704-4545-9375-1333f66bbce8",
+      "uuid": "1b7ee703-fa08-4305-8469-ae3e30e61e44",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tr-grpc.offmode.tech",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "jijka.belka.tv",
+        "reality": {
+          "enabled": true,
+          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
+          "short_id": "a9dc98a7dc87a7dc"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "android"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇮 🇮🇷 [*CIDR]",
+      "type": "vless",
+      "server": "176.108.240.74",
+      "server_port": 2055,
+      "uuid": "8b052727-f424-4507-99b2-c4c2ff59bdf7",
+      "tls": {
+        "enabled": true,
+        "server_name": "site.ya-go.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM",
+          "short_id": "5fe09cd60df21c41"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "tr-grpc"
-      }
-    },
-    {
-      "tag": "🇸🇪 Sweden | [*CIDR]-3",
-      "type": "vless",
-      "server": "141.98.189.36",
-      "server_port": 443,
-      "uuid": "9f47b9cf-6704-4545-9375-1333f66bbce8",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr-xh.offmode.tech",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
+        "service_name": "sonya-grpc"
       }
     }
   ],
