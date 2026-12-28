@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 Czechia | 🌐 [*CIDR]",
-        "🇨🇿 Czechia | 🌐 | [*CIDR]",
-        "🇨🇿 Czechia | 🌐 | [*CIDR]-2",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]-2"
+        "🇺🇸 United States | 🌐 [*CIDR]",
+        "🇫🇮 Finland [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇺🇸 United States [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,126 +51,120 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 Czechia | 🌐 [*CIDR]",
-        "🇨🇿 Czechia | 🌐 | [*CIDR]",
-        "🇨🇿 Czechia | 🌐 | [*CIDR]-2",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]-2"
+        "🇺🇸 United States | 🌐 [*CIDR]",
+        "🇫🇮 Finland [*CIDR]",
+        "🇧🇬 Bulgaria [*CIDR] VK",
+        "🇺🇸 United States [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇨🇿 Czechia | 🌐 [*CIDR]",
+      "tag": "🇺🇸 United States | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "5.188.77.162",
-      "server_port": 443,
-      "uuid": "9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3",
-      "flow": "xtls-rprx-vision",
+      "server": "200.169.180.100",
+      "server_port": 453,
+      "uuid": "0d403c2a-c434-45bc-9b41-4c3aa2be6101",
       "tls": {
         "enabled": true,
-        "server_name": "pptest.userapi.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇿 Czechia | 🌐 | [*CIDR]",
-      "type": "vless",
-      "server": "5.188.77.162",
-      "server_port": 443,
-      "uuid": "9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pptest.userapi.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇨🇿 Czechia | 🌐 | [*CIDR]-2",
-      "type": "vless",
-      "server": "5.188.77.162",
-      "server_port": 443,
-      "uuid": "9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pptest.userapi.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o",
-          "short_id": ""
-        },
+        "server_name": "s10.24buratino.ru",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]",
-      "type": "vless",
-      "server": "sowt-analitics.me",
-      "server_port": 443,
-      "uuid": "3825dcb0-bc7e-4c8a-832e-b6d74c98e219",
-      "tls": {
-        "enabled": true,
-        "server_name": "sowt-analitics.me",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sowt-analitics.me"
-        },
-        "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
+        "type": "grpc",
+        "service_name": "buratino"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇺🇸 | [*CIDR]-2",
+      "tag": "🇫🇮 Finland [*CIDR]",
       "type": "vless",
-      "server": "sowt-analitics.me",
+      "server": "168.113.255.225",
       "server_port": 443,
-      "uuid": "3825dcb0-bc7e-4c8a-832e-b6d74c98e219",
+      "uuid": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "sowt-analitics.me",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "ru-cdn.cdn-ozon.icu",
+        "reality": {
+          "enabled": true,
+          "public_key": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
+          "short_id": "ad0cb77acd87a7ca"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "tag": "🇧🇬 Bulgaria [*CIDR] VK",
+      "type": "vless",
+      "server": "185.86.145.80",
+      "server_port": 443,
+      "uuid": "e7028e06-7576-4820-a6bf-5fc841e2faa9",
+      "tls": {
+        "enabled": true,
+        "server_name": "tehnomarket-ekb.cc"
       },
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "sowt-analitics.me"
+          "Host": "tehnomarket-ekb.cc"
         },
-        "path": "/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9"
+        "path": "/assets/chunk/KauOa99oO_5v"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]",
+      "type": "vless",
+      "server": "files-95.antiviruses.cc",
+      "server_port": 443,
+      "uuid": "187a5654-dea9-4637-b072-eb0580387ea6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "files-95.antiviruses.cc",
+        "reality": {
+          "enabled": true,
+          "public_key": "cuBHpXx3otc66irH5XCu5200hsEAqNz2srqBlGigA2E",
+          "short_id": "183280f38f72303d"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CIDR]",
+      "type": "vless",
+      "server": "claude.prem-ai.shop",
+      "server_port": 443,
+      "uuid": "3825dcb0-bc7e-4c8a-832e-b6d74c98e219",
+      "tls": {
+        "enabled": true,
+        "server_name": "claude.prem-ai.shop",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "claude.prem-ai.shop"
+        },
+        "path": "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588"
       }
     }
   ],
