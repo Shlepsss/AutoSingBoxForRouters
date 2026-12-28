@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States | 🌐 | [*CIDR]",
-        "🇫🇷 France | [*CIDR]"
+        "🇮🇱 Israel | 🌐 | [*CIDR]",
+        "🇰🇿 Kazakhstan | 🌐 | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇮🇱 Israel | 🌐 | [*CIDR]-2",
+        "🇨🇦 Canada | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,51 +51,47 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States | 🌐 | [*CIDR]",
-        "🇫🇷 France | [*CIDR]"
+        "🇮🇱 Israel | 🌐 | [*CIDR]",
+        "🇰🇿 Kazakhstan | 🌐 | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇮🇱 Israel | 🌐 | [*CIDR]-2",
+        "🇨🇦 Canada | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+      "tag": "🇮🇱 Israel | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "31.59.210.150",
-      "server_port": 2087,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
+      "server": "45.139.27.18",
+      "server_port": 443,
+      "uuid": "57cfe687-171f-417d-bd2d-272f97335585",
       "tls": {
         "enabled": true,
-        "server_name": "amsterdam.langio.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "689h_orrmWfjS3synOW8kevjxCq6Kab9Qnv_TKshgmg",
-          "short_id": "52502834d7113c47"
-        },
+        "server_name": "cdn-mow-104.uiu.fyi",
+        "alpn": [
+          "h2",
+          "h3"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR]-2",
+      "tag": "🇰🇿 Kazakhstan | 🌐 | [*CIDR]",
       "type": "vless",
-      "server": "31.59.210.153",
-      "server_port": 8444,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
+      "server": "82.97.207.242",
+      "server_port": 443,
+      "uuid": "ac100002-45be-11f1-8f3a-0242c1313c60",
       "tls": {
         "enabled": true,
-        "server_name": "amsterdam.langio.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "689h_orrmWfjS3synOW8kevjxCq6Kab9Qnv_TKshgmg",
-          "short_id": "52502834d7113c47"
-        },
+        "server_name": "cdn-nsk-02.uiu.fyi",
+        "alpn": [
+          "h2",
+          "h3"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -103,14 +99,18 @@
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "193.233.247.193",
+      "server": "138.16.203.130",
       "server_port": 443,
-      "uuid": "4aa54b4c-55b0-42c7-8b30-d3847a9b0dde",
+      "uuid": "e006929e-f674-000c-adfb-7f02f72a25b1",
       "tls": {
         "enabled": true,
-        "server_name": "vector.yoopiyo.ru",
+        "server_name": "138-16-203-130.sslip.io",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -118,42 +118,37 @@
       }
     },
     {
-      "tag": "🇺🇸 United States | 🌐 | [*CIDR]",
+      "tag": "🇮🇱 Israel | 🌐 | [*CIDR]-2",
       "type": "vless",
-      "server": "200.169.180.100",
-      "server_port": 453,
-      "uuid": "0d403c2a-c434-45bc-9b41-4c3aa2be6101",
+      "server": "45.139.27.18",
+      "server_port": 443,
+      "uuid": "57cfe687-171f-417d-bd2d-272f97335585",
       "tls": {
         "enabled": true,
-        "server_name": "s10.24buratino.ru",
+        "server_name": "cdn-mow-104.uiu.fyi",
         "alpn": [
-          "h2"
+          "h2",
+          "h3"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
       }
     },
     {
-      "tag": "🇫🇷 France | [*CIDR]",
+      "tag": "🇨🇦 Canada | [*CIDR]",
       "type": "vless",
-      "server": "31.59.210.153",
-      "server_port": 8443,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
+      "server": "194.87.190.249",
+      "server_port": 443,
+      "uuid": "ac100003-2633-11f1-b302-02425d7c019b",
       "tls": {
         "enabled": true,
-        "server_name": "stockholm.guidedtours.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "yxQFkQKYHYD7c7y2GCBNp6_f4NZ8WnSch6dOnDdfGB0",
-          "short_id": "d354b4f008a89d0f"
-        },
+        "server_name": "cdn-mow-100.uiu.fyi",
+        "alpn": [
+          "h2",
+          "h3"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"

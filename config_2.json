@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 Norway [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States [*CIDR]-2",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States [*CIDR]-3"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇵🇱 Poland | 🌐 | [*CIDR]",
+        "🇺🇸 United States | 🌐 | [*CIDR] VK",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇨🇦 Canada | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,17 +51,74 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 Norway [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States [*CIDR]-2",
-        "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States [*CIDR]-3"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇵🇱 Poland | 🌐 | [*CIDR]",
+        "🇺🇸 United States | 🌐 | [*CIDR] VK",
+        "🇳🇴 Norway | [*CIDR]",
+        "🇨🇦 Canada | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇴 Norway [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "type": "vless",
+      "server": "138.16.203.130",
+      "server_port": 443,
+      "uuid": "e006929e-f674-000c-adfb-7f02f72a25b1",
+      "tls": {
+        "enabled": true,
+        "server_name": "138-16-203-130.sslip.io",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇵🇱 Poland | 🌐 | [*CIDR]",
+      "type": "vless",
+      "server": "37.128.165.172",
+      "server_port": 443,
+      "uuid": "ac100002-80ae-11f1-9abc-0242773215cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "bonus00-02.uiu.fyi",
+        "alpn": [
+          "h2",
+          "h3"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States | 🌐 | [*CIDR] VK",
+      "type": "vless",
+      "server": "212.233.79.110",
+      "server_port": 443,
+      "uuid": "ac100002-eb6f-11f0-8d36-024282b8b21c",
+      "tls": {
+        "enabled": true,
+        "server_name": "play-msk2-80-cdp4.uiu.fyi",
+        "alpn": [
+          "h2",
+          "h3"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway | [*CIDR]",
       "type": "vless",
       "server": "176.108.243.97",
       "server_port": 9881,
@@ -76,7 +133,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "qq"
         }
       },
       "transport": {
@@ -85,86 +142,21 @@
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]",
+      "tag": "🇨🇦 Canada | [*CIDR]",
       "type": "vless",
-      "server": "85.198.87.160",
-      "server_port": 2052,
-      "uuid": "cc762291-9400-426b-893d-c946555e8686",
-      "tls": {
-        "enabled": true,
-        "server_name": "gosuslugi.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "yyF6G2jWNnOiePyRTGVhfDm0fOCWUdw45g4p_dUHuEY",
-          "short_id": "13c8b330e2fe57a2"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "api.v2.Channel"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]-2",
-      "type": "vless",
-      "server": "85.198.87.160",
-      "server_port": 2052,
-      "uuid": "cc762291-9400-426b-893d-c946555e8686",
-      "tls": {
-        "enabled": true,
-        "server_name": "gosuslugi.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "yyF6G2jWNnOiePyRTGVhfDm0fOCWUdw45g4p_dUHuEY",
-          "short_id": "13c8b330e2fe57a2"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "api.v2.Channel"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | [*CIDR]",
-      "type": "vless",
-      "server": "31.59.210.147",
-      "server_port": 8443,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "elbpfad.guidedtours.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "R9ulHhgmJe2zrClwEyVKpnlhww25_ArueK-bk60dBmk",
-          "short_id": "62190344d76b526f"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]-3",
-      "type": "vless",
-      "server": "85.192.30.162",
+      "server": "194.87.190.249",
       "server_port": 443,
-      "uuid": "4aa54b4c-55b0-42c7-8b30-d3847a9b0dde",
+      "uuid": "ac100003-2633-11f1-b302-02425d7c019b",
       "tls": {
         "enabled": true,
-        "server_name": "vertex.yoopiyo.ru",
+        "server_name": "cdn-mow-100.uiu.fyi",
+        "alpn": [
+          "h2",
+          "h3"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
       }
     }
