@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇺🇸 United States [*CIDR]-2",
         "🇺🇸 United States | [*CIDR]",
-        "🇫🇷 France | [*CIDR]",
-        "🇺🇸 United States | 🌐 | [*CIDR]",
-        "🇫🇷 France | [*CIDR]-2"
+        "🇺🇸 United States [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,34 +51,85 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇺🇸 United States [*CIDR]-2",
         "🇺🇸 United States | [*CIDR]",
-        "🇫🇷 France | [*CIDR]",
-        "🇺🇸 United States | 🌐 | [*CIDR]",
-        "🇫🇷 France | [*CIDR]-2"
+        "🇺🇸 United States [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR]",
+      "tag": "🇳🇴 Norway [*CIDR]",
       "type": "vless",
-      "server": "31.59.210.150",
-      "server_port": 2087,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
       "tls": {
         "enabled": true,
-        "server_name": "amsterdam.langio.online",
+        "server_name": "dl.google.com",
         "reality": {
           "enabled": true,
-          "public_key": "689h_orrmWfjS3synOW8kevjxCq6Kab9Qnv_TKshgmg",
-          "short_id": "52502834d7113c47"
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]",
+      "type": "vless",
+      "server": "85.198.87.160",
+      "server_port": 2052,
+      "uuid": "cc762291-9400-426b-893d-c946555e8686",
+      "tls": {
+        "enabled": true,
+        "server_name": "gosuslugi.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "yyF6G2jWNnOiePyRTGVhfDm0fOCWUdw45g4p_dUHuEY",
+          "short_id": "13c8b330e2fe57a2"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "api.v2.Channel"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]-2",
+      "type": "vless",
+      "server": "85.198.87.160",
+      "server_port": 2052,
+      "uuid": "cc762291-9400-426b-893d-c946555e8686",
+      "tls": {
+        "enabled": true,
+        "server_name": "gosuslugi.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "yyF6G2jWNnOiePyRTGVhfDm0fOCWUdw45g4p_dUHuEY",
+          "short_id": "13c8b330e2fe57a2"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "api.v2.Channel"
       }
     },
     {
@@ -98,71 +149,22 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "🇫🇷 France | [*CIDR]",
+      "tag": "🇺🇸 United States [*CIDR]-3",
       "type": "vless",
-      "server": "31.59.210.152",
-      "server_port": 2096,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
+      "server": "85.192.30.162",
+      "server_port": 443,
+      "uuid": "4aa54b4c-55b0-42c7-8b30-d3847a9b0dde",
       "tls": {
         "enabled": true,
-        "server_name": "lumiere.guidedtours.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "LOhFcOZz4gXTkhyVtUTFfdmVeJNmsT4dByZvhjoSAVM",
-          "short_id": "05f7b57b006e4a45"
-        },
+        "server_name": "vertex.yoopiyo.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | 🌐 | [*CIDR]",
-      "type": "vless",
-      "server": "200.169.180.100",
-      "server_port": 453,
-      "uuid": "0d403c2a-c434-45bc-9b41-4c3aa2be6101",
-      "tls": {
-        "enabled": true,
-        "server_name": "s10.24buratino.ru",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "tag": "🇫🇷 France | [*CIDR]-2",
-      "type": "vless",
-      "server": "31.59.210.150",
-      "server_port": 2096,
-      "uuid": "a745b0b9-01af-404b-a1fa-77108a5dafd2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lumiere.guidedtours.online",
-        "reality": {
-          "enabled": true,
-          "public_key": "LOhFcOZz4gXTkhyVtUTFfdmVeJNmsT4dByZvhjoSAVM",
-          "short_id": "05f7b57b006e4a45"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "edge"
         }
       }
     }

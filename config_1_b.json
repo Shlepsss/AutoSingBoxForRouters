@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 United States | 🌐 [*CIDR]",
-        "🇫🇮 Finland [*CIDR]",
-        "🇧🇬 Bulgaria [*CIDR] VK",
-        "🇺🇸 United States [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CIDR]"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
+        "🌐 Anycast-IP | 🇵🇱 [*CIDR]",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,120 +51,109 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 United States | 🌐 [*CIDR]",
-        "🇫🇮 Finland [*CIDR]",
-        "🇧🇬 Bulgaria [*CIDR] VK",
-        "🇺🇸 United States [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CIDR]"
+        "🇳🇱 The Netherlands | 🌐 [*CIDR]",
+        "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
+        "🌐 Anycast-IP | 🇵🇱 [*CIDR]",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇺🇸 United States | 🌐 [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR]",
       "type": "vless",
-      "server": "200.169.180.100",
-      "server_port": 453,
-      "uuid": "0d403c2a-c434-45bc-9b41-4c3aa2be6101",
+      "server": "66.90.95.10",
+      "server_port": 443,
+      "uuid": "009e50a6-b6fb-30c9-1444-25f5753bbcf6",
       "tls": {
         "enabled": true,
-        "server_name": "s10.24buratino.ru",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "clients.alfaboxsp.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇬🇧 🇳🇱 [*CIDR]",
+      "type": "vless",
+      "server": "194.58.92.11",
+      "server_port": 443,
+      "uuid": "3f967547-0f50-427f-8721-6c84e1428398",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.movie-hunter.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "OWLF8LGVVucSu0_829EFn6O9kEr64O892mtdmPIRPAo",
+          "short_id": "5789b3121684657e"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇵🇱 [*CIDR]",
+      "type": "vless",
+      "server": "194.26.229.23",
+      "server_port": 443,
+      "uuid": "009e50a6-b6fb-30c9-1444-25f5753bbcf6",
+      "tls": {
+        "enabled": true,
+        "server_name": "hm.homefen.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "type": "vless",
+      "server": "91.229.9.243",
+      "server_port": 443,
+      "uuid": "3f967547-0f50-427f-8721-6c84e1428398",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "dorodo.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38",
+          "short_id": "19bfe0e9bd4b8a01"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway [*CIDR]",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland [*CIDR]",
-      "type": "vless",
-      "server": "168.113.255.225",
-      "server_port": 443,
-      "uuid": "45b381fe-42cd-4b4c-9a4c-48cf5cbc0030",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru-cdn.cdn-ozon.icu",
-        "reality": {
-          "enabled": true,
-          "public_key": "mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs",
-          "short_id": "ad0cb77acd87a7ca"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇧🇬 Bulgaria [*CIDR] VK",
-      "type": "vless",
-      "server": "185.86.145.80",
-      "server_port": 443,
-      "uuid": "e7028e06-7576-4820-a6bf-5fc841e2faa9",
-      "tls": {
-        "enabled": true,
-        "server_name": "tehnomarket-ekb.cc"
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "tehnomarket-ekb.cc"
-        },
-        "path": "/assets/chunk/KauOa99oO_5v"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]",
-      "type": "vless",
-      "server": "files-95.antiviruses.cc",
-      "server_port": 443,
-      "uuid": "187a5654-dea9-4637-b072-eb0580387ea6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files-95.antiviruses.cc",
-        "reality": {
-          "enabled": true,
-          "public_key": "cuBHpXx3otc66irH5XCu5200hsEAqNz2srqBlGigA2E",
-          "short_id": "183280f38f72303d"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇫🇮 🇺🇸 [*CIDR]",
-      "type": "vless",
-      "server": "claude.prem-ai.shop",
-      "server_port": 443,
-      "uuid": "3825dcb0-bc7e-4c8a-832e-b6d74c98e219",
-      "tls": {
-        "enabled": true,
-        "server_name": "claude.prem-ai.shop",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "claude.prem-ai.shop"
-        },
-        "path": "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588"
+        "service_name": "grpc-tunnel"
       }
     }
   ],
