@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
         "🇳🇱 The Netherlands | [*CIDR]",
         "🇳🇱 The Netherlands | [*CIDR]-2",
         "🇳🇱 The Netherlands | [*CIDR]-3",
-        "🇳🇴 Norway [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]-4"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,107 +51,85 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
         "🇳🇱 The Netherlands | [*CIDR]",
         "🇳🇱 The Netherlands | [*CIDR]-2",
         "🇳🇱 The Netherlands | [*CIDR]-3",
-        "🇳🇴 Norway [*CIDR]",
-        "🇳🇱 The Netherlands [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]-4"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
       "type": "vless",
-      "server": "83.147.246.101",
-      "server_port": 459,
-      "uuid": "e18b43e0-a21e-429d-9ad1-2f03a45c7bcc",
+      "server": "66.90.90.165",
+      "server_port": 443,
+      "uuid": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
       "tls": {
         "enabled": true,
-        "server_name": "s3.24buratino.ru",
+        "server_name": "a96fc085.ferrin.uk",
         "alpn": [
           "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "type": "vless",
+      "server": "45.12.19.163",
+      "server_port": 8443,
+      "uuid": "cc762291-9400-426b-893d-c946555e8686",
+      "tls": {
+        "enabled": true,
+        "server_name": "veylr.org",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
+        "type": "ws",
+        "headers": {
+          "Host": "veylr.org"
+        },
+        "path": "/api/v2/events"
       }
     },
     {
       "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
       "type": "vless",
-      "server": "83.147.246.101",
-      "server_port": 459,
-      "uuid": "e18b43e0-a21e-429d-9ad1-2f03a45c7bcc",
+      "server": "45.12.19.163",
+      "server_port": 8443,
+      "uuid": "cc762291-9400-426b-893d-c946555e8686",
       "tls": {
         "enabled": true,
-        "server_name": "s3.24buratino.ru",
+        "server_name": "veylr.org",
         "alpn": [
-          "h2"
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "edge"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
+        "type": "ws",
+        "headers": {
+          "Host": "veylr.org"
+        },
+        "path": "/api/v2/events"
       }
     },
     {
       "tag": "🇳🇱 The Netherlands | [*CIDR]-3",
-      "type": "vless",
-      "server": "5.182.38.153",
-      "server_port": 31445,
-      "uuid": "e1707bd6-116b-42cd-883e-9f36dfe45af6",
-      "tls": {
-        "enabled": true,
-        "server_name": "balancer.fast1984.io",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "reserve-grpc"
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
       "server": "45.12.19.163",
       "server_port": 8443,
@@ -165,6 +143,31 @@
         "utls": {
           "enabled": true,
           "fingerprint": "android"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "veylr.org"
+        },
+        "path": "/api/v2/events"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR]-4",
+      "type": "vless",
+      "server": "45.12.19.163",
+      "server_port": 8443,
+      "uuid": "cc762291-9400-426b-893d-c946555e8686",
+      "tls": {
+        "enabled": true,
+        "server_name": "veylr.org",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
         }
       },
       "transport": {
