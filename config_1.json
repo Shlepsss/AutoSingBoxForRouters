@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇦 Canada | [*CIDR]",
-        "🇮🇱 Israel | 🌐 | [*CIDR]",
-        "🇵🇱 Poland | 🌐 | [*CIDR]",
-        "🇰🇿 Kazakhstan | 🌐 | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇧🇬 Bulgaria | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,66 +51,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇦 Canada | [*CIDR]",
-        "🇮🇱 Israel | 🌐 | [*CIDR]",
-        "🇵🇱 Poland | 🌐 | [*CIDR]",
-        "🇰🇿 Kazakhstan | 🌐 | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇧🇬 Bulgaria | [*CIDR]",
+        "🇳🇴 Norway [*CIDR]",
+        "🇳🇱 The Netherlands [*CIDR]",
+        "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇨🇦 Canada | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "194.87.190.249",
+      "server": "138.16.203.130",
       "server_port": 443,
-      "uuid": "ac100003-2633-11f1-b302-02425d7c019b",
+      "uuid": "e006929e-f674-000c-adfb-7f02f72a25b1",
       "tls": {
         "enabled": true,
-        "server_name": "cdn-mow-100.uiu.fyi",
-        "alpn": [
-          "h2",
-          "h3"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇮🇱 Israel | 🌐 | [*CIDR]",
-      "type": "vless",
-      "server": "45.139.27.18",
-      "server_port": 443,
-      "uuid": "57cfe687-171f-417d-bd2d-272f97335585",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn-mow-104.uiu.fyi",
-        "alpn": [
-          "h2",
-          "h3"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland | 🌐 | [*CIDR]",
-      "type": "vless",
-      "server": "37.128.165.172",
-      "server_port": 443,
-      "uuid": "ac100002-80ae-11f1-9abc-0242773215cf",
-      "tls": {
-        "enabled": true,
-        "server_name": "bonus00-02.uiu.fyi",
-        "alpn": [
-          "h2",
-          "h3"
-        ],
+        "server_name": "138-16-203-130.sslip.io",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -118,26 +76,52 @@
       }
     },
     {
-      "tag": "🇰🇿 Kazakhstan | 🌐 | [*CIDR]",
+      "tag": "🇧🇬 Bulgaria | [*CIDR]",
       "type": "vless",
-      "server": "82.97.207.242",
-      "server_port": 443,
-      "uuid": "ac100002-45be-11f1-8f3a-0242c1313c60",
+      "server": "195.133.61.26",
+      "server_port": 8447,
+      "uuid": "fd2d497a-8aa5-4786-a0ef-5ac778d249f3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn-nsk-02.uiu.fyi",
-        "alpn": [
-          "h2",
-          "h3"
-        ],
+        "server_name": "www.cooolbox.bg",
+        "reality": {
+          "enabled": true,
+          "public_key": "H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw",
+          "short_id": "44087498a48b1bce"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "android"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "tag": "🇳🇴 Norway [*CIDR]",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR]",
       "type": "vless",
       "server": "138.16.203.130",
       "server_port": 443,
@@ -151,7 +135,25 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | 🌐 [*CIDR] Beeline",
+      "type": "vless",
+      "server": "66.90.90.165",
+      "server_port": 443,
+      "uuid": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+      "tls": {
+        "enabled": true,
+        "server_name": "a96fc085.ferrin.uk",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
         }
       }
     }
