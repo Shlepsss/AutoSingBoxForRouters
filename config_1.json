@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇱 The Netherlands | [*CIDR]",
+        "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
         "🇳🇴 Norway | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]-3",
-        "🇳🇴 Norway [*CIDR]"
+        "🇳🇴 Norway | [*CIDR]-2"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,33 +51,73 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇱 The Netherlands | [*CIDR]",
+        "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
         "🇳🇴 Norway | [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]-3",
-        "🇳🇴 Norway [*CIDR]"
+        "🇳🇴 Norway | [*CIDR]-2"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
+      "tag": "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
       "type": "vless",
-      "server": "195.80.51.219",
+      "server": "95.163.211.245",
+      "server_port": 80,
+      "uuid": "42c9a9fb-e628-4c33-804a-f97cb022fd80",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "type": "vless",
+      "server": "31.177.111.141",
       "server_port": 443,
-      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
       "tls": {
         "enabled": true,
-        "server_name": "195.80.51.219",
-        "reality": {
-          "enabled": true,
-          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-          "short_id": "db04ce8bdb8900f1"
-        },
+        "server_name": "31.177.111.141",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "31.177.111.141"
+        },
+        "path": "/service/events/404a24ab3a2c/"
+      }
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
+      "type": "vless",
+      "server": "31.177.111.141",
+      "server_port": 443,
+      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "tls": {
+        "enabled": true,
+        "server_name": "31.177.111.141",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "31.177.111.141"
+        },
+        "path": "/service/events/404a24ab3a2c/"
       }
     },
     {
@@ -96,7 +136,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "qq"
         }
       },
       "transport": {
@@ -105,47 +145,7 @@
       }
     },
     {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
-      "type": "vless",
-      "server": "195.80.51.219",
-      "server_port": 443,
-      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
-      "tls": {
-        "enabled": true,
-        "server_name": "195.80.51.219",
-        "reality": {
-          "enabled": true,
-          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-          "short_id": "db04ce8bdb8900f1"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]-3",
-      "type": "vless",
-      "server": "195.80.51.219",
-      "server_port": 443,
-      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
-      "tls": {
-        "enabled": true,
-        "server_name": "195.80.51.219",
-        "reality": {
-          "enabled": true,
-          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-          "short_id": "db04ce8bdb8900f1"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway [*CIDR]",
+      "tag": "🇳🇴 Norway | [*CIDR]-2",
       "type": "vless",
       "server": "176.108.243.97",
       "server_port": 9881,
@@ -160,7 +160,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
