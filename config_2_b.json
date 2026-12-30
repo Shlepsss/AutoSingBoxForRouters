@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇳🇴 Norway | [*CIDR]-2",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]-2",
+        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]-3",
+        "🇩🇪 Germany | [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,24 +51,112 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
-        "🇳🇴 Norway | [*CIDR]",
-        "🇳🇴 Norway | [*CIDR]-2",
-        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]-2",
+        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]-3",
+        "🇩🇪 Germany | [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "31.177.111.141",
-      "server_port": 443,
-      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+      "server": "83.147.246.101",
+      "server_port": 459,
+      "uuid": "e18b43e0-a21e-429d-9ad1-2f03a45c7bcc",
       "tls": {
         "enabled": true,
-        "server_name": "31.177.111.141",
+        "server_name": "s3.24buratino.ru",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "buratino"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]",
+      "type": "vless",
+      "server": "46.229.214.66",
+      "server_port": 455,
+      "uuid": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
+      "tls": {
+        "enabled": true,
+        "server_name": "s2.24buratino.ru",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "buratino"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]-2",
+      "type": "vless",
+      "server": "46.229.214.66",
+      "server_port": 455,
+      "uuid": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
+      "tls": {
+        "enabled": true,
+        "server_name": "s2.24buratino.ru",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "buratino"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]-3",
+      "type": "vless",
+      "server": "46.229.214.66",
+      "server_port": 455,
+      "uuid": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
+      "tls": {
+        "enabled": true,
+        "server_name": "s2.24buratino.ru",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "buratino"
+      }
+    },
+    {
+      "tag": "🇩🇪 Germany | [*CIDR]",
+      "type": "vless",
+      "server": "94.103.90.148",
+      "server_port": 8111,
+      "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
+      "tls": {
+        "enabled": true,
+        "server_name": "cascade-va304.axolab.org",
         "alpn": [
           "http/1.1"
         ],
@@ -80,106 +168,9 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "31.177.111.141"
+          "Host": "cascade-va304.axolab.org"
         },
-        "path": "/service/events/404a24ab3a2c/"
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway | [*CIDR]",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": "🇳🇴 Norway | [*CIDR]-2",
-      "type": "vless",
-      "server": "176.108.243.97",
-      "server_port": 9881,
-      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
-          "short_id": "aabb"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-tunnel"
-      }
-    },
-    {
-      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]-2",
-      "type": "vless",
-      "server": "31.177.111.141",
-      "server_port": 443,
-      "uuid": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
-      "tls": {
-        "enabled": true,
-        "server_name": "31.177.111.141",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "31.177.111.141"
-        },
-        "path": "/service/events/404a24ab3a2c/"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
-      "type": "vless",
-      "server": "194.87.144.254",
-      "server_port": 20463,
-      "uuid": "805d681d-4f05-41eb-a0af-7c37a433505b",
-      "tls": {
-        "enabled": true,
-        "server_name": "skills.0x.no",
-        "reality": {
-          "enabled": true,
-          "public_key": "aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU",
-          "short_id": "ec8fbc6ab71c3221"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "d82ce242de"
+        "path": "/pilot-ws"
       }
     }
   ],
