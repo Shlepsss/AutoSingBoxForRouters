@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 United Kingdom | 🌐 | [*CIDR]",
-        "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]",
-        "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]-2",
-        "🇬🇧 United Kingdom | 🌐 | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇳🇴 Norway | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇳🇴 Norway | [*CIDR]-2",
+        "🇳🇱 The Netherlands | [*CIDR]-2",
+        "🇳🇱 The Netherlands | [*CIDR]-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,130 +51,121 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 United Kingdom | 🌐 | [*CIDR]",
-        "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]",
-        "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]-2",
-        "🇬🇧 United Kingdom | 🌐 | [*CIDR]-2",
-        "🇳🇱 The Netherlands | [*CIDR]"
+        "🇳🇴 Norway | [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR]",
+        "🇳🇴 Norway | [*CIDR]-2",
+        "🇳🇱 The Netherlands | [*CIDR]-2",
+        "🇳🇱 The Netherlands | [*CIDR]-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇬🇧 United Kingdom | 🌐 | [*CIDR]",
+      "tag": "🇳🇴 Norway | [*CIDR]",
       "type": "vless",
-      "server": "89.19.222.242",
-      "server_port": 443,
-      "uuid": "47ca4852-2813-41f8-bc08-64e768d353a5",
-      "flow": "xtls-rprx-vision",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
       "tls": {
         "enabled": true,
-        "server_name": "musicboss.eu",
+        "server_name": "dl.google.com",
         "reality": {
           "enabled": true,
-          "public_key": "QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I",
-          "short_id": "197e9c7abe"
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]",
       "type": "vless",
-      "server": "sprout.sport.sowt2.app",
+      "server": "195.80.51.219",
       "server_port": 443,
-      "uuid": "61c48d35-1afe-44fd-a837-4a70e496f18c",
+      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
       "tls": {
         "enabled": true,
-        "server_name": "sprout.sport.sowt2.app",
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "195.80.51.219",
+        "reality": {
+          "enabled": true,
+          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "short_id": "db04ce8bdb8900f1"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇴 Norway | [*CIDR]-2",
+      "type": "vless",
+      "server": "176.108.243.97",
+      "server_port": 9881,
+      "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.google.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+          "short_id": "aabb"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "android"
         }
       },
       "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sprout.sport.sowt2.app"
-        },
-        "path": "/gateway/v1/ws/d278a5202ad59252716893c94c3f5a37"
+        "type": "grpc",
+        "service_name": "grpc-tunnel"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇳🇱 🇺🇸 | [*CIDR]-2",
+      "tag": "🇳🇱 The Netherlands | [*CIDR]-2",
       "type": "vless",
-      "server": "sprout.sport.sowt2.app",
+      "server": "195.80.51.219",
       "server_port": 443,
-      "uuid": "61c48d35-1afe-44fd-a837-4a70e496f18c",
+      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
       "tls": {
         "enabled": true,
-        "server_name": "sprout.sport.sowt2.app",
-        "alpn": [
-          "[\"http/1.1\"]"
-        ],
+        "server_name": "195.80.51.219",
+        "reality": {
+          "enabled": true,
+          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "short_id": "db04ce8bdb8900f1"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR]-3",
+      "type": "vless",
+      "server": "195.80.51.219",
+      "server_port": 443,
+      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
+      "tls": {
+        "enabled": true,
+        "server_name": "195.80.51.219",
+        "reality": {
+          "enabled": true,
+          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "short_id": "db04ce8bdb8900f1"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sprout.sport.sowt2.app"
-        },
-        "path": "/gateway/v1/ws/d278a5202ad59252716893c94c3f5a37"
-      }
-    },
-    {
-      "tag": "🇬🇧 United Kingdom | 🌐 | [*CIDR]-2",
-      "type": "vless",
-      "server": "89.19.222.242",
-      "server_port": 443,
-      "uuid": "47ca4852-2813-41f8-bc08-64e768d353a5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "musicboss.eu",
-        "reality": {
-          "enabled": true,
-          "public_key": "QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I",
-          "short_id": "197e9c7abe"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
-      "type": "vless",
-      "server": "31.207.77.90",
-      "server_port": 8443,
-      "uuid": "cc762291-9400-426b-893d-c946555e8686",
-      "tls": {
-        "enabled": true,
-        "server_name": "sub2.veylr.org",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "veylr.org"
-        },
-        "path": "/api/v2/events"
       }
     }
   ],
