@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇩🇪 Germany [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]",
-        "🌐 Anycast-IP | 🇳🇱 [*CIDR]"
+        "🇺🇸 United States | [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇺🇸 United States [*CIDR]-2",
+        "🇺🇸 United States [*CIDR]-3",
+        "🇺🇸 United States [*CIDR]-4"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,66 +51,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]",
-        "🇳🇱 The Netherlands | [*CIDR]",
-        "🇩🇪 Germany [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]",
-        "🌐 Anycast-IP | 🇳🇱 [*CIDR]"
+        "🇺🇸 United States | [*CIDR]",
+        "🇺🇸 United States [*CIDR]",
+        "🇺🇸 United States [*CIDR]-2",
+        "🇺🇸 United States [*CIDR]-3",
+        "🇺🇸 United States [*CIDR]-4"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇫🇮 🇬🇧 [*CIDR]",
+      "tag": "🇺🇸 United States | [*CIDR]",
       "type": "vless",
-      "server": "5.23.54.145",
-      "server_port": 455,
-      "uuid": "c09ff94f-3572-4d46-ac57-4bf2217edb60",
+      "server": "37.233.80.106",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "s13.24buratino.ru",
+        "server_name": "us.node.aleque-cdn.net",
         "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "tag": "🇳🇱 The Netherlands | [*CIDR]",
-      "type": "vless",
-      "server": "5.23.54.145",
-      "server_port": 459,
-      "uuid": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
-      "tls": {
-        "enabled": true,
-        "server_name": "s13.24buratino.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
-      }
-    },
-    {
-      "tag": "🇩🇪 Germany [*CIDR]",
-      "type": "vless",
-      "server": "94.103.90.148",
-      "server_port": 8111,
-      "uuid": "368f7f2a-6d52-44ad-88a4-da5a8f6c29f7",
-      "tls": {
-        "enabled": true,
-        "server_name": "cascade-va304.axolab.org",
-        "alpn": [
+          "h2",
           "http/1.1"
         ],
         "utls": {
@@ -121,44 +81,49 @@
       "transport": {
         "type": "ws",
         "headers": {
-          "Host": "cascade-va304.axolab.org"
+          "Host": "us.node.aleque-cdn.net"
         },
-        "path": "/pilot-ws"
+        "path": "/entry/aleque/us"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇫🇮 🇬🇧 | [*CIDR]",
+      "tag": "🇺🇸 United States [*CIDR]",
       "type": "vless",
-      "server": "46.229.214.66",
-      "server_port": 455,
-      "uuid": "abc7cb99-684e-4e62-87ba-6b8a388a990c",
+      "server": "37.233.80.106",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "s2.24buratino.ru",
+        "server_name": "us.node.aleque-cdn.net",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
+        "type": "ws",
+        "headers": {
+          "Host": "us.node.aleque-cdn.net"
+        },
+        "path": "/entry/aleque/us"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇳🇱 [*CIDR]",
+      "tag": "🇺🇸 United States [*CIDR]-2",
       "type": "vless",
-      "server": "5.23.54.145",
-      "server_port": 459,
-      "uuid": "1c8bb9c8-1d53-46df-985f-9616ed58afbb",
+      "server": "37.233.80.106",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "s13.24buratino.ru",
+        "server_name": "us.node.aleque-cdn.net",
         "alpn": [
-          "h2"
+          "h2",
+          "http/1.1"
         ],
         "utls": {
           "enabled": true,
@@ -166,8 +131,63 @@
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "buratino"
+        "type": "ws",
+        "headers": {
+          "Host": "us.node.aleque-cdn.net"
+        },
+        "path": "/entry/aleque/us"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]-3",
+      "type": "vless",
+      "server": "37.233.80.106",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "tls": {
+        "enabled": true,
+        "server_name": "us.node.aleque-cdn.net",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "us.node.aleque-cdn.net"
+        },
+        "path": "/entry/aleque/us"
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]-4",
+      "type": "vless",
+      "server": "37.233.80.106",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "tls": {
+        "enabled": true,
+        "server_name": "us.node.aleque-cdn.net",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "us.node.aleque-cdn.net"
+        },
+        "path": "/entry/aleque/us"
       }
     }
   ],
