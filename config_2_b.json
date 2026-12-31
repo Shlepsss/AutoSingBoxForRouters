@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 United States [*CIDR]",
         "🇺🇸 United States | [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
-        "🇺🇸 United States [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]-3"
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK-2",
+        "🇺🇸 United States [*CIDR]"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,40 +51,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 United States [*CIDR]",
         "🇺🇸 United States | [*CIDR]",
-        "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
-        "🇺🇸 United States [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]-3"
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK-2",
+        "🇺🇸 United States [*CIDR]"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]",
-      "type": "vless",
-      "server": "37.233.80.106",
-      "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "tls": {
-        "enabled": true,
-        "server_name": "us.node.aleque-cdn.net",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "us.node.aleque-cdn.net"
-        },
-        "path": "/entry/aleque/us"
-      }
     },
     {
       "tag": "🇺🇸 United States | [*CIDR]",
@@ -113,43 +87,70 @@
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
       "type": "vless",
-      "server": "95.163.211.245",
-      "server_port": 80,
-      "uuid": "42c9a9fb-e628-4c33-804a-f97cb022fd80",
-      "transport": {
-        "type": "ws"
+      "server": "fsdfgdfgr3.whitenw.net",
+      "server_port": 9443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "smotrim.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+          "short_id": "a72e90b4"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]-2",
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
       "type": "vless",
-      "server": "37.233.80.106",
-      "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "server": "fsdfgdfgr3.whitenw.net",
+      "server_port": 9443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "us.node.aleque-cdn.net",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "smotrim.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+          "short_id": "a72e90b4"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "us.node.aleque-cdn.net"
-        },
-        "path": "/entry/aleque/us"
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]-3",
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK-2",
+      "type": "vless",
+      "server": "fsdfgdfgr3.whitenw.net",
+      "server_port": 9443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "smotrim.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+          "short_id": "a72e90b4"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 United States [*CIDR]",
       "type": "vless",
       "server": "37.233.80.106",
       "server_port": 443,
@@ -163,7 +164,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "ios"
         }
       },
       "transport": {
