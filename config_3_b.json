@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 Sweden [*CIDR] VK",
-        "🇸🇪 Sweden [*CIDR] VK-2",
         "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
-        "🇸🇪 Sweden [*CIDR] VK-3",
-        "🇫🇮 Finland [*CIDR] VK"
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR] VK",
+        "🇫🇮 Finland [*CIDR] VK-2",
+        "🇫🇮 Finland [*CIDR] VK-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,46 +51,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 Sweden [*CIDR] VK",
-        "🇸🇪 Sweden [*CIDR] VK-2",
         "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
-        "🇸🇪 Sweden [*CIDR] VK-3",
-        "🇫🇮 Finland [*CIDR] VK"
+        "🇫🇮 Finland [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR] VK",
+        "🇫🇮 Finland [*CIDR] VK-2",
+        "🇫🇮 Finland [*CIDR] VK-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
-    },
-    {
-      "tag": "🇸🇪 Sweden [*CIDR] VK",
-      "type": "vless",
-      "server": "app2.mdstm.com",
-      "server_port": 443,
-      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "app2.mdstm.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇪 Sweden [*CIDR] VK-2",
-      "type": "vless",
-      "server": "83.166.235.220",
-      "server_port": 443,
-      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "app2.mdstm.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
     },
     {
       "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
@@ -114,15 +82,62 @@
       }
     },
     {
-      "tag": "🇸🇪 Sweden [*CIDR] VK-3",
+      "tag": "🇫🇮 Finland [*CIDR] VK",
       "type": "vless",
-      "server": "83.166.235.220",
+      "server": "85.192.34.9",
       "server_port": 443,
-      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
+      "uuid": "1a1d0c59-47d3-45d8-8a25-f1d5db926019",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "app2.mdstm.com",
+        "server_name": "cur-hetz1.lunarcheck.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4",
+          "short_id": "abcd1234"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland | [*CIDR] VK",
+      "type": "vless",
+      "server": "85.192.34.9",
+      "server_port": 443,
+      "uuid": "1a1d0c59-47d3-45d8-8a25-f1d5db926019",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cur-hetz1.lunarcheck.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4",
+          "short_id": "abcd1234"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 Finland [*CIDR] VK-2",
+      "type": "vless",
+      "server": "85.192.34.9",
+      "server_port": 443,
+      "uuid": "1a1d0c59-47d3-45d8-8a25-f1d5db926019",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cur-hetz1.lunarcheck.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4",
+          "short_id": "abcd1234"
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "safari"
@@ -130,7 +145,7 @@
       }
     },
     {
-      "tag": "🇫🇮 Finland [*CIDR] VK",
+      "tag": "🇫🇮 Finland [*CIDR] VK-3",
       "type": "vless",
       "server": "85.192.34.9",
       "server_port": 443,
