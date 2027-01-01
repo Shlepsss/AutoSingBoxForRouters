@@ -34,8 +34,10 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 Finland | 🌐 | [SNI-RU] id.vk.com",
-        "🇫🇮 Finland | 🌐 | [SNI-RU] id.vk.com-2"
+        "🇪🇸 Spain | [SNI-RU] storage.yandexcloud.net",
+        "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net",
+        "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net-2",
+        "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net-3"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -48,58 +50,96 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 Finland | 🌐 | [SNI-RU] id.vk.com",
-        "🇫🇮 Finland | 🌐 | [SNI-RU] id.vk.com-2"
+        "🇪🇸 Spain | [SNI-RU] storage.yandexcloud.net",
+        "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net",
+        "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net-2",
+        "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net-3"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇫🇮 Finland | 🌐 | [SNI-RU] id.vk.com",
+      "tag": "🇪🇸 Spain | [SNI-RU] storage.yandexcloud.net",
       "type": "vless",
-      "server": "bs.u1.1tut1.click",
+      "server": "de.axolab.org",
       "server_port": 443,
-      "uuid": "7fe96d39-d98a-4bd1-9e40-8b37b721e09f",
+      "uuid": "693a7f2e-46f4-4dec-8bda-1bc981e7b0ad",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "id.vk.com",
+        "server_name": "storage.yandexcloud.net",
         "reality": {
           "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
+          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
+          "short_id": "c44bcdb731f12c41"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net",
+      "type": "vless",
+      "server": "de.axolab.org",
+      "server_port": 443,
+      "uuid": "693a7f2e-46f4-4dec-8bda-1bc981e7b0ad",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
+          "short_id": "c44bcdb731f12c41"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net-2",
+      "type": "vless",
+      "server": "de.axolab.org",
+      "server_port": 443,
+      "uuid": "693a7f2e-46f4-4dec-8bda-1bc981e7b0ad",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
+          "short_id": "c44bcdb731f12c41"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇸 Spain [SNI-RU] storage.yandexcloud.net-3",
+      "type": "vless",
+      "server": "de.axolab.org",
+      "server_port": 443,
+      "uuid": "693a7f2e-46f4-4dec-8bda-1bc981e7b0ad",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "reality": {
+          "enabled": true,
+          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
+          "short_id": "c44bcdb731f12c41"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "safari"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "vless-grpc-reality"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | 🌐 | [SNI-RU] id.vk.com-2",
-      "type": "vless",
-      "server": "bs.u1.1tut1.click",
-      "server_port": 443,
-      "uuid": "7fe96d39-d98a-4bd1-9e40-8b37b721e09f",
-      "tls": {
-        "enabled": true,
-        "server_name": "id.vk.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "short_id": ""
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "vless-grpc-reality"
       }
     }
   ],
