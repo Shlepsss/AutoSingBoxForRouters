@@ -31,22 +31,123 @@
       "type": "block"
     },
     {
-      "type": "selector",
-      "tag": "select",
+      "type": "urltest",
+      "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK"
+        "🌐 Anycast-IP | 🇪🇸 🇵🇱 | [*CIDR] VK",
+        "🇸🇪 Sweden [*CIDR] VK",
+        "🇸🇪 Sweden | [*CIDR] VK",
+        "🇸🇪 Sweden [*CIDR] VK-2",
+        "🇳🇱 The Netherlands | [*CIDR] VK"
       ],
-      "default": "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
+      "url": "https://google.com/generate_204",
+      "interval": "1m",
+      "tolerance": 250,
+      "idle_timeout": "30m",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK",
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🌐 Anycast-IP | 🇪🇸 🇵🇱 | [*CIDR] VK",
+        "🇸🇪 Sweden [*CIDR] VK",
+        "🇸🇪 Sweden | [*CIDR] VK",
+        "🇸🇪 Sweden [*CIDR] VK-2",
+        "🇳🇱 The Netherlands | [*CIDR] VK"
+      ],
+      "default": "auto",
+      "interrupt_exist_connections": false
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇪🇸 🇵🇱 | [*CIDR] VK",
       "type": "vless",
-      "server": "95.163.211.245",
-      "server_port": 80,
-      "uuid": "42c9a9fb-e628-4c33-804a-f97cb022fd80",
-      "transport": {
-        "type": "ws"
+      "server": "89.208.223.168",
+      "server_port": 3443,
+      "uuid": "cfdece4b-8f92-0bb8-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "admin.o3t.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "IsDi4aJ4kZQYpT7DxBGP1gluEyaFgPUz-6uGqLOZowc",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇪 Sweden [*CIDR] VK",
+      "type": "vless",
+      "server": "83.166.235.220",
+      "server_port": 443,
+      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app2.mdstm.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇪 Sweden | [*CIDR] VK",
+      "type": "vless",
+      "server": "83.166.235.220",
+      "server_port": 443,
+      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app2.mdstm.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇪 Sweden [*CIDR] VK-2",
+      "type": "vless",
+      "server": "83.166.235.220",
+      "server_port": 443,
+      "uuid": "87574c59-5e91-4ca6-bd25-22ddb6f1b5d4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app2.mdstm.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
+      "type": "vless",
+      "server": "212.233.97.7",
+      "server_port": 4443,
+      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rozetked.me",
+        "reality": {
+          "enabled": true,
+          "public_key": "KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
       }
     }
   ],

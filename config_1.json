@@ -35,10 +35,10 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]-3"
+        "🌐 Anycast-IP | 🇰🇿 🇳🇱 | [*CIDR] VK",
+        "🇪🇪 Estonia | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR] VK",
+        "🇳🇱 The Netherlands [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -52,10 +52,10 @@
       "outbounds": [
         "auto",
         "🇺🇸 United States | [*CIDR]",
-        "🇺🇸 United States [*CIDR]",
-        "🇺🇸 United States | [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]-2",
-        "🇺🇸 United States [*CIDR]-3"
+        "🌐 Anycast-IP | 🇰🇿 🇳🇱 | [*CIDR] VK",
+        "🇪🇪 Estonia | 🌐 [*CIDR]",
+        "🇳🇱 The Netherlands | [*CIDR] VK",
+        "🇳🇱 The Netherlands [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
@@ -74,83 +74,6 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "ro.node.aleque-cdn.net"
-        },
-        "path": "/entry/aleque/ro"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]",
-      "type": "vless",
-      "server": "81.163.26.47",
-      "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "tls": {
-        "enabled": true,
-        "server_name": "ro.node.aleque-cdn.net",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "ro.node.aleque-cdn.net"
-        },
-        "path": "/entry/aleque/ro"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States | [*CIDR]-2",
-      "type": "vless",
-      "server": "81.163.26.47",
-      "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "tls": {
-        "enabled": true,
-        "server_name": "ro.node.aleque-cdn.net",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "ro.node.aleque-cdn.net"
-        },
-        "path": "/entry/aleque/ro"
-      }
-    },
-    {
-      "tag": "🇺🇸 United States [*CIDR]-2",
-      "type": "vless",
-      "server": "81.163.26.47",
-      "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "tls": {
-        "enabled": true,
-        "server_name": "ro.node.aleque-cdn.net",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
           "fingerprint": "firefox"
         }
       },
@@ -163,29 +86,86 @@
       }
     },
     {
-      "tag": "🇺🇸 United States [*CIDR]-3",
+      "tag": "🌐 Anycast-IP | 🇰🇿 🇳🇱 | [*CIDR] VK",
       "type": "vless",
-      "server": "81.163.26.47",
+      "server": "ru-kz.x8lab.org",
       "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "uuid": "fba05547-b40c-4cb0-af92-a5414bbca831",
       "tls": {
         "enabled": true,
-        "server_name": "ro.node.aleque-cdn.net",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "tradingview.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ",
+          "short_id": "c44bcdb731f12c41"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🇪🇪 Estonia | 🌐 [*CIDR]",
+      "type": "vless",
+      "server": "37.233.80.178",
+      "server_port": 3443,
+      "uuid": "cfdece4b-8f92-07d1-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "nic.ee",
+        "reality": {
+          "enabled": true,
+          "public_key": "iiNPbxZSCUtCTb_E4MAESgZKO5JXBdauXX8xKzF9KkA",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | [*CIDR] VK",
+      "type": "vless",
+      "server": "212.233.97.7",
+      "server_port": 4443,
+      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rozetked.me",
+        "reality": {
+          "enabled": true,
+          "public_key": "KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc",
+          "short_id": ""
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands [*CIDR] VK",
+      "type": "vless",
+      "server": "212.233.97.7",
+      "server_port": 4443,
+      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rozetked.me",
+        "reality": {
+          "enabled": true,
+          "public_key": "KDxxzdiYkpaZ6_Z5P6nV-kYQzOaz3VTn92yOi5uZyGc",
+          "short_id": ""
+        },
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "ro.node.aleque-cdn.net"
-        },
-        "path": "/entry/aleque/ro"
       }
     }
   ],
