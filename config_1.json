@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 Finland | [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
-        "🇫🇮 Finland | [*CIDR]-2",
-        "🇫🇮 Finland | [*CIDR]-3",
-        "🇫🇮 Finland | [*CIDR]-4"
+        "🇩🇪 Germany | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,39 +51,106 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 Finland | [*CIDR]",
-        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
-        "🇫🇮 Finland | [*CIDR]-2",
-        "🇫🇮 Finland | [*CIDR]-3",
-        "🇫🇮 Finland | [*CIDR]-4"
+        "🇩🇪 Germany | [*CIDR]",
+        "🇩🇪 Germany | [*CIDR]-2",
+        "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK",
+        ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🇫🇮 Finland | [*CIDR]",
+      "tag": "🇩🇪 Germany | [*CIDR]",
       "type": "vless",
-      "server": "vkru.juk.su",
-      "server_port": 80,
-      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
+      "server": "5.178.85.134",
+      "server_port": 443,
+      "uuid": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.juk.su",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "crank.kachow.ink",
+        "reality": {
+          "enabled": true,
+          "public_key": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
+          "short_id": "5c12900f3fc5d9ee"
+        },
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
+      "tag": "🇩🇪 Germany | [*CIDR]-2",
+      "type": "vless",
+      "server": "5.178.85.134",
+      "server_port": 443,
+      "uuid": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "crank.kachow.ink",
+        "reality": {
+          "enabled": true,
+          "public_key": "Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ",
+          "short_id": "5c12900f3fc5d9ee"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 The Netherlands | 🌐 | [*CIDR] VK",
+      "type": "vless",
+      "server": "sub-edge-11-1g.xrent.cloud",
+      "server_port": 10451,
+      "uuid": "9b077695-3ec4-49a7-ab64-9c4aa00f988e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "7vCnf3zEJwCEYQOBg0SMnFGt6s9pO7xrIRe-Nb_0gXk",
+          "short_id": "5d83969d9d73dcbe"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": ".𖥔 ݁ ˖ִ🛸༄˖°. | [*CIDR]",
+      "type": "vless",
+      "server": "happ.baza52.pro",
+      "server_port": 443,
+      "uuid": "f09102ce-f2b6-4373-a94b-28507446b0be",
+      "tls": {
+        "enabled": true,
+        "server_name": "happ.baza52.pro",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "happ.baza52.pro"
+        },
+        "path": "/vpn/gift48/modes/1"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
       "type": "vless",
       "server": "fsdfgdfgr3.whitenw.net",
       "server_port": 9443,
@@ -99,74 +166,8 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-2",
-      "type": "vless",
-      "server": "vkru.juk.su",
-      "server_port": 80,
-      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.juk.su",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-3",
-      "type": "vless",
-      "server": "vkru.juk.su",
-      "server_port": 80,
-      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.juk.su",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
           "fingerprint": "firefox"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "tag": "🇫🇮 Finland | [*CIDR]-4",
-      "type": "vless",
-      "server": "vkru.juk.su",
-      "server_port": 80,
-      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.juk.su",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     }
   ],
