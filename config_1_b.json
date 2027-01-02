@@ -34,11 +34,11 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK-2",
-        "🇵🇱 Poland | [*CIDR] VK",
-        "🇵🇱 Poland | [*CIDR] VK-2",
-        "🌐 Anycast-IP | 🇵🇱 [*CIDR] VK"
+        "🇫🇮 Finland | [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR]-2",
+        "🇫🇮 Finland | [*CIDR]-3",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
       ],
       "url": "https://google.com/generate_204",
       "interval": "1m",
@@ -51,17 +51,39 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
-        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK-2",
-        "🇵🇱 Poland | [*CIDR] VK",
-        "🇵🇱 Poland | [*CIDR] VK-2",
-        "🌐 Anycast-IP | 🇵🇱 [*CIDR] VK"
+        "🇫🇮 Finland | [*CIDR]",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
+        "🇫🇮 Finland | [*CIDR]-2",
+        "🇫🇮 Finland | [*CIDR]-3",
+        "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK"
       ],
       "default": "auto",
       "interrupt_exist_connections": false
     },
     {
-      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
+      "tag": "🇫🇮 Finland | [*CIDR]",
+      "type": "vless",
+      "server": "vkru.juk.su",
+      "server_port": 80,
+      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.juk.su",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 | [*CIDR] VK",
       "type": "vless",
       "server": "fsdfgdfgr3.whitenw.net",
       "server_port": 9443,
@@ -82,28 +104,51 @@
       }
     },
     {
-      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK-2",
+      "tag": "🇫🇮 Finland | [*CIDR]-2",
       "type": "vless",
-      "server": "fsdfgdfgr3.whitenw.net",
-      "server_port": 9443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
+      "server": "vkru.juk.su",
+      "server_port": 80,
+      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
       "tls": {
         "enabled": true,
-        "server_name": "smotrim.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
-          "short_id": "a72e90b4"
-        },
+        "server_name": "cdn.juk.su",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "qq"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
-      "tag": "🇵🇱 Poland | [*CIDR] VK",
+      "tag": "🇫🇮 Finland | [*CIDR]-3",
+      "type": "vless",
+      "server": "vkru.juk.su",
+      "server_port": 80,
+      "uuid": "8ebd4fc0-ec85-4785-94cc-ce000378f94a",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.juk.su",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "tag": "🌐 Anycast-IP | 🇫🇷 🇵🇱 [*CIDR] VK",
       "type": "vless",
       "server": "fsdfgdfgr3.whitenw.net",
       "server_port": 9443,
@@ -120,48 +165,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "tag": "🇵🇱 Poland | [*CIDR] VK-2",
-      "type": "vless",
-      "server": "fsdfgdfgr3.whitenw.net",
-      "server_port": 9443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "smotrim.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
-          "short_id": "a72e90b4"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      }
-    },
-    {
-      "tag": "🌐 Anycast-IP | 🇵🇱 [*CIDR] VK",
-      "type": "vless",
-      "server": "fsdfgdfgr3.whitenw.net",
-      "server_port": 9443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "smotrim.ru",
-        "reality": {
-          "enabled": true,
-          "public_key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
-          "short_id": "a72e90b4"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
         }
       }
     }
